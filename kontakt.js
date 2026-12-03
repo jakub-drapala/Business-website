@@ -7,7 +7,7 @@
     var subject = document.getElementById('subject');
     var message = document.getElementById('message');
     var label = document.querySelector('label[for="message"]');
-    if (subject && !subject.value) subject.value = 'Wideo AI';
+    if (subject && !subject.value) subject.value = 'Piosenka / klip';
     if (label) label.textContent = 'Co chcesz pokazać w filmie?';
     if (message) message.placeholder = 'Np. rolka 30 s o nowej usłudze na Instagram i TikTok, klimat na wesoło. Albo piosenka na 20-lecie firmy z historiami z pracy.';
   }
