@@ -1,0 +1,37 @@
+/* Podstrona wideo-ai.html */
+.video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.video-card { background: var(--white); border: 1px solid #e8e7e1; border-radius: var(--radius); overflow: hidden; }
+.video-frame { position: relative; aspect-ratio: 16 / 9; background: var(--navy); }
+.video-frame img, .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.video-play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; width: 100%; background: transparent; border: 0; cursor: pointer; }
+.video-play span { display: flex; align-items: center; justify-content: center; width: 74px; height: 52px; border-radius: 14px; background: #101f32d9; color: var(--white); font-size: 22px; transition: background .2s, transform .2s; }
+.video-play:hover span, .video-play:focus-visible span { background: #c4302b; transform: scale(1.06); }
+.video-body { padding: 24px 26px 26px; }
+.video-stat { color: var(--gold); font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px; }
+.video-title { color: var(--navy); font-size: 19px; font-weight: 600; letter-spacing: -.3px; margin-bottom: 8px; }
+.video-desc { color: var(--muted); font-size: 14px; line-height: 1.75; }
+.video-note { color: var(--muted); font-size: 12px; margin-top: 22px; max-width: 760px; }
+
+.price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.price-card { display: flex; flex-direction: column; background: var(--white); border: 1px solid #e8e7e1; border-top: 3px solid #c6a469; border-radius: var(--radius); padding: 30px; }
+.price-card h3 { color: var(--navy); font-size: 18px; font-weight: 600; letter-spacing: -.3px; margin-bottom: 6px; }
+.price-amount { color: var(--navy); font-family: 'Playfair Display', serif; font-size: 34px; line-height: 1.2; margin: 10px 0 4px; }
+.price-amount small { font-family: 'DM Sans', sans-serif; font-size: 13px; color: var(--muted); }
+.price-later { color: var(--muted); font-size: 12px; margin-bottom: 16px; }
+.price-card ul { list-style: none; color: var(--text); font-size: 14px; line-height: 1.7; }
+.price-card li { padding: 6px 0 6px 20px; position: relative; border-top: 1px solid var(--line); }
+.price-card li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); }
+.price-intro { max-width: 720px; color: var(--muted); font-size: 15px; margin: -6px 0 30px; }
+.starter-note { margin-top: 26px; padding: 20px 24px; background: #fbf3e4; border: 1px solid #ecd9b4; border-radius: var(--radius); color: var(--text); font-size: 14px; }
+.starter-note strong { color: var(--navy); }
+
+.wideo-section { padding: 70px var(--page-gutter); }
+.wideo-section.cream { background: var(--cream); }
+.wideo-section h2 { margin-bottom: 26px; }
+.wideo-faq { max-width: 860px; }
+.wideo-faq .faq-group { padding-bottom: 8px; }
+
+@media (max-width: 900px) {
+  .video-grid, .price-grid { grid-template-columns: 1fr; }
+  .wideo-section { padding: 52px var(--page-gutter); }
+}

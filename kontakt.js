@@ -3,6 +3,14 @@
   'use strict';
   var form = document.getElementById('contact-form');
   if (!form) return;
+  if (/[?&]temat=wideo\b/.test(window.location.search)) {
+    var subject = document.getElementById('subject');
+    var message = document.getElementById('message');
+    var label = document.querySelector('label[for="message"]');
+    if (subject && !subject.value) subject.value = 'Wideo AI';
+    if (label) label.textContent = 'Co chcesz pokazać w filmie?';
+    if (message) message.placeholder = 'Np. rolka 30 s o nowej usłudze na Instagram i TikTok, klimat na wesoło. Albo piosenka na 20-lecie firmy z historiami z pracy.';
+  }
   if (typeof emailjs !== 'undefined') {
     emailjs.init('ZOBwl7GMNRPwk_VRu');
   }
