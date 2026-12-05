@@ -106,6 +106,7 @@ def strona_uslugi(u):
   {okruszki_html(okruszki)}
   <div class="section-eyebrow">{esc(u["eyebrow"])}</div>
   <h1>{u["h1"]}</h1>
+  {('<p class="svc-hero-note">' + u["przed"] + "</p>") if u.get("przed") else ""}
   <p class="page-hero-desc">{esc(u["hero"])}</p>
   <div class="svc-hero-cta"><a class="btn-gold" href="{cta_href}">{esc(u["cta"])} <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#jak-to-dziala">{"Przejdź do treści" if poradnik else "Jak to działa"} <span aria-hidden="true">↓</span></a></div>
 </header>
@@ -372,8 +373,9 @@ def strona_uslugi_spis():
             for i, (s, n, o, g, p) in enumerate(USLUGI)],
     }
     schema = {"@context": "https://schema.org", "@graph": [lista, okruszki_schema(okruszki)]}
-    p1 = "\n".join(karta(s, t) for s, t in [("ofertowanie", "Budownictwo · instalacje · produkcja"),
-                                             ("protokol-usterek", "Odbiory · obchody · podwykonawcy"),
+    p1 = "\n".join(karta(s, t) for s, t in [("asystent-ai-z-telefonu", "Praca w terenie · Telegram"),
+                                             ("ofertowanie", "Budownictwo · instalacje · produkcja"),
+                                             ("protokol-usterek", "Przykład asystenta z telefonu"),
                                              ("porownanie-ofert-wykonawcow", "GW · inwestorzy · wspólnoty")])
     p2 = "\n".join(karta(s, TAGI_P2[s]) for s in TAGI_P2)
     p3 = "\n".join(
@@ -399,7 +401,7 @@ def strona_uslugi_spis():
 <div class="page-content">
   <div class="hub-group">
     <h2 class="hub-group-title">Najczęściej wybierane</h2>
-    <div class="hub-grid">
+    <div class="hub-grid hub-grid-4">
 {p1}
     </div>
   </div>

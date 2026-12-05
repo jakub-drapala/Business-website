@@ -6,6 +6,7 @@
   /* ?temat=<slug> z podstron usług: temat, pytanie i podpowiedź pod konkretną usługę */
   var TEMATY = {
     'wideo': ['Piosenka / klip', 'Co chcesz pokazać w filmie?', 'Np. rolka 30 s o nowej usłudze na Instagram i TikTok, klimat na wesoło. Albo piosenka na 20-lecie firmy z historiami z pracy.'],
+    'asystent-ai-z-telefonu': ['Asystent AI z telefonu', 'Co chcesz zlecać z telefonu?', 'Np. kierownik robi obchody na trzech budowach, protokoły i pisma do podwykonawców powstają wieczorem w biurze.'],
     'ofertowanie': ['Ofertowanie', 'Jak dziś przygotowujecie oferty?', 'Np. zapytania przychodzą mailem z rysunkiem w PDF, jedna osoba liczy materiał w Excelu, miesięcznie kilkadziesiąt zapytań.'],
     'protokol-usterek': ['Protokół usterek', 'Jak dziś wyglądają obchody i protokoły?', 'Np. kierownik robi zdjęcia telefonem, wieczorem przepisuje usterki do Excela i wysyła podwykonawcom mailem.'],
     'porownanie-ofert-wykonawcow': ['Porównanie ofert', 'Jakie oferty chcesz porównać?', 'Np. trzy oferty na termomodernizację, dwie w PDF i jedna w Excelu, jest przedmiar od projektanta.'],

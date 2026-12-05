@@ -63,8 +63,9 @@ def schema():
 
 def strona_glowna():
     p1 = "\n".join(_karta(s, t) for s, t in [
+        ("asystent-ai-z-telefonu", "Praca w terenie · Telegram"),
         ("ofertowanie", "Budownictwo · instalacje · produkcja"),
-        ("protokol-usterek", "Odbiory · obchody · podwykonawcy"),
+        ("protokol-usterek", "Przykład asystenta z telefonu"),
         ("porownanie-ofert-wykonawcow", "GW · inwestorzy · wspólnoty")])
     p2 = "\n".join(_karta(s, TAGI_P2[s]) for s in TAGI_P2)
     p3 = "\n".join(f'<li><a href="/{s}">{esc(n)}<span>{esc(o)}</span></a></li>'
@@ -84,7 +85,8 @@ def strona_glowna():
   <div class="hero-left">
     <div class="hero-tag">Oferty · Protokoły · Porównania · Przetargi · Faktury</div>
     <h1 id="hero-title">Programista z banku<br>i były kosztorysant.<br><em>AI do dokumentów w firmie.</em></h1>
-    <p class="hero-desc">Buduję narzędzia, które czytają zapytania ofertowe, zdjęcia z obchodu, oferty wykonawców, dokumentację przetargową i faktury z KSeF, a potem przygotowują szkic oferty, protokół usterek, zestawienie albo listę spraw do decyzji. Wynik sprawdza i wysyła człowiek.</p>
+    <p class="hero-desc">Z zapytań, zdjęć z obchodu, ofert wykonawców, SWZ i faktur z KSeF przygotowuję szkic oferty, protokół, zestawienie albo listę spraw do decyzji. Wynik sprawdza i wysyła człowiek.</p>
+    <p class="hero-desc">Zlecasz z <a href="/asystent-ai-z-telefonu" style="color: var(--gold-light);">telefonu</a> na budowie, a dokument czeka, zanim wrócisz do biura.</p>
     <p class="hero-proof">Od 2021 programuję systemy płatności w jednym z pięciu największych banków w Polsce. Wcześniej przez 3,5 roku byłem kosztorysantem generalnego wykonawcy.</p>
     <div class="hero-buttons">
       <a href="/kontakt" class="btn-gold">Opisz, jak to wygląda u Ciebie <span class="arr" aria-hidden="true">↗</span></a>
@@ -152,7 +154,7 @@ def strona_glowna():
     <a class="section-link" href="/uslugi">Wszystkie usługi <span aria-hidden="true">↗</span></a>
   </div>
   <div class="hub-group">
-    <div class="hub-grid">
+    <div class="hub-grid hub-grid-4">
 {p1}
     </div>
   </div>

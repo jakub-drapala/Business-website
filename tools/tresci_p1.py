@@ -29,7 +29,7 @@ OFERTOWANIE = {
         ("Jak wygląda droga od zapytania do oferty?", """
 <p>W pięciu krokach, z których cztery robi automat, a ostatni człowiek:</p>
 <ol>
-<li><strong>Zapytanie</strong> przychodzi mailem z załącznikami: opis, rysunek w PDF, specyfikacja, przedmiar albo SWZ.</li>
+<li><strong>Zapytanie</strong> przychodzi mailem z załącznikami: opis, rysunek w PDF, specyfikacja, przedmiar albo SWZ. Można je też przesłać z telefonu jako zdjęcie, PDF albo głosówkę, przez <a href="/asystent-ai-z-telefonu">asystenta AI z telefonu</a>.</li>
 <li><strong>AI wyciąga wymagania</strong>: zakres, ilości, materiały, terminy, warunki płatności i gwarancji. Każda pozycja ma wskazane miejsce w dokumencie, z którego pochodzi.</li>
 <li><strong>AI wypisuje braki i sprzeczności</strong> jako gotowe pytania do klienta, np. brak klasy betonu, inne ilości w opisie i w zestawieniu.</li>
 <li><strong>Wstępna kalkulacja</strong> powstaje z Waszego cennika, stawek i narzutów. Pozycje, których w cenniku nie ma, są oznaczone do uzupełnienia.</li>
@@ -81,17 +81,18 @@ OFERTOWANIE = {
         ("Czy to zastąpi ofertowca?", "Nie. Zdejmuje z niego czytanie dokumentów i przepisywanie, a zostawia ocenę, cenę i kontakt z klientem. Przy tej samej obsadzie można odpowiedzieć na więcej zapytań."),
         ("Czy da się to połączyć z obsługą skrzynki?", "Tak. Ten sam automat może rozpoznawać, czy mail to zapytanie ofertowe, reklamacja czy zwykła sprawa. Opisuję to na stronie o <a href=\"/obsluga-zapytan-i-reklamacji\">obsłudze zapytań i reklamacji</a>."),
     ],
-    "powiazane": ["porownanie-ofert-wykonawcow", "analiza-swz", "kosztorysy", "obsluga-zapytan-i-reklamacji"],
+    "powiazane": ["porownanie-ofert-wykonawcow", "asystent-ai-z-telefonu", "analiza-swz", "kosztorysy", "obsluga-zapytan-i-reklamacji"],
     "blog": [("/blog/testy-niezawodnosci-workflow-ai", "Testy niezawodności workflow AI: co sprawdzić przed startem"),
              ("/blog/baza-wiedzy-firmowa-z-ai", "Firmowa baza wiedzy z AI: jak ją zbudować i utrzymać")],
     "cta": "Opisz, jak dziś liczycie oferty",
 }
 
 PROTOKOL = {
+    "przed": 'Przykład <a href="/asystent-ai-z-telefonu">asystenta AI zlecanego z telefonu</a>. Protokół to jedno z zadań, które można mu zlecić z budowy.',
     "slug": "protokol-usterek",
     "title": "Protokół usterek ze zdjęć i głosówek | J-SOFT Dębica",
     "description": "Zdjęcia usterek i notatki głosowe z obchodu zamieniam w protokół PDF, listę usterek w Excelu i osobne PDF-y dla podwykonawców z terminami.",
-    "eyebrow": "Protokół usterek",
+    "eyebrow": "Przykład: asystent AI zlecany z telefonu",
     "h1": "Protokół usterek<br><em>ze zdjęć i głosówek.</em>",
     "hero": "Obchód robisz z telefonem. Protokół, lista usterek i pisma do podwykonawców powstają same.",
     "service_type": "Protokół usterek ze zdjęć",
@@ -152,7 +153,7 @@ PROTOKOL = {
         ("Czy to nadaje się do odbioru mieszkań i lokali na wynajem?", "Tak, ten sam mechanizm działa przy odbiorach mieszkań od wykonawcy i przy przeglądach lokali przez zarządcę najmu. Zmienia się lista branż i adresatów."),
         ("Gdzie są przechowywane zdjęcia?", "Ustalamy to przed startem: na Waszym dysku, w Waszej chmurze albo u mnie z określonym czasem przechowywania. Zdjęcia z obchodu są Wasze."),
     ],
-    "powiazane": ["porownanie-ofert-wykonawcow", "ofertowanie", "kosztorysy"],
+    "powiazane": ["asystent-ai-z-telefonu", "porownanie-ofert-wykonawcow", "ofertowanie", "kosztorysy"],
     "blog": [("/blog/testy-niezawodnosci-workflow-ai", "Testy niezawodności workflow AI: co sprawdzić przed startem")],
     "cta": "Opisz, jak dziś robicie protokoły",
 }
@@ -225,4 +226,75 @@ POROWNANIE = {
     "cta": "Opisz, jakie oferty chcesz porównać",
 }
 
-P1 = [OFERTOWANIE, PROTOKOL, POROWNANIE]
+
+ASYSTENT = {
+    "slug": "asystent-ai-z-telefonu",
+    "title": "Asystent AI z telefonu: zlecasz, dokument powstaje | J-SOFT",
+    "description": "Agent AI zlecany z telefonu przez Telegram: wysyłasz zdjęcia, głosówki i polecenia, a gotowe PDF-y, arkusze i pisma wracają na ten sam czat.",
+    "eyebrow": "Asystent AI z telefonu",
+    "h1": "Zlecasz z telefonu.<br><em>Dokumenty powstają w trakcie.</em>",
+    "hero": "Zdjęcie i głosówka z budowy, a dokument czeka, zanim wrócisz do biura. Bez osobnej aplikacji.",
+    "service_type": "Agent AI zlecany z telefonu",
+    "answer": "Asystent AI z telefonu to agent, któremu zlecasz pracę z komórki: wysyłasz na czat zdjęcia, notatki głosowe i krótkie polecenia. Agent działa na komputerze w Waszej firmie albo u mnie, od razu przetwarza materiał, korzysta z Waszych wzorów, danych i programów i odsyła gotowe pliki (PDF, XLSX, pisma) na ten sam czat. Nie trzeba instalować osobnej aplikacji. To rozwiązanie dla osób, które dużo pracują w terenie: kierowników budów, generalnych wykonawców, zarządców i właścicieli małych firm.",
+    "facts": [
+        ("Dla kogo", "Praca w terenie: budowy, odbiory, serwis, zarządcy, właściciele firm"),
+        ("Na wejściu", "Zdjęcia, głosówki i krótkie polecenia z telefonu"),
+        ("Na wyjściu", "Gotowe pliki na czacie: PDF, XLSX, pisma"),
+        ("Cena", "Stała, ustalana przed startem"),
+    ],
+    "sections": [
+        ("Co można zlecić z telefonu?", """
+<h3>Przykład, który działa: protokół usterek</h3>
+<p>Protokół usterek to tylko przykład. Z obchodu wysyłasz zdjęcia z podpisem i głosówki, a na koniec dostajesz protokół PDF, listę usterek w Excelu i osobne PDF-y dla podwykonawców. Mam działające demo na fikcyjnej firmie. Szczegóły: <a href="/protokol-usterek">protokół usterek ze zdjęć i głosówek</a>.</p>
+<h3>Tak samo można zlecić z telefonu inne zadania</h3>
+<p>Poniższe zastosowania ustalamy pod konkretną firmę:</p>
+<ul>
+<li><strong>Szkic oferty ze zdjęcia zapytania albo rysunku</strong>: lista wymagań, braki i wstępna kalkulacja z Waszego cennika. Zobacz <a href="/ofertowanie">ofertowanie z AI</a>.</li>
+<li><strong>Notatka ze spotkania z głosówki</strong>: ustalenia, zadania i terminy w jednym dokumencie.</li>
+<li><strong>Zestawienie faktur „na teraz”</strong> albo pytanie „czy X już zapłacił?”: odpowiedź z danych z KSeF i wyciągu. Zobacz <a href="/ksef">faktury z KSeF</a> i <a href="/rozrachunki">rozrachunki</a>.</li>
+</ul>
+<p class="svc-note">Działającym demo jest dziś tylko protokół usterek. Pozostałe zastosowania to kierunki, które budujemy pod konkretną firmę, na jej wzorach i danych.</p>"""),
+        ("Jak to działa technicznie?", """
+<ol>
+<li>Wysyłasz z telefonu zdjęcie, głosówkę albo polecenie na czat w komunikatorze.</li>
+<li>Agent na komputerze odbiera wiadomość. Głosówkę zamienia na tekst, zdjęcia opisuje, polecenie dopasowuje do ustalonego zadania.</li>
+<li>Przygotowuje dokument na Waszych wzorach i danych, np. w szablonie protokołu albo z Waszego cennika.</li>
+<li>Gotowe pliki wracają na ten sam czat. Możesz je przejrzeć na telefonie i przesłać dalej.</li>
+</ol>"""),
+        ("Jaki komunikator?", """
+<p>W wersji, którą pokazuję, Telegram. Działa na każdym telefonie i obsługuje zdjęcia, głosówki i pliki. Inny komunikator jest do ustalenia, jeśli firma już z jakiegoś korzysta i da się go podłączyć.</p>"""),
+        ("Gdzie są dane i czy wychodzą poza firmę?", """
+<p>Ustalamy to przed startem, bo zależy od wariantu. Agent i pliki mogą być na komputerze w Waszej firmie albo u mnie. Wiadomości przechodzą przez serwery komunikatora. Treść, którą agent analizuje (tekst i zdjęcia), trafia do modelu AI u dostawcy, w biznesowej usłudze, której umowa wyklucza trenowanie modeli na Waszych danych. Dokumentów, które nie mogą opuścić firmy, nie wysyłamy przez czat. Taki zakres ustalamy na początku.</p>"""),
+        ("Co agent robi sam, a co zatwierdza człowiek?", """
+<p>Agent przygotowuje dokumenty i odpowiada na czacie. Nie wysyła pism do podwykonawców ani klientów, nie składa ofert i nie zleca płatności. Te kroki robi człowiek po przejrzeniu plików. Dzięki temu pomyłka agenta kończy się poprawką w dokumencie, a nie wysłanym pismem.</p>"""),
+        ("Co, gdy agent nie zrozumie polecenia?", """
+<p>Dopytuje na czacie, zwykle jednym pytaniem z gotowymi odpowiedziami do wyboru, np. „Którego obiektu dotyczy zdjęcie?”. Gdy zdjęcie jest nieczytelne, pyta, co na nim jest, zamiast zgadywać. Możesz też odpisać „rób”, a agent przygotuje dokument i oznaczy miejsca do uzupełnienia.</p>"""),
+    ],
+    "nie": [
+        "Nie wysyła pism, ofert ani maili na zewnątrz i nie zleca płatności. Przygotowuje pliki do decyzji człowieka.",
+        "Nie ocenia stanu technicznego ani przyczyn usterek. Opisuje to, co widać i co zostało powiedziane.",
+        "Nie wymyśla danych, których nie ma w materiałach. Braki zostają pytaniem albo miejscem do uzupełnienia.",
+        "Nie działa bez ustalonych zadań i wzorów. Na start wybieramy jedno albo dwa zadania.",
+    ],
+    "kroki": [
+        ("Jedno zadanie na start", "Wybieramy pracę, która dziś czeka na powrót do biura, np. protokół z obchodu albo notatkę ze spotkania. Pierwsza rozmowa jest bezpłatna."),
+        ("Wzory i dane", "Wasze szablony, listy (podwykonawcy, klienci, cennik) i zasady: co agent robi sam, o co pyta."),
+        ("Próba w terenie", "Kilka prawdziwych zleceń z telefonu, poprawki wzorów i pytań."),
+        ("Kolejne zadania", "Gdy pierwsze działa, dokładamy następne, np. ofertowanie albo zestawienia faktur."),
+    ],
+    "cena": CENA_TODO + """
+<p><strong>Stała cena za wdrożenie pierwszego zadania</strong> i stała kwota miesięczna za utrzymanie, ustalane przed startem. Zależą od liczby zadań, wzorów i tego, czy agent działa na komputerze w Waszej firmie, czy u mnie.</p>""",
+    "faq": [
+        ("Czy trzeba instalować aplikację?", "Nie. Wystarczy komunikator na telefonie. W wersji, którą pokazuję, to Telegram."),
+        ("Czy agent działa, gdy komputer jest wyłączony?", "Nie. Agent działa na komputerze albo serwerze, który musi być włączony. Dlatego ustalamy, gdzie ma działać: w firmie albo u mnie."),
+        ("Czy kilka osób może zlecać zadania?", "Tak, jeśli ustalimy, kto ma dostęp do czatu i do jakich zadań. Każde zlecenie jest zapisane razem z datą i godziną."),
+        ("Czy mogę zobaczyć, jak to działa?", "Tak. Na rozmowie pokazuję obchód z protokołem usterek: wysyłam zdjęcia i głosówki z telefonu, a pliki wracają na czat."),
+        ("Czym to się różni od ChatGPT w telefonie?", "ChatGPT odpowiada w rozmowie, ale nie zna Waszych wzorów, list podwykonawców ani cennika i nie odda gotowego pliku w Waszym formacie. Agent jest ustawiony pod konkretne zadania w firmie i pracuje na Waszych danych."),
+    ],
+    "powiazane": ["protokol-usterek", "ofertowanie", "ksef", "rozrachunki"],
+    "blog": [("/blog/testy-niezawodnosci-workflow-ai", "Testy niezawodności workflow AI: co sprawdzić przed startem"),
+             ("/blog/mapa-uzycia-ai-w-firmie", "Mapa użycia AI w firmie: od narzędzi do kontroli procesu")],
+    "cta": "Opisz, co chcesz zlecać z telefonu",
+}
+
+P1 = [ASYSTENT, OFERTOWANIE, PROTOKOL, POROWNANIE]
