@@ -373,7 +373,7 @@ def strona_uslugi_spis():
             for i, (s, n, o, g, p) in enumerate(USLUGI)],
     }
     schema = {"@context": "https://schema.org", "@graph": [lista, okruszki_schema(okruszki)]}
-    p1 = "\n".join(karta(s, t) for s, t in [("asystent-ai-z-telefonu", "Praca w terenie · Telegram"),
+    p1 = "\n".join(karta(s, t) for s, t in [("asystent-ai-z-telefonu", "Budowa · warsztat · trasa · u klienta"),
                                              ("ofertowanie", "Budownictwo · instalacje · produkcja"),
                                              ("protokol-usterek", "Przykład asystenta z telefonu"),
                                              ("porownanie-ofert-wykonawcow", "GW · inwestorzy · wspólnoty")])

@@ -229,15 +229,15 @@ POROWNANIE = {
 
 ASYSTENT = {
     "slug": "asystent-ai-z-telefonu",
-    "title": "Asystent AI z telefonu: zlecasz, dokument powstaje | J-SOFT",
-    "description": "Agent AI zlecany z telefonu przez Telegram: wysyłasz zdjęcia, głosówki i polecenia, a gotowe PDF-y, arkusze i pisma wracają na ten sam czat.",
+    "title": "Asystent AI z telefonu: dokumenty ze zdjęć | J-SOFT",
+    "description": "Zdjęcie i jedno zdanie na Telegram, a dokument powstaje sam: protokół przyjęcia pojazdu, raport z serwisu, protokół zdawczo-odbiorczy, notatka.",
     "eyebrow": "Asystent AI z telefonu",
     "h1": "Zlecasz z telefonu.<br><em>Dokumenty powstają w trakcie.</em>",
-    "hero": "Zdjęcie i głosówka z budowy, a dokument czeka, zanim wrócisz do biura. Bez osobnej aplikacji.",
+    "hero": "Na budowie, w warsztacie, w trasie, u klienta: zdjęcie i jedno zdanie na czat, a dokument czeka, zanim wrócisz do biura. Bez osobnej aplikacji.",
     "service_type": "Agent AI zlecany z telefonu",
-    "answer": "Asystent AI z telefonu to agent, któremu zlecasz pracę z komórki: wysyłasz na czat zdjęcia, notatki głosowe i krótkie polecenia. Agent działa na komputerze w Waszej firmie albo u mnie, od razu przetwarza materiał, korzysta z Waszych wzorów, danych i programów i odsyła gotowe pliki (PDF, XLSX, pisma) na ten sam czat. Nie trzeba instalować osobnej aplikacji. To rozwiązanie dla osób, które dużo pracują w terenie: kierowników budów, generalnych wykonawców, zarządców i właścicieli małych firm.",
+    "answer": "Asystent AI z telefonu to agent, któremu zlecasz pracę z komórki: wysyłasz na czat zdjęcia, notatki głosowe i krótkie polecenia. Agent działa na komputerze w Waszej firmie albo u mnie, od razu przetwarza materiał, korzysta z Waszych wzorów, danych i programów i odsyła gotowe pliki (PDF, XLSX, pisma) na ten sam czat. Nie trzeba instalować osobnej aplikacji. To rozwiązanie dla osób, które pracują w terenie: na budowie, w warsztacie, w trasie i u klienta, w różnych branżach.",
     "facts": [
-        ("Dla kogo", "Praca w terenie: budowy, odbiory, serwis, zarządcy, właściciele firm"),
+        ("Dla kogo", "Praca w terenie: budowa, warsztat, serwis, transport, najem, handel"),
         ("Na wejściu", "Zdjęcia, głosówki i krótkie polecenia z telefonu"),
         ("Na wyjściu", "Gotowe pliki na czacie: PDF, XLSX, pisma"),
         ("Cena", "Stała, ustalana przed startem"),
@@ -254,6 +254,25 @@ ASYSTENT = {
 <li><strong>Zestawienie faktur „na teraz”</strong> albo pytanie „czy X już zapłacił?”: odpowiedź z danych z KSeF i wyciągu. Zobacz <a href="/ksef">faktury z KSeF</a> i <a href="/rozrachunki">rozrachunki</a>.</li>
 </ul>
 <p class="svc-note">Działającym demo jest dziś tylko protokół usterek. Pozostałe zastosowania to kierunki, które budujemy pod konkretną firmę, na jej wzorach i danych.</p>"""),
+        ("Przykłady z różnych branż", """
+<p>Schemat jest wszędzie ten sam: jedno zdjęcie i jedno zdanie na czat, a dokument powstaje sam. Kilka przykładów:</p>
+<div class="svc-table-wrap"><table>
+<thead><tr><th>Branża</th><th>Wysyłasz z telefonu</th><th>Dostajesz</th></tr></thead>
+<tbody>
+<tr><td>Warsztat samochodowy: wymiana części</td><td>zdjęcie starej i nowej części oraz „Passat WX12345, klocki przód, 87 tys. km”</td><td>wpis do historii serwisowej auta, protokół wymiany dla klienta, pozycja do faktury</td></tr>
+<tr><td>Warsztat: przyjęcie auta</td><td>kilka zdjęć karoserii, licznika i poziomu paliwa</td><td>protokół przyjęcia pojazdu z widocznymi uszkodzeniami i datą, mniej sporów przy odbiorze</td></tr>
+<tr><td>Serwis klimatyzacji, pomp ciepła, kotłów</td><td>zdjęcie tabliczki znamionowej i głosówka</td><td>raport z serwisu ze zdjęć, lista zaleceń dla klienta, przypomnienie o kolejnym terminie</td></tr>
+<tr><td>Elektryk, instalator</td><td>zdjęcia wykonanej instalacji i „zużyte: 30 m YDY 3x2,5, 4 gniazda”</td><td>protokół wykonania prac i lista materiałów do rozliczenia</td></tr>
+<tr><td>Zarządca najmu, mieszkania na krótki termin</td><td>zdjęcia liczników i stanu lokalu</td><td>protokół zdawczo-odbiorczy mieszkania ze stanami liczników</td></tr>
+<tr><td>Wypożyczalnia sprzętu</td><td>zdjęcia przy wydaniu i przy zwrocie</td><td>protokół z porównaniem stanu przed i po</td></tr>
+<tr><td>Transport</td><td>zdjęcie CMR albo uszkodzonego ładunku; zdjęcie paragonu za paliwo</td><td>notatka szkodowa z datą i miejscem; rozliczenie trasy</td></tr>
+<tr><td>Magazyn: przyjęcie dostawy</td><td>zdjęcie WZ i „brak 2 kartonów”</td><td>protokół rozbieżności dla dostawcy</td></tr>
+<tr><td>Gastronomia i sklep</td><td>zdjęcie faktury od dostawcy albo spis z natury głosówką</td><td>zestawienie kosztów i stanów, <a href="/marza-gastronomia">marża na produkcie</a></td></tr>
+<tr><td>Handlowiec w terenie</td><td>zdjęcie wizytówki i głosówka po spotkaniu</td><td>notatka ze spotkania, zadania i kontakt do CRM albo arkusza</td></tr>
+<tr><td>Sprzątanie, ogrodnictwo</td><td>zdjęcia przed i po oraz adres</td><td>raport z wykonania usługi dla zleceniodawcy</td></tr>
+<tr><td>Właściciel firmy</td><td>„czy X już zapłacił?” albo zdjęcie paragonu</td><td>odpowiedź z danych albo koszt dopisany do zestawienia (<a href="/rozrachunki">rozrachunki</a>, <a href="/ksef">faktury z KSeF</a>)</td></tr>
+</tbody></table></div>
+<p class="svc-note">To możliwe zastosowania, które ustalamy pod konkretną firmę, na jej wzorach i danych. Działającym demo jest dziś protokół usterek. Dokumenty z tabeli to dokumentacja zdjęciowa w terenie i dokumenty robocze. Nie zastępują wpisów ani dokumentów, które firma musi prowadzić na podstawie przepisów, chyba że ustali to sama ze swoim doradcą.</p>"""),
         ("Jak to działa technicznie?", """
 <ol>
 <li>Wysyłasz z telefonu zdjęcie, głosówkę albo polecenie na czat w komunikatorze.</li>
@@ -277,7 +296,7 @@ ASYSTENT = {
         "Nie działa bez ustalonych zadań i wzorów. Na start wybieramy jedno albo dwa zadania.",
     ],
     "kroki": [
-        ("Jedno zadanie na start", "Wybieramy pracę, która dziś czeka na powrót do biura, np. protokół z obchodu albo notatkę ze spotkania. Pierwsza rozmowa jest bezpłatna."),
+        ("Jedno zadanie na start", "Wybieramy pracę, która dziś czeka na powrót do biura, np. protokół z obchodu, protokół przyjęcia pojazdu albo notatkę ze spotkania. Pierwsza rozmowa jest bezpłatna."),
         ("Wzory i dane", "Wasze szablony, listy (podwykonawcy, klienci, cennik) i zasady: co agent robi sam, o co pyta."),
         ("Próba w terenie", "Kilka prawdziwych zleceń z telefonu, poprawki wzorów i pytań."),
         ("Kolejne zadania", "Gdy pierwsze działa, dokładamy następne, np. ofertowanie albo zestawienia faktur."),
@@ -285,6 +304,7 @@ ASYSTENT = {
     "cena": CENA_TODO + """
 <p><strong>Stała cena za wdrożenie pierwszego zadania</strong> i stała kwota miesięczna za utrzymanie, ustalane przed startem. Zależą od liczby zadań, wzorów i tego, czy agent działa na komputerze w Waszej firmie, czy u mnie.</p>""",
     "faq": [
+        ("W jakich branżach to działa?", "Wszędzie tam, gdzie ktoś w terenie robi zdjęcia i notatki, a potem w biurze przepisuje je do dokumentu: budownictwo, warsztaty samochodowe, serwis urządzeń, instalatorzy, transport, magazyny, najem, gastronomia, handel. Działającym demo jest protokół usterek, a inne zadania ustalamy pod konkretną firmę."),
         ("Czy trzeba instalować aplikację?", "Nie. Wystarczy komunikator na telefonie. W wersji, którą pokazuję, to Telegram."),
         ("Czy agent działa, gdy komputer jest wyłączony?", "Nie. Agent działa na komputerze albo serwerze, który musi być włączony. Dlatego ustalamy, gdzie ma działać: w firmie albo u mnie."),
         ("Czy kilka osób może zlecać zadania?", "Tak, jeśli ustalimy, kto ma dostęp do czatu i do jakich zadań. Każde zlecenie jest zapisane razem z datą i godziną."),

@@ -19,7 +19,7 @@ OSOBA_ID = f"{DOMENA}/o-mnie#jakub"
 # Kolejność = kolejność w stopce i w spisie usług. "grupa" decyduje o kolumnie stopki.
 USLUGI = [
     # slug, krótka nazwa, opis w jednym zdaniu, grupa, priorytet
-    ("asystent-ai-z-telefonu", "Asystent AI z telefonu", "Zdjęcia i głosówki z telefonu, gotowe pliki na czacie", "budowa", 1),
+    ("asystent-ai-z-telefonu", "Asystent AI z telefonu", "Zdjęcie i jedno zdanie z telefonu, gotowy dokument na czacie", "budowa", 1),
     ("ofertowanie", "Ofertowanie z AI", "Od zapytania ofertowego do szkicu oferty", "budowa", 1),
     ("protokol-usterek", "Protokół usterek", "PDF i lista usterek ze zdjęć i głosówek", "budowa", 1),
     ("porownanie-ofert-wykonawcow", "Porównanie ofert wykonawców", "Zestawienie ofert i kosztorysów pozycja po pozycji", "budowa", 1),

@@ -6,7 +6,7 @@ Każda usługa ma osobną stronę z opisem wyniku, ograniczeń, przebiegu wspó�
 
 ## Teren, budowa i oferty
 
-- [Asystent AI z telefonu](https://j-soft.me/asystent-ai-z-telefonu): Zdjęcia i głosówki z telefonu, gotowe pliki na czacie
+- [Asystent AI z telefonu](https://j-soft.me/asystent-ai-z-telefonu): Zdjęcie i jedno zdanie z telefonu, gotowy dokument na czacie
 - [Ofertowanie z AI](https://j-soft.me/ofertowanie): Od zapytania ofertowego do szkicu oferty
 - [Protokół usterek](https://j-soft.me/protokol-usterek): PDF i lista usterek ze zdjęć i głosówek
 - [Porównanie ofert wykonawców](https://j-soft.me/porownanie-ofert-wykonawcow): Zestawienie ofert i kosztorysów pozycja po pozycji
