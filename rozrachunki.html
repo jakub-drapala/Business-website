@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://j-soft.me/rozrachunki">
+<meta name="description" content="Przegląd nierozliczonych wpłat za miesiąc: dopasowanie przelewów do faktur z uzasadnieniem, podział przyczyn, rekomendacja. Bez dostępu do bankowości.">
+<meta property="og:title" content="Nierozliczone wpłaty i rozrachunki z kontrahentami | J-SOFT">
+<meta property="og:description" content="Przegląd nierozliczonych wpłat za miesiąc: dopasowanie przelewów do faktur z uzasadnieniem, podział przyczyn, rekomendacja. Bez dostępu do bankowości.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://j-soft.me/rozrachunki">
+<meta property="og:site_name" content="J-SOFT">
+<meta property="og:image" content="https://j-soft.me/j-soft-gradient.jpeg">
+<meta property="og:image:alt" content="J-SOFT Jakub Drapała">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nierozliczone wpłaty i rozrachunki z kontrahentami | J-SOFT">
+<meta name="twitter:description" content="Przegląd nierozliczonych wpłat za miesiąc: dopasowanie przelewów do faktur z uzasadnieniem, podział przyczyn, rekomendacja. Bez dostępu do bankowości.">
+<meta name="twitter:image" content="https://j-soft.me/j-soft-gradient.jpeg">
+<meta name="theme-color" content="#101f32">
+<title>Nierozliczone wpłaty i rozrachunki z kontrahentami | J-SOFT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
+<link rel="stylesheet" href="/style.css?v=5">
+<script src="/site.js?v=5" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://j-soft.me/rozrachunki#strona",
+      "url": "https://j-soft.me/rozrachunki",
+      "name": "Nierozliczone wpłaty i rozrachunki z kontrahentami | J-SOFT",
+      "description": "Przegląd nierozliczonych wpłat za miesiąc: dopasowanie przelewów do faktur z uzasadnieniem, podział przyczyn, rekomendacja. Bez dostępu do bankowości.",
+      "inLanguage": "pl-PL",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Person",
+        "@id": "https://j-soft.me/o-mnie#jakub",
+        "name": "Jakub Drapała",
+        "url": "https://j-soft.me/o-mnie"
+      },
+      "about": {
+        "@id": "https://j-soft.me/rozrachunki#usluga"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://j-soft.me/rozrachunki#usluga",
+      "name": "Nierozliczone wpłaty i rozrachunki.",
+      "serviceType": "Przegląd nierozliczonych wpłat i rozrachunków",
+      "description": "Przegląd rozrachunków to analiza jednego miesiąca: biorę wyciąg z banku i listę nierozliczonych należności, dopasowuję przelewy do faktur regułami i oddaję listę nierozliczonych operacji z proponowaną parą i uzasadnieniem, podział przyczyn i rekomendację, co poprawić ustawieniami programu, a co opłaca się zautomatyzować. Nie potrzebuję dostępu do bankowości. Usługa jest dla firm, które księgowość mają w biurze, a wpłaty wyjaśniają u siebie.",
+      "url": "https://j-soft.me/rozrachunki",
+      "provider": {
+        "@type": "ProfessionalService",
+        "@id": "https://j-soft.me/#firma",
+        "name": "J-SOFT Jakub Drapała",
+        "url": "https://j-soft.me/",
+        "telephone": "+48881087928",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dębica",
+          "addressRegion": "podkarpackie",
+          "addressCountry": "PL"
+        }
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Polska"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "województwo podkarpackie"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Czym różni się stała obsługa od zatrudnienia kogoś na etat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Przy stałej obsłudze płacisz za wykonaną pracę w ustalonym zakresie, bez rekrutacji, urlopów i organizowania zastępstw. Wynik to lista operacji gotowa do sprawdzenia i zaksięgowania przez firmę lub biuro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Jakie formaty wyciągów obsługujesz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MT940, CAMT (camt.053) i CSV z bankowości. Jeśli bank zmienił ostatnio format wyciągu albo ustawienia importu, zaznacz to w opisie, bo to częsta przyczyna nowych problemów."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nie wiem, czy da się to zautomatyzować. Co wtedy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na pierwszej rozmowie sprawdzam, czy problem leży w ustawieniach programu, w procesie czy w powtarzalnej pracy. Jeśli automat się nie opłaca, można rozważyć stałą obsługę albo uporządkowanie procesu."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "J-SOFT",
+          "item": "https://j-soft.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Usługi",
+          "item": "https://j-soft.me/uslugi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Rozrachunki",
+          "item": "https://j-soft.me/rozrachunki"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Przejdź do treści</a>
+
+<nav>
+  <a href="/" class="logo">J-SOFT<span> Jakub Drapała</span></a>
+  <div class="nav-links" id="navigation-links">
+    <a href="/uslugi" class="active">Usługi</a>
+    <a href="/o-mnie">O mnie</a>
+    <a href="/blog/">Blog</a>
+    <a href="/kontakt">Kontakt</a>
+  </div>
+  <a href="/kontakt?temat=rozrachunki" class="nav-cta">Opisz, czego potrzebujesz</a>
+  <button class="hamburger" type="button" aria-label="Otwórz menu" aria-controls="navigation-links" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main id="main-content">
+<header class="page-hero">
+  <ol class="breadcrumbs" aria-label="Ścieżka"><li><a href="/">J-SOFT</a></li><li><a href="/uslugi">Usługi</a></li><li aria-current="page">Rozrachunki</li></ol>
+  <div class="section-eyebrow">Rozrachunki</div>
+  <h1>Nierozliczone wpłaty<br><em>i rozrachunki.</em></h1>
+  <p class="page-hero-desc">Dla firm, w których co miesiąc ktoś ręcznie ustala, czego dotyczą wpłaty, których program nie rozliczył sam.</p>
+  <div class="svc-hero-cta"><a class="btn-gold" href="/kontakt?temat=rozrachunki">Opisz 3 nierozliczone wpłaty <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#jak-to-dziala">Jak to działa <span aria-hidden="true">↓</span></a></div>
+</header>
+
+<div class="svc-layout" id="jak-to-dziala">
+<article class="svc-article">
+<p class="svc-answer">Przegląd rozrachunków to analiza jednego miesiąca: biorę wyciąg z banku i listę nierozliczonych należności, dopasowuję przelewy do faktur regułami i oddaję listę nierozliczonych operacji z proponowaną parą i uzasadnieniem, podział przyczyn i rekomendację, co poprawić ustawieniami programu, a co opłaca się zautomatyzować. Nie potrzebuję dostępu do bankowości. Usługa jest dla firm, które księgowość mają w biurze, a wpłaty wyjaśniają u siebie.</p>
+<section>
+<h2>Dlaczego program nie rozliczył wpłaty?</h2>
+<p>Najczęściej z jednego z kilku powodów: płatność za kilka faktur naraz, płatność częściowa, nadpłata, przelew z innego rachunku niż zwykle, tytuł bez numeru faktury, waluta albo podzielona płatność. Każdy z nich wymaga innej reguły. Opisałem je w artykule <a href="/blog/nierozliczone-wplaty-5-przyczyn">Nierozliczone wpłaty: 5 przyczyn braku dopasowania przelewu</a>.</p>
+</section>
+<section>
+<h2>Co dostajesz po przeglądzie jednego miesiąca?</h2>
+<ul>
+<li>listę nierozliczonych operacji z proponowaną parą (faktura, zaliczka albo korekta) i uzasadnieniem każdej propozycji,</li>
+<li>podział przyczyn: płatności zbiorcze, częściowe, nadpłaty, brak numeru faktury, inny rachunek, waluta, podzielona płatność,</li>
+<li>listę należności przeterminowanych ponad 90 dni, z datami, do decyzji księgowej,</li>
+<li>rekomendację: co poprawić ustawieniami, co zmianą procesu, a co opłaca się zautomatyzować, z wyceną automatyzacji.</li>
+</ul>
+</section>
+<section>
+<h2>Czy potrzebujesz dostępu do naszej bankowości?</h2>
+<p>Nie. Wystarczy eksport wyciągu za miesiąc i lista nierozliczonych należności oraz zobowiązań. Na pierwszej, bezpłatnej rozmowie wystarczy pokazać trzy przykłady na wspólnym ekranie, bez przekazywania plików. Sposób przekazania danych i zasady przetwarzania ustalamy przed startem.</p>
+</section>
+<section>
+<h2>Jak dopasowuję wpłaty do faktur?</h2>
+<p>Regułami, nie przez AI. Kwoty, numery faktur, rachunki i daty porównuję w sposób, który można sprawdzić, a każda propozycja ma uzasadnienie. AI może pomóc odczytać nietypowy tytuł przelewu, ale nie decyduje o rozliczeniu. Od 2021 r. programuję systemy płatności w banku, więc wiem, co bank przekazuje w wyciągu, a czego nie. Więcej o formatach wyciągów w <a href="/formaty-bankowe-iso-20022">poradniku o ISO 20022</a>.</p>
+</section>
+<section>
+<h2>Co dalej po przeglądzie?</h2>
+<p>Jeśli ma to sens: stała obsługa co miesiąc albo automat w firmie. Każdy kolejny etap to osobna decyzja i osobna wycena. Jeśli wystarczy zmiana ustawień programu, mówię to od razu i na tym kończymy.</p>
+</section>
+<section class="svc-not">
+<h2>Czego to nie robi?</h2>
+<ul>
+<li>Nie księguję i nie wprowadzam operacji do programu ani bankowości.</li>
+<li>Nie doradzam podatkowo i nie zastępuję biura rachunkowego.</li>
+<li>Nie dopasowuję kwot przez AI. Każda propozycja ma uzasadnienie do sprawdzenia.</li>
+</ul>
+</section>
+<section>
+<h2>Jak wygląda współpraca?</h2>
+<ol class="svc-steps">
+<li><strong>30 minut na ekranie.</strong> Trzy ostatnie nierozliczone wpłaty i sposób ich wyjaśniania. Bezpłatnie, bez plików.</li>
+<li><strong>Przegląd miesiąca.</strong> Wyciąg i lista należności, wynik w uzgodnionym terminie.</li>
+<li><strong>Rekomendacja.</strong> Ustawienia, proces albo automatyzacja, z wyceną.</li>
+<li><strong>Dalej, jeśli ma sens.</strong> Stała obsługa co miesiąc albo automat w firmie.</li>
+</ol>
+</section>
+<section>
+<h2>Ile to kosztuje?</h2>
+<div class="svc-price"><p><strong>Pierwsza rozmowa jest bezpłatna. Cena przeglądu, obsługi i automatyzacji jest stała i ustalana osobno, przed startem.</strong></p></div>
+</section>
+<section class="svc-faq">
+<h2>Najczęstsze pytania</h2>
+<div class="faq-group">
+<details class="faq-item"><summary>Czym różni się stała obsługa od zatrudnienia kogoś na etat?</summary><div class="faq-answer"><p>Przy stałej obsłudze płacisz za wykonaną pracę w ustalonym zakresie, bez rekrutacji, urlopów i organizowania zastępstw. Wynik to lista operacji gotowa do sprawdzenia i zaksięgowania przez firmę lub biuro.</p></div></details>
+<details class="faq-item"><summary>Jakie formaty wyciągów obsługujesz?</summary><div class="faq-answer"><p>MT940, CAMT (camt.053) i CSV z bankowości. Jeśli bank zmienił ostatnio format wyciągu albo ustawienia importu, zaznacz to w opisie, bo to częsta przyczyna nowych problemów.</p></div></details>
+<details class="faq-item"><summary>Nie wiem, czy da się to zautomatyzować. Co wtedy?</summary><div class="faq-answer"><p>Na pierwszej rozmowie sprawdzam, czy problem leży w ustawieniach programu, w procesie czy w powtarzalnej pracy. Jeśli automat się nie opłaca, można rozważyć stałą obsługę albo uporządkowanie procesu.</p></div></details>
+</div>
+</section>
+<p class="svc-updated">Ostatnia aktualizacja: <time datetime="2026-12-05">5 grudnia 2026</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
+</article>
+
+<aside class="svc-aside" aria-label="W skrócie">
+<div class="svc-aside-box is-dark">
+<p class="svc-aside-title">W skrócie</p>
+<dl class="svc-facts">
+<dt>Dla kogo</dt><dd>Firmy, które co miesiąc ręcznie rozliczają wpłaty</dd>
+<dt>Na wejściu</dt><dd>Eksport wyciągu (MT940, CAMT lub CSV) i lista nierozliczonych należności</dd>
+<dt>Na wyjściu</dt><dd>Lista operacji z proponowaną parą, przyczyny, rekomendacja</dd>
+<dt>Pierwszy krok</dt><dd>30 minut na wspólnym ekranie, bezpłatnie, bez plików</dd>
+</dl>
+<a class="btn-gold" href="/kontakt?temat=rozrachunki">Opisz 3 nierozliczone wpłaty <span class="arr" aria-hidden="true">↗</span></a>
+</div>
+<div class="svc-aside-box">
+<p class="svc-aside-title">Powiązane usługi</p>
+<ul class="svc-links">
+<li><a href="/ksef">Faktury z KSeF</a></li>
+<li><a href="/formaty-bankowe-iso-20022">Formaty bankowe ISO 20022</a></li>
+<li><a href="/audyt-faktur-ksef">Audyt faktur z KSeF</a></li>
+</ul>
+<p class="svc-aside-title">Na blogu</p><ul class="svc-links"><li><a href="/blog/nierozliczone-wplaty-5-przyczyn">Nierozliczone wpłaty: 5 przyczyn braku dopasowania przelewu</a></li></ul>
+
+</div>
+</aside>
+</div>
+
+<div class="cta-section"><div><h2 class="cta-title">Opisz, jak to wygląda<br><em>u Ciebie.</em></h2><div class="cta-sub">Wystarczy kilka zdań. Odpowiadam z propozycją i wyceną, zwykle w 1–2 dni robocze. Pierwsza rozmowa jest bezpłatna.</div></div><a href="/kontakt?temat=rozrachunki" class="btn-gold">Opisz 3 nierozliczone wpłaty <span class="arr" aria-hidden="true">↗</span></a></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="/" class="footer-logo">J-SOFT<span> Jakub Drapała</span></a>
+      <p>AI do dokumentów w firmie: oferty, protokoły, porównania, przetargi, faktury.</p>
+      <p>Dębica · Podkarpackie · zdalnie w całej Polsce<br><a href="tel:+48881087928">+48 881 087 928</a> · <a href="mailto:jakubdrapala@gmail.com">jakubdrapala@gmail.com</a></p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Budownictwo i oferty</p>
+      <ul>
+        <li><a href="/ofertowanie">Ofertowanie z AI</a></li>
+        <li><a href="/protokol-usterek">Protokół usterek</a></li>
+        <li><a href="/porownanie-ofert-wykonawcow">Porównanie ofert wykonawców</a></li>
+        <li><a href="/analiza-swz">Analiza SWZ</a></li>
+        <li><a href="/kosztorysy">Kosztorysy i przedmiary</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Faktury i płatności</p>
+      <ul>
+        <li><a href="/ksef">Faktury z KSeF</a></li>
+        <li><a href="/formaty-bankowe-iso-20022">Formaty bankowe ISO 20022</a></li>
+        <li><a href="/rozrachunki">Rozrachunki</a></li>
+        <li><a href="/audyt-faktur-ksef">Audyt faktur z KSeF</a></li>
+        <li><a href="/marza-gastronomia">Marża w gastronomii</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Pozostałe</p>
+      <ul>
+        <li><a href="/obsluga-zapytan-i-reklamacji">Zapytania i reklamacje</a></li>
+        <li><a href="/narzedzia-na-zamowienie">Narzędzia na zamówienie</a></li>
+        <li><a href="/baza-wiedzy-ai">Baza wiedzy z AI</a></li>
+        <li><a href="/wideo-ai">Piosenki z klipem</a></li>
+        <li><a href="/o-mnie">O mnie</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 J-SOFT Jakub Drapała · <a href="/kontakt">Kontakt</a> · <a href="/uslugi">Wszystkie usługi</a></p>
+</footer>
+
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "882d9c8667b04eb5aa3e356e2c5c215f"}'></script>
+</body>
+</html>

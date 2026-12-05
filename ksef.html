@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://j-soft.me/ksef">
+<meta name="description" content="Opisywanie faktur kosztowych z KSeF, kontrola z umową i zamówieniem, lista przelewów do akceptacji. Stała obsługa albo automat w firmie.">
+<meta property="og:title" content="Faktury z KSeF: opis, kontrola, korekty, przelewy | J-SOFT">
+<meta property="og:description" content="Opisywanie faktur kosztowych z KSeF, kontrola z umową i zamówieniem, lista przelewów do akceptacji. Stała obsługa albo automat w firmie.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://j-soft.me/ksef">
+<meta property="og:site_name" content="J-SOFT">
+<meta property="og:image" content="https://j-soft.me/j-soft-gradient.jpeg">
+<meta property="og:image:alt" content="J-SOFT Jakub Drapała">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Faktury z KSeF: opis, kontrola, korekty, przelewy | J-SOFT">
+<meta name="twitter:description" content="Opisywanie faktur kosztowych z KSeF, kontrola z umową i zamówieniem, lista przelewów do akceptacji. Stała obsługa albo automat w firmie.">
+<meta name="twitter:image" content="https://j-soft.me/j-soft-gradient.jpeg">
+<meta name="theme-color" content="#101f32">
+<title>Faktury z KSeF: opis, kontrola, korekty, przelewy | J-SOFT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
+<link rel="stylesheet" href="/style.css?v=5">
+<script src="/site.js?v=5" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://j-soft.me/ksef#strona",
+      "url": "https://j-soft.me/ksef",
+      "name": "Faktury z KSeF: opis, kontrola, korekty, przelewy | J-SOFT",
+      "description": "Opisywanie faktur kosztowych z KSeF, kontrola z umową i zamówieniem, lista przelewów do akceptacji. Stała obsługa albo automat w firmie.",
+      "inLanguage": "pl-PL",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Person",
+        "@id": "https://j-soft.me/o-mnie#jakub",
+        "name": "Jakub Drapała",
+        "url": "https://j-soft.me/o-mnie"
+      },
+      "about": {
+        "@id": "https://j-soft.me/ksef#usluga"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://j-soft.me/ksef#usluga",
+      "name": "Faktury kosztowe z KSeF: opis, kontrola, przelewy.",
+      "serviceType": "Obsługa faktur kosztowych z KSeF",
+      "description": "Przejmuję albo automatyzuję pracę z fakturami kosztowymi z KSeF: opisanie faktury według Waszych reguł (zlecenie, oddział, umowa), porównanie z umową lub zamówieniem, kontrole kwot, duplikatów i rachunku przed płatnością oraz przygotowanie listy przelewów do akceptacji. Usługa jest dla firm, które księgowość mają w biurze rachunkowym, a obieg faktur prowadzą u siebie.",
+      "url": "https://j-soft.me/ksef",
+      "provider": {
+        "@type": "ProfessionalService",
+        "@id": "https://j-soft.me/#firma",
+        "name": "J-SOFT Jakub Drapała",
+        "url": "https://j-soft.me/",
+        "telephone": "+48881087928",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dębica",
+          "addressRegion": "podkarpackie",
+          "addressCountry": "PL"
+        }
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Polska"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "województwo podkarpackie"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Czym różni się faktura PDF od faktury XML?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF to obraz faktury przeznaczony dla człowieka. Żeby zaksięgować dane z PDF, ktoś musi je przepisać albo użyć OCR, który się myli. XML to faktura zapisana jako dane: każda pozycja, kwota i NIP ma swoje miejsce w strukturze, więc program odczyta ją automatycznie. Krótko: PDF czyta człowiek, XML czyta komputer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co to jest faktura ustrukturyzowana?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To faktura w formacie XML zgodnym ze schematem Ministerstwa Finansów, wystawiona przez KSeF. Wszystkie dane (sprzedawca, nabywca, pozycje, stawki VAT) mają ściśle określone miejsca, więc każdy system odczyta ją tak samo. W obowiązkowym KSeF to ona jest fakturą, a PDF czy wydruk to tylko jej wizualizacja."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Skoro mam PDF-y, to po co mi KSeF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF nie zastępuje wystawienia faktury w KSeF, jeśli obejmuje Cię ten obowiązek. Wdrożenie jest etapowe: pierwszy etap ruszył 1 lutego, a drugi 1 kwietnia 2026 r., ale obowiązują wyjątki. Zakres obowiązku dla swojej firmy sprawdź w wyjaśnieniach Ministerstwa Finansów."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy KSeF sam wykryje błędy i nadużycia na fakturach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie. KSeF sprawdza, czy faktura jest technicznie poprawna, a nie czy jest zasadna. Na danych z KSeF można zbudować własne kontrole: duplikaty, nietypowe kwoty, zmiany cen u dostawców, rachunek spoza białej listy VAT. Opisuję to przy audycie faktur z KSeF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co jeszcze dają dane z KSeF poza wystawianiem faktur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wszystkie faktury firmy w jednym miejscu i w formie danych to materiał do analizy: które faktury są opłacone, a które po terminie, zestawienie kosztów bez ręcznego Excela, historia cen od dostawców. W gastronomii z faktur zakupowych i raportu z kasy da się policzyć marżę na produkcie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy w KSeF można wystawić notę korygującą?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie. Nota korygująca wystawiana przez nabywcę pozostaje poza KSeF. Korektę przez KSeF wystawia sprzedawca, fakturą korygującą."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy potrzebujesz dostępu do naszego programu księgowego?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie zawsze. Często wystarczy eksport faktur i uprawnienie do odczytu w KSeF. Zakres dostępu i sposób przekazania danych ustalamy przed startem."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "J-SOFT",
+          "item": "https://j-soft.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Usługi",
+          "item": "https://j-soft.me/uslugi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Faktury z KSeF",
+          "item": "https://j-soft.me/ksef"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Przejdź do treści</a>
+
+<nav>
+  <a href="/" class="logo">J-SOFT<span> Jakub Drapała</span></a>
+  <div class="nav-links" id="navigation-links">
+    <a href="/uslugi" class="active">Usługi</a>
+    <a href="/o-mnie">O mnie</a>
+    <a href="/blog/">Blog</a>
+    <a href="/kontakt">Kontakt</a>
+  </div>
+  <a href="/kontakt?temat=ksef" class="nav-cta">Opisz, czego potrzebujesz</a>
+  <button class="hamburger" type="button" aria-label="Otwórz menu" aria-controls="navigation-links" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main id="main-content">
+<header class="page-hero">
+  <ol class="breadcrumbs" aria-label="Ścieżka"><li><a href="/">J-SOFT</a></li><li><a href="/uslugi">Usługi</a></li><li aria-current="page">Faktury z KSeF</li></ol>
+  <div class="section-eyebrow">Faktury z KSeF</div>
+  <h1>Faktury kosztowe z KSeF:<br><em>opis, kontrola, przelewy.</em></h1>
+  <p class="page-hero-desc">Praca między odebraniem faktury a przekazaniem jej do biura rachunkowego. Stała obsługa z zewnątrz albo automat u Was.</p>
+  <div class="svc-hero-cta"><a class="btn-gold" href="/kontakt?temat=ksef">Opisz obieg faktur w firmie <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#jak-to-dziala">Jak to działa <span aria-hidden="true">↓</span></a></div>
+</header>
+
+<div class="svc-layout" id="jak-to-dziala">
+<article class="svc-article">
+<p class="svc-answer">Przejmuję albo automatyzuję pracę z fakturami kosztowymi z KSeF: opisanie faktury według Waszych reguł (zlecenie, oddział, umowa), porównanie z umową lub zamówieniem, kontrole kwot, duplikatów i rachunku przed płatnością oraz przygotowanie listy przelewów do akceptacji. Usługa jest dla firm, które księgowość mają w biurze rachunkowym, a obieg faktur prowadzą u siebie.</p>
+<section>
+<h2>Co się dzieje z fakturą kosztową od KSeF do przelewu?</h2>
+<p>W większości firm to pięć etapów: odebranie faktury, opisanie (do czego dotyczy), akceptacja przez osobę odpowiedzialną, przygotowanie płatności i przekazanie dokumentów do biura rachunkowego. KSeF zmienia tylko pierwszy z nich. Reszta zostaje w firmie i to tę pracę mogę przejąć albo zautomatyzować.</p>
+</section>
+<section>
+<h2>Co sprawdzić przed zapłaceniem faktury?</h2>
+<p>Między innymi, czy faktura nie jest duplikatem, czy kwota zgadza się z umową lub zamówieniem, czy dane sprzedawcy są poprawne i czy rachunek jest na białej liście VAT. Szczegółowo opisałem to w artykule <a href="/blog/ksef-faktury-kosztowe-kontrole-przed-platnoscia">KSeF i faktury kosztowe: 5 kontroli przed płatnością</a>, a w <a href="/demo-ksef">interaktywnym demo</a> widać, jak takie kontrole działają na przykładowej fakturze.</p>
+</section>
+<section>
+<h2>Jak skorygować fakturę w KSeF?</h2>
+<p>Fakturą korygującą wystawioną w KSeF. Faktury przyjętej przez KSeF nie da się poprawić ani usunąć, więc sprzedawca wystawia nową e-fakturę typu korygującego (w strukturze to rodzaj „KOR”) i wskazuje w niej fakturę pierwotną: jej numer, datę i numer KSeF. Jeśli faktura pierwotna powstała poza KSeF, korekta to zaznacza. Krok po kroku:</p>
+<ol>
+<li>Ustal, czego dotyczy błąd: kwoty, stawki, ilości, danych nabywcy czy całej faktury.</li>
+<li>W programie do fakturowania wybierz korektę do faktury pierwotnej, tak żeby dane faktury korygowanej (w tym numer KSeF) uzupełniły się same.</li>
+<li>Wpisz stan przed korektą i po korekcie albo różnice, zgodnie z tym, jak program prezentuje korektę, oraz przyczynę korekty.</li>
+<li>Wyślij korektę do KSeF i sprawdź, czy dostała własny numer KSeF.</li>
+</ol>
+<p>Przy fakturach kosztowych ważne jest to, co dzieje się po odebraniu korekty: musi trafić do tej samej sprawy co faktura pierwotna, zanim ktoś zapłaci pełną kwotę. Opisałem to w artykule <a href="/blog/ksef-faktury-korygujace-kontrola-procesu">KSeF i faktury korygujące: jak opanować wyjątki w procesie</a>. Szczegółowe zasady wystawiania korekt są w materiałach Ministerstwa Finansów na <a href="https://ksef.podatki.gov.pl/">ksef.podatki.gov.pl</a>.</p>
+</section>
+<section>
+<h2>Jak wygląda automatyczna kontrola faktury?</h2>
+<p>Jak w <a href="/demo-ksef">interaktywnym demo kontroli faktury</a>: przykładowa faktura (fikcyjne dane) przechodzi kolejno przez pięć kontroli: zgodność XML z PDF, kwoty, NIP, rachunek na białej liście VAT i duplikaty, a na końcu widać, które pozycje trafiają do wyjaśnienia. To ten sam mechanizm, który ustawiam w firmie na prawdziwych fakturach.</p>
+<p><a class="btn-gold" href="/demo-ksef" style="color: var(--navy); margin-top: 6px;">Uruchom demo kontroli faktury <span class="arr" aria-hidden="true">↗</span></a></p>
+</section>
+<section>
+<h2>Stała obsługa czy automat w firmie?</h2>
+<p>Przy stałej obsłudze co miesiąc przygotowuję opisane faktury i listę przelewów, a Wy akceptujecie. Płacicie za wykonaną pracę, bez kosztów etatu, rekrutacji i zastępstw na urlop. Przy automacie ustawiam reguły i kontrole w firmie, a do ludzi trafiają tylko rozbieżności. Zakres i cena są znane przed startem w obu wariantach.</p>
+</section>
+<section>
+<h2>Skąd znam obieg faktur?</h2>
+<p>Od sierpnia 2026 r. samodzielnie prowadzę księgowość własnej firmy, łącznie z KSeF. Od 2021 r. programuję systemy płatności w jednym z pięciu największych banków w Polsce. <a href="/o-mnie">Więcej o mnie</a>.</p>
+</section>
+<section class="svc-not">
+<h2>Czego to nie robi?</h2>
+<ul>
+<li>Nie prowadzę ksiąg i nie doradzam podatkowo. Nie zastępuję biura rachunkowego.</li>
+<li>Nie zatwierdzam i nie wykonuję płatności. Akceptacja przelewów zostaje w firmie.</li>
+<li>Nie rozstrzygam rozbieżności z dostawcami. Przygotowuję je do decyzji.</li>
+</ul>
+</section>
+<section>
+<h2>Jak wygląda współpraca?</h2>
+<ol class="svc-steps">
+<li><strong>Opis obiegu.</strong> Skąd przychodzą faktury, kto je opisuje, jak wygląda akceptacja i płatność. Pierwsza rozmowa jest bezpłatna.</li>
+<li><strong>Reguły i kontrole.</strong> Ustalamy wymiary opisu, kontrole i sposób akceptacji.</li>
+<li><strong>Pierwszy miesiąc.</strong> Obsługa albo automat na prawdziwych fakturach, z kontrolą wyników.</li>
+<li><strong>Stała praca.</strong> Co miesiąc ten sam wynik do akceptacji, poprawki reguł, gdy zmienia się firma.</li>
+</ol>
+</section>
+<section>
+<h2>Ile to kosztuje?</h2>
+<div class="svc-price"><p><strong>Stała cena ustalana przed startem</strong>, zależna od liczby faktur w miesiącu, liczby wymiarów opisu i kontroli. Automat wyceniam osobno, ze stałą kwotą za wdrożenie i utrzymanie.</p></div>
+</section>
+<section class="svc-faq">
+<h2>Najczęstsze pytania</h2>
+<div class="faq-group">
+<details class="faq-item"><summary>Czym różni się faktura PDF od faktury XML?</summary><div class="faq-answer"><p>PDF to obraz faktury przeznaczony dla człowieka. Żeby zaksięgować dane z PDF, ktoś musi je przepisać albo użyć OCR, który się myli. XML to faktura zapisana jako dane: każda pozycja, kwota i NIP ma swoje miejsce w strukturze, więc program odczyta ją automatycznie. Krótko: PDF czyta człowiek, XML czyta komputer.</p></div></details>
+<details class="faq-item"><summary>Co to jest faktura ustrukturyzowana?</summary><div class="faq-answer"><p>To faktura w formacie XML zgodnym ze schematem Ministerstwa Finansów, wystawiona przez KSeF. Wszystkie dane (sprzedawca, nabywca, pozycje, stawki VAT) mają ściśle określone miejsca, więc każdy system odczyta ją tak samo. W obowiązkowym KSeF to ona jest fakturą, a PDF czy wydruk to tylko jej wizualizacja.</p></div></details>
+<details class="faq-item"><summary>Skoro mam PDF-y, to po co mi KSeF?</summary><div class="faq-answer"><p>PDF nie zastępuje wystawienia faktury w KSeF, jeśli obejmuje Cię ten obowiązek. Wdrożenie jest etapowe: pierwszy etap ruszył 1 lutego, a drugi 1 kwietnia 2026 r., ale obowiązują wyjątki. Zakres obowiązku dla swojej firmy sprawdź w <a href="https://ksef.podatki.gov.pl/wyjasnienia/1-kwietnia-rusza-ii-etap-wdrozenia-krajowego-systemu-e-faktur">wyjaśnieniach Ministerstwa Finansów</a>.</p></div></details>
+<details class="faq-item"><summary>Czy KSeF sam wykryje błędy i nadużycia na fakturach?</summary><div class="faq-answer"><p>Nie. KSeF sprawdza, czy faktura jest technicznie poprawna, a nie czy jest zasadna. Na danych z KSeF można zbudować własne kontrole: duplikaty, nietypowe kwoty, zmiany cen u dostawców, rachunek spoza białej listy VAT. Opisuję to przy <a href="/audyt-faktur-ksef">audycie faktur z KSeF</a>.</p></div></details>
+<details class="faq-item"><summary>Co jeszcze dają dane z KSeF poza wystawianiem faktur?</summary><div class="faq-answer"><p>Wszystkie faktury firmy w jednym miejscu i w formie danych to materiał do analizy: które faktury są opłacone, a które po terminie, zestawienie kosztów bez ręcznego Excela, historia cen od dostawców. W gastronomii z faktur zakupowych i raportu z kasy da się policzyć <a href="/marza-gastronomia">marżę na produkcie</a>.</p></div></details>
+<details class="faq-item"><summary>Czy w KSeF można wystawić notę korygującą?</summary><div class="faq-answer"><p>Nie. Nota korygująca wystawiana przez nabywcę pozostaje poza KSeF. Korektę przez KSeF wystawia sprzedawca, fakturą korygującą.</p></div></details>
+<details class="faq-item"><summary>Czy potrzebujesz dostępu do naszego programu księgowego?</summary><div class="faq-answer"><p>Nie zawsze. Często wystarczy eksport faktur i uprawnienie do odczytu w KSeF. Zakres dostępu i sposób przekazania danych ustalamy przed startem.</p></div></details>
+</div>
+</section>
+<p class="svc-updated">Ostatnia aktualizacja: <time datetime="2026-12-05">5 grudnia 2026</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
+</article>
+
+<aside class="svc-aside" aria-label="W skrócie">
+<div class="svc-aside-box is-dark">
+<p class="svc-aside-title">W skrócie</p>
+<dl class="svc-facts">
+<dt>Dla kogo</dt><dd>Firmy z księgowością w biurze, które same opisują i akceptują faktury</dd>
+<dt>Na wejściu</dt><dd>Faktury z KSeF (XML), umowy, zamówienia, reguły opisu</dd>
+<dt>Na wyjściu</dt><dd>Opisane faktury, lista rozbieżności, lista przelewów do akceptacji</dd>
+<dt>Cena</dt><dd>Stała, ustalana przed startem</dd>
+</dl>
+<a class="btn-gold" href="/kontakt?temat=ksef">Opisz obieg faktur w firmie <span class="arr" aria-hidden="true">↗</span></a>
+</div>
+<div class="svc-aside-box">
+<p class="svc-aside-title">Powiązane usługi</p>
+<ul class="svc-links">
+<li><a href="/audyt-faktur-ksef">Audyt faktur z KSeF</a></li>
+<li><a href="/rozrachunki">Rozrachunki</a></li>
+<li><a href="/formaty-bankowe-iso-20022">Formaty bankowe ISO 20022</a></li>
+<li><a href="/marza-gastronomia">Marża w gastronomii</a></li>
+</ul>
+<p class="svc-aside-title">Na blogu</p><ul class="svc-links"><li><a href="/blog/ksef-faktury-kosztowe-kontrole-przed-platnoscia">KSeF i faktury kosztowe: 5 kontroli przed płatnością</a></li>
+<li><a href="/blog/ksef-faktury-korygujace-kontrola-procesu">KSeF i faktury korygujące: jak opanować wyjątki</a></li></ul>
+<p class="svc-aside-title">Demo</p><ul class="svc-links"><li><a href="/demo-ksef">Zobacz demo kontroli faktury</a></li></ul>
+</div>
+</aside>
+</div>
+
+<div class="cta-section"><div><h2 class="cta-title">Opisz, jak to wygląda<br><em>u Ciebie.</em></h2><div class="cta-sub">Wystarczy kilka zdań. Odpowiadam z propozycją i wyceną, zwykle w 1–2 dni robocze. Pierwsza rozmowa jest bezpłatna.</div></div><a href="/kontakt?temat=ksef" class="btn-gold">Opisz obieg faktur w firmie <span class="arr" aria-hidden="true">↗</span></a></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="/" class="footer-logo">J-SOFT<span> Jakub Drapała</span></a>
+      <p>AI do dokumentów w firmie: oferty, protokoły, porównania, przetargi, faktury.</p>
+      <p>Dębica · Podkarpackie · zdalnie w całej Polsce<br><a href="tel:+48881087928">+48 881 087 928</a> · <a href="mailto:jakubdrapala@gmail.com">jakubdrapala@gmail.com</a></p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Budownictwo i oferty</p>
+      <ul>
+        <li><a href="/ofertowanie">Ofertowanie z AI</a></li>
+        <li><a href="/protokol-usterek">Protokół usterek</a></li>
+        <li><a href="/porownanie-ofert-wykonawcow">Porównanie ofert wykonawców</a></li>
+        <li><a href="/analiza-swz">Analiza SWZ</a></li>
+        <li><a href="/kosztorysy">Kosztorysy i przedmiary</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Faktury i płatności</p>
+      <ul>
+        <li><a href="/ksef">Faktury z KSeF</a></li>
+        <li><a href="/formaty-bankowe-iso-20022">Formaty bankowe ISO 20022</a></li>
+        <li><a href="/rozrachunki">Rozrachunki</a></li>
+        <li><a href="/audyt-faktur-ksef">Audyt faktur z KSeF</a></li>
+        <li><a href="/marza-gastronomia">Marża w gastronomii</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Pozostałe</p>
+      <ul>
+        <li><a href="/obsluga-zapytan-i-reklamacji">Zapytania i reklamacje</a></li>
+        <li><a href="/narzedzia-na-zamowienie">Narzędzia na zamówienie</a></li>
+        <li><a href="/baza-wiedzy-ai">Baza wiedzy z AI</a></li>
+        <li><a href="/wideo-ai">Piosenki z klipem</a></li>
+        <li><a href="/o-mnie">O mnie</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 J-SOFT Jakub Drapała · <a href="/kontakt">Kontakt</a> · <a href="/uslugi">Wszystkie usługi</a></p>
+</footer>
+
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "882d9c8667b04eb5aa3e356e2c5c215f"}'></script>
+</body>
+</html>

@@ -1,5 +1,6 @@
-User-agent: *
-Allow: /
+# Cloudflare dokleja na górze własną grupę User-agent: * (Content-Signal) i blokadę botów treningowych AI.
+# Tu tylko boty SEO, których nie ma na liście Cloudflare. Boty wyszukiwarek (Googlebot, Bingbot) i wyszukiwania AI mają wstęp.
+# Content-Signal ai-input=yes ustawia się w panelu Cloudflare, nie w tym pliku.
 
 Sitemap: https://j-soft.me/sitemap.xml
 
@@ -26,12 +27,6 @@ User-agent: DataForSeoBot
 Disallow: /
 
 User-agent: serpstatbot
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
-
-User-agent: PetalBot
 Disallow: /
 
 User-agent: Sogou

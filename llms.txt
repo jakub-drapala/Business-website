@@ -1,0 +1,34 @@
+# J-SOFT Jakub Drapała
+
+> AI do dokumentów w firmie: oferty, protokoły usterek, porównania ofert, przetargi, kosztorysy i faktury z KSeF. Jakub Drapała, programista systemów płatności w banku (od 2021) i były kosztorysant generalnego wykonawcy (3,5 roku). Dębica, województwo podkarpackie, praca zdalna w całej Polsce.
+
+Każda usługa ma osobną stronę z opisem wyniku, ograniczeń, przebiegu współpracy, zasady wyceny i FAQ. Wynik AI zawsze sprawdza człowiek. J-SOFT nie prowadzi ksiąg, nie doradza podatkowo i nie ma uprawnień budowlanych.
+
+## Budownictwo i oferty
+
+- [Ofertowanie z AI](https://j-soft.me/ofertowanie): Od zapytania ofertowego do szkicu oferty
+- [Protokół usterek](https://j-soft.me/protokol-usterek): PDF i lista usterek ze zdjęć i głosówek
+- [Porównanie ofert wykonawców](https://j-soft.me/porownanie-ofert-wykonawcow): Zestawienie ofert i kosztorysów pozycja po pozycji
+- [Analiza SWZ](https://j-soft.me/analiza-swz): Streszczenie przetargu, dokumenty, ryzyka, terminy
+- [Kosztorysy i przedmiary](https://j-soft.me/kosztorysy): Sporządzanie i kontrola kosztorysów
+
+## Faktury i płatności
+
+- [Faktury z KSeF](https://j-soft.me/ksef): Opisywanie, kontrola i przelewy
+- [Formaty bankowe ISO 20022](https://j-soft.me/formaty-bankowe-iso-20022): Poradnik: pain.001, camt.053, terminy
+- [Rozrachunki](https://j-soft.me/rozrachunki): Nierozliczone wpłaty i dopasowanie przelewów
+- [Audyt faktur z KSeF](https://j-soft.me/audyt-faktur-ksef): Duplikaty i anomalie w fakturach kosztowych
+- [Marża w gastronomii](https://j-soft.me/marza-gastronomia): Marża na produkcie z KSeF i raportu z kasy
+
+## Pozostałe
+
+- [Zapytania i reklamacje](https://j-soft.me/obsluga-zapytan-i-reklamacji): Klasyfikacja maili, szkice odpowiedzi, rejestr
+- [Narzędzia na zamówienie](https://j-soft.me/narzedzia-na-zamowienie): Panele, integracje, raporty z kilku źródeł
+- [Baza wiedzy z AI](https://j-soft.me/baza-wiedzy-ai): Wyszukiwanie w dokumentach firmy ze źródłami
+- [Piosenki z klipem](https://j-soft.me/wideo-ai): Piosenka o firmie lub na okazję, z teledyskiem
+
+## O firmie
+
+- [O mnie](https://j-soft.me/o-mnie): doświadczenie, kompetencje, sposób pracy
+- [Kontakt](https://j-soft.me/kontakt): formularz, telefon +48 881 087 928
+- [Blog](https://j-soft.me/blog/): artykuły o KSeF, rozrachunkach i AI w firmie

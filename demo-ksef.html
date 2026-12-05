@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="canonical" href="https://j-soft.me/demo-ksef.html">
+<link rel="canonical" href="https://j-soft.me/demo-ksef">
 <meta name="description" content="Interaktywne demo: 5 kontroli faktury z KSeF przed płatnością — zgodność XML z PDF, kwoty, NIP, biała lista VAT i duplikaty. Dane fikcyjne, mechanizmy prawdziwe.">
 <meta property="og:title" content="Demo: kontrola faktury z KSeF przed płatnością | J-SOFT">
 <meta property="og:description" content="Zobacz, jak automat sprawdza fakturę kosztową zanim ktokolwiek zleci przelew. 5 kontroli, dane fikcyjne, mechanizmy prawdziwe.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
-<meta property="og:url" content="https://j-soft.me/demo-ksef.html">
+<meta property="og:url" content="https://j-soft.me/demo-ksef">
 <meta property="og:site_name" content="J-SOFT">
 <meta property="og:image" content="https://j-soft.me/j-soft-gradient.jpeg">
 <meta name="theme-color" content="#101f32">
@@ -19,21 +19,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
-<link rel="stylesheet" href="style.css?v=4">
-<script src="site.js?v=4" defer></script>
-<script src="demo-ksef.js" defer></script>
+<link rel="stylesheet" href="/style.css?v=5">
+<script src="/site.js?v=5" defer></script>
+<script src="/demo-ksef.js" defer></script>
 </head>
 <body>
 
 <nav>
-  <a href="index.html" class="logo">J-SOFT<span> Jakub Drapała</span></a>
+  <a href="/" class="logo">J-SOFT<span> Jakub Drapała</span></a>
   <div class="nav-links" id="navigation-links">
-    <a href="uslugi.html">Usługi</a>
-    <a href="doswiadczenie.html">Doświadczenie</a>
-    <a href="kontakt.html">Kontakt</a>
+    <a href="/uslugi" class="active">Usługi</a>
+    <a href="/o-mnie">O mnie</a>
     <a href="/blog/">Blog</a>
+    <a href="/kontakt">Kontakt</a>
   </div>
-  <a href="kontakt.html" class="nav-cta">Opisz proces</a>
+  <a href="/kontakt" class="nav-cta">Opisz, czego potrzebujesz</a>
   <button class="hamburger" type="button" aria-label="Otwórz menu" aria-controls="navigation-links" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
@@ -43,6 +43,7 @@
   <div class="section-eyebrow">Demo</div>
   <h1>Kontrola faktury<br><em>przed płatnością</em></h1>
   <p class="page-hero-desc">Tak działa automatyczna kontrola faktury kosztowej pobranej z KSeF — pięć sprawdzeń, zanim ktokolwiek zleci przelew. Wszystkie dane poniżej są fikcyjne; mechanizmy kontroli są prawdziwe.</p>
+  <p class="page-hero-desc" style="margin-top: 14px;">To demo jest częścią usługi <a href="/ksef" style="color: var(--gold-light);">Faktury z KSeF: opisywanie, kontrola, korekty i przelewy</a>.</p>
 </div>
 
 <div class="divider"></div>
@@ -51,7 +52,7 @@
   <p class="demo-note">Dane przykładowe — firma, NIP i rachunek są fikcyjne. Biała lista VAT jest w tym demo symulowana lokalnie; w realnym wdrożeniu sprawdza ją API Ministerstwa Finansów.</p>
 
   <noscript>
-    <p class="demo-note">To demo wymaga JavaScriptu. Opis wszystkich pięciu kontroli znajdziesz w artykule <a href="blog/ksef-faktury-kosztowe-kontrole-przed-platnoscia.html">KSeF i faktury kosztowe: 5 kontroli przed płatnością</a>.</p>
+    <p class="demo-note">To demo wymaga JavaScriptu. Opis wszystkich pięciu kontroli znajdziesz w artykule <a href="/blog/ksef-faktury-kosztowe-kontrole-przed-platnoscia">KSeF i faktury kosztowe: 5 kontroli przed płatnością</a>.</p>
   </noscript>
 
   <div class="demo-wrap">
@@ -99,16 +100,53 @@
     <p id="demo-summary-line" class="demo-summary-line"></p>
     <p class="demo-summary-note">W realnym wdrożeniu te kontrole działają automatycznie dla każdej faktury pobranej z KSeF — wynik trafia do osoby, która zatwierdza płatność. Kontrola nie zastępuje księgowej: podpowiada, gdzie spojrzeć, zanim pieniądze wyjdą z firmy.</p>
     <div class="demo-summary-links">
-      <a href="blog/ksef-faktury-kosztowe-kontrole-przed-platnoscia.html">Przeczytaj artykuł o tych kontrolach</a>
-      <a href="kontakt.html" class="btn-gold">Chcę taką kontrolę u siebie <span class="arr">→</span></a>
+      <a href="/blog/ksef-faktury-kosztowe-kontrole-przed-platnoscia">Przeczytaj artykuł o tych kontrolach</a>
+      <a href="/ksef" class="btn-outline" style="color: var(--navy); border-color: var(--line);">Zobacz usługę Faktury z KSeF</a>
+      <a href="/kontakt?temat=ksef" class="btn-gold">Chcę taką kontrolę u siebie <span class="arr">→</span></a>
     </div>
   </div>
 </div>
 
-<footer>
-  <a href="index.html" class="footer-logo">J-SOFT<span> Jakub Drapała</span></a>
-  <p>© 2026 · J-SOFT · Faktury · Płatności · Rozrachunki</p>
-  <p>Dębica · Podkarpackie · cała Polska zdalnie</p>
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="/" class="footer-logo">J-SOFT<span> Jakub Drapała</span></a>
+      <p>AI do dokumentów w firmie: oferty, protokoły, porównania, przetargi, faktury.</p>
+      <p>Dębica · Podkarpackie · zdalnie w całej Polsce<br><a href="tel:+48881087928">+48 881 087 928</a> · <a href="mailto:jakubdrapala@gmail.com">jakubdrapala@gmail.com</a></p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Budownictwo i oferty</p>
+      <ul>
+        <li><a href="/ofertowanie">Ofertowanie z AI</a></li>
+        <li><a href="/protokol-usterek">Protokół usterek</a></li>
+        <li><a href="/porownanie-ofert-wykonawcow">Porównanie ofert wykonawców</a></li>
+        <li><a href="/analiza-swz">Analiza SWZ</a></li>
+        <li><a href="/kosztorysy">Kosztorysy i przedmiary</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Faktury i płatności</p>
+      <ul>
+        <li><a href="/ksef">Faktury z KSeF</a></li>
+        <li><a href="/formaty-bankowe-iso-20022">Formaty bankowe ISO 20022</a></li>
+        <li><a href="/rozrachunki">Rozrachunki</a></li>
+        <li><a href="/audyt-faktur-ksef">Audyt faktur z KSeF</a></li>
+        <li><a href="/marza-gastronomia">Marża w gastronomii</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Pozostałe</p>
+      <ul>
+        <li><a href="/obsluga-zapytan-i-reklamacji">Zapytania i reklamacje</a></li>
+        <li><a href="/narzedzia-na-zamowienie">Narzędzia na zamówienie</a></li>
+        <li><a href="/baza-wiedzy-ai">Baza wiedzy z AI</a></li>
+        <li><a href="/wideo-ai">Piosenki z klipem</a></li>
+        <li><a href="/o-mnie">O mnie</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 J-SOFT Jakub Drapała · <a href="/kontakt">Kontakt</a> · <a href="/uslugi">Wszystkie usługi</a></p>
 </footer>
 
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "882d9c8667b04eb5aa3e356e2c5c215f"}'></script>

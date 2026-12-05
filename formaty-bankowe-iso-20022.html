@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://j-soft.me/formaty-bankowe-iso-20022">
+<meta name="description" content="Poradnik: pain.001.001.09 zamiast starych formatów, camt.053 zamiast MT940, adres ustrukturyzowany, Elixir na ISO 20022, VoP. Terminy i źródła.">
+<meta property="og:title" content="ISO 20022 w polskich bankach: pain.001, camt.053 | J-SOFT">
+<meta property="og:description" content="Poradnik: pain.001.001.09 zamiast starych formatów, camt.053 zamiast MT940, adres ustrukturyzowany, Elixir na ISO 20022, VoP. Terminy i źródła.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://j-soft.me/formaty-bankowe-iso-20022">
+<meta property="og:site_name" content="J-SOFT">
+<meta property="og:image" content="https://j-soft.me/j-soft-gradient.jpeg">
+<meta property="og:image:alt" content="J-SOFT Jakub Drapała">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ISO 20022 w polskich bankach: pain.001, camt.053 | J-SOFT">
+<meta name="twitter:description" content="Poradnik: pain.001.001.09 zamiast starych formatów, camt.053 zamiast MT940, adres ustrukturyzowany, Elixir na ISO 20022, VoP. Terminy i źródła.">
+<meta name="twitter:image" content="https://j-soft.me/j-soft-gradient.jpeg">
+<meta name="theme-color" content="#101f32">
+<title>ISO 20022 w polskich bankach: pain.001, camt.053 | J-SOFT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
+<link rel="stylesheet" href="/style.css?v=5">
+<script src="/site.js?v=5" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://j-soft.me/formaty-bankowe-iso-20022#strona",
+      "url": "https://j-soft.me/formaty-bankowe-iso-20022",
+      "name": "ISO 20022 w polskich bankach: pain.001, camt.053 | J-SOFT",
+      "description": "Poradnik: pain.001.001.09 zamiast starych formatów, camt.053 zamiast MT940, adres ustrukturyzowany, Elixir na ISO 20022, VoP. Terminy i źródła.",
+      "inLanguage": "pl-PL",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@type": "Person",
+        "@id": "https://j-soft.me/o-mnie#jakub",
+        "name": "Jakub Drapała",
+        "url": "https://j-soft.me/o-mnie"
+      },
+      "about": {
+        "@id": "https://j-soft.me/formaty-bankowe-iso-20022#usluga"
+      },
+      "headline": "Formaty bankowe ISO 20022: co się zmienia i kiedy."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://j-soft.me/formaty-bankowe-iso-20022#usluga",
+      "name": "Formaty bankowe ISO 20022: co się zmienia i kiedy.",
+      "serviceType": "Konsultacje: formaty bankowe ISO 20022",
+      "description": "ISO 20022 to standard komunikatów bankowych w XML, który zastępuje stare formaty: przelewy zlecane plikiem przechodzą na pain.001 (w wersji 09), a wyciągi z MT940 na camt.053. Zmiana dotyczy głównie firm, które eksportują przelewy z ERP lub importują wyciągi do programu księgowego, oraz dostawców i partnerów wdrożeniowych tych programów. Poniżej terminy według źródeł banków i KIR na 5 grudnia 2026 r. Część z nich się przesuwa, więc przed decyzją sprawdź komunikat swojego banku.",
+      "url": "https://j-soft.me/formaty-bankowe-iso-20022",
+      "provider": {
+        "@type": "ProfessionalService",
+        "@id": "https://j-soft.me/#firma",
+        "name": "J-SOFT Jakub Drapała",
+        "url": "https://j-soft.me/",
+        "telephone": "+48881087928",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dębica",
+          "addressRegion": "podkarpackie",
+          "addressCountry": "PL"
+        }
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Polska"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "województwo podkarpackie"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Czy MT940 przestanie działać?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "W Polsce nie ma jednego terminu wycofania MT940. Banki zalecają przejście na camt.053, a w sieci SWIFT MT940 ma działać do IV kwartału 2028 r. (według mBanku). Termin w Twoim banku sprawdź w jego komunikatach."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy mała firma musi coś zrobić?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jeśli zleca przelewy ręcznie w bankowości internetowej, zwykle nie. Jeśli eksportuje przelewy z programu do pliku albo importuje wyciągi, powinna zapytać dostawcę programu o obsługę nowych formatów."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co mogę zautomatyzować, mając wyciągi camt.053?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Przede wszystkim dopasowanie wpłat do faktur, bo camt.053 ma pełniejsze dane nadawcy i tytułu. Do tego bieżący obraz płatności: co weszło, co wyszło, co jest po terminie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czym jest Elixir i dlaczego przechodzi na ISO 20022?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elixir to system rozliczeń przelewów krajowych w złotych prowadzony przez KIR. Przejście na ISO 20022 ujednolica go z systemami europejskimi. Według dostępnych źródeł ma nastąpić między pierwszą połową 2027 a II kwartałem 2028 r."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "J-SOFT",
+          "item": "https://j-soft.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Usługi",
+          "item": "https://j-soft.me/uslugi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Formaty bankowe ISO 20022",
+          "item": "https://j-soft.me/formaty-bankowe-iso-20022"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Przejdź do treści</a>
+
+<nav>
+  <a href="/" class="logo">J-SOFT<span> Jakub Drapała</span></a>
+  <div class="nav-links" id="navigation-links">
+    <a href="/uslugi" class="active">Usługi</a>
+    <a href="/o-mnie">O mnie</a>
+    <a href="/blog/">Blog</a>
+    <a href="/kontakt">Kontakt</a>
+  </div>
+  <a href="/kontakt?temat=formaty-bankowe-iso-20022" class="nav-cta">Opisz, czego potrzebujesz</a>
+  <button class="hamburger" type="button" aria-label="Otwórz menu" aria-controls="navigation-links" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main id="main-content">
+<header class="page-hero">
+  <ol class="breadcrumbs" aria-label="Ścieżka"><li><a href="/">J-SOFT</a></li><li><a href="/uslugi">Usługi</a></li><li aria-current="page">Formaty bankowe ISO 20022</li></ol>
+  <div class="section-eyebrow">Poradnik · formaty bankowe</div>
+  <h1>Formaty bankowe ISO 20022:<br><em>co się zmienia i kiedy.</em></h1>
+  <p class="page-hero-desc">pain.001, camt.053, adres ustrukturyzowany, Elixir, VoP. Stan na 5 grudnia 2026 r., ze źródłami.</p>
+  <div class="svc-hero-cta"><a class="btn-gold" href="/kontakt?temat=formaty-bankowe-iso-20022">Opisz, jakie formaty Was dotyczą <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#jak-to-dziala">Przejdź do treści <span aria-hidden="true">↓</span></a></div>
+</header>
+
+<div class="svc-layout" id="jak-to-dziala">
+<article class="svc-article">
+<p class="svc-answer">ISO 20022 to standard komunikatów bankowych w XML, który zastępuje stare formaty: przelewy zlecane plikiem przechodzą na pain.001 (w wersji 09), a wyciągi z MT940 na camt.053. Zmiana dotyczy głównie firm, które eksportują przelewy z ERP lub importują wyciągi do programu księgowego, oraz dostawców i partnerów wdrożeniowych tych programów. Poniżej terminy według źródeł banków i KIR na 5 grudnia 2026 r. Część z nich się przesuwa, więc przed decyzją sprawdź komunikat swojego banku.</p>
+<section>
+<h2>Co to jest ISO 20022?</h2>
+<p>Międzynarodowy standard wymiany danych finansowych, czyli wspólny język, w którym banki opisują przelewy, wyciągi i statusy płatności. Zamiast skrótowych pól tekstowych używa struktury XML, w której każda informacja (nadawca, odbiorca, tytuł, kwota) ma jednoznaczne miejsce. Przechodzi na niego cały świat płatności, ze SWIFT na czele, a stopniowo także polskie banki i system Elixir.</p>
+</section>
+<section>
+<h2>Jakie terminy zmian obowiązują w Polsce?</h2>
+<div class="svc-table-wrap"><table>
+<thead><tr><th>Zmiana</th><th>Termin (stan na 5.12.2026)</th><th>Źródło</th></tr></thead>
+<tbody>
+<tr><td>Adres ustrukturyzowany w przelewach zagranicznych (SWIFT)</td><td>Miał obowiązywać od 14.11.2026, SWIFT go przełożył. Nowa data ma być ogłoszona w połowie grudnia 2026</td><td><a href="https://www.mbank.pl/komunikaty/klienci-msp-i-korporacje/zmiany-w-platnosciach-zagranicznych/">mBank</a></td></tr>
+<tr><td>Import przelewów: pain.001.001.09 zamiast MT101/MT103 i pain.001.001.03</td><td>Banki wycofują stare formaty importu, np. PKO BP</td><td><a href="https://www.pkobp.pl/aktualnosci/zmiany-w-przelewach-zagranicznych-zwiazane-z-norma-iso-20022">PKO BP</a></td></tr>
+<tr><td>Przyjmowanie przelewów natychmiastowych w euro przez banki spoza strefy euro</td><td>od 9.01.2027</td><td><a href="https://www.mbank.pl/en/help/iso/sepa-instant/">mBank</a></td></tr>
+<tr><td>Weryfikacja odbiorcy (VoP)</td><td>w Polsce do 9.07.2027, część banków wcześniej (PKO BP od IX 2026)</td><td><a href="https://www.kir.pl/en/news/poles-see-vop-as-additional-protection-against-transfer-errors-and-fraud-findings-from-a-kir-and-zbp-survey,1800">KIR</a></td></tr>
+<tr><td>Elixir na ISO 20022</td><td>według bank.pl pierwsza połowa 2027, według mBanku pełne przejście w II kwartale 2028</td><td><a href="https://bank.pl/migracja-elixir-do-iso-20022/">bank.pl</a>, <a href="https://www.mbank.pl/en/help/iso/">mBank</a></td></tr>
+<tr><td>Wyciągi MT940 → camt.053</td><td>Bez krajowego terminu wycofania. Banki zalecają camt.053, w sieci SWIFT MT940 do IV kwartału 2028</td><td><a href="https://www.mbank.pl/pomoc/akty-prawne/iso/wyciagi/">mBank</a></td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2>Co to jest MT940 i czym go zastąpi camt.053?</h2>
+<p>MT940 to format elektronicznego wyciągu bankowego używany od dekad: plik tekstowy z listą operacji, który firmy importują do programów księgowych. Ma mało miejsca na szczegóły przelewu, a każdy bank wypełnia go trochę inaczej. Jego następcą jest rodzina komunikatów CAMT: <strong>camt.053</strong> to wyciąg dzienny, <strong>camt.052</strong> raport w ciągu dnia, a <strong>camt.054</strong> powiadomienia o uznaniach i obciążeniach. CAMT niesie pełne dane nadawcy, referencje i kody opłat, więc automatyczne rozliczanie wpłat jest dokładniejsze.</p>
+</section>
+<section>
+<h2>Co to jest pain.001.001.09?</h2>
+<p>To wersja komunikatu ISO 20022, w którym firma przekazuje bankowi paczkę przelewów do wykonania, np. eksport z ERP. Banki przechodzą ze starszej wersji pain.001.001.03 i formatów MT101/MT103 na wersję 09, między innymi dlatego, że obsługuje ona adres ustrukturyzowany. Jeśli Wasz program eksportuje przelewy do pliku, dostawca programu musi wspierać nową wersję.</p>
+</section>
+<section>
+<h2>Co to jest adres ustrukturyzowany?</h2>
+<p>Adres odbiorcy przelewu zagranicznego zapisany w osobnych polach (ulica, numer, kod, miasto, kraj), a nie w jednej linii tekstu. SWIFT wymaga go w przelewach transgranicznych, a termin, który miał obowiązywać od 14 listopada 2026 r., został przełożony. Dla firmy oznacza to uporządkowanie danych adresowych kontrahentów zagranicznych w programie, z którego eksportuje przelewy.</p>
+</section>
+<section>
+<h2>Co to jest VoP (weryfikacja odbiorcy)?</h2>
+<p>Sprawdzenie przed wysłaniem przelewu, czy nazwa odbiorcy zgadza się z nazwą posiadacza rachunku. Bank pokazuje wynik: zgodność, częściowa zgodność albo brak zgodności. W Polsce banki muszą to wdrożyć do 9 lipca 2027 r., niektóre robią to wcześniej. Przy przelewach z pliku dobrze mieć w bazie kontrahentów pełne, aktualne nazwy.</p>
+</section>
+<section>
+<h2>Co te zmiany oznaczają dla firmy?</h2>
+<p>Jeśli przelewy zlecacie ręcznie w bankowości internetowej, większość zmian przejdzie bez Waszego udziału. Uwagi wymagają trzy sytuacje: eksport przelewów z ERP lub programu księgowego do pliku, import wyciągów MT940 do programu i przelewy zagraniczne z danymi kontrahentów zapisanymi w jednej linii. Wtedy warto zapytać dostawcę programu o obsługę pain.001.001.09 i camt.053 i przetestować pliki przed terminem banku.</p>
+<p>Na przejściu można też zyskać: camt.053 ma więcej danych o każdej operacji, więc automatyczne dopasowanie wpłat do faktur działa lepiej. Piszę o tym przy <a href="/rozrachunki">rozrachunkach</a>.</p>
+</section>
+<section>
+<h2>Kto napisał ten poradnik i w czym mogę pomóc?</h2>
+<p>Od 2021 r. programuję systemy płatności w jednym z pięciu największych banków w Polsce, przy komunikatach ISO 20022 od strony banku. Partnerom wdrożeniowym ERP i działom finansowym mogę pomóc przejrzeć pliki eksportu przelewów i importu wyciągów, przygotować przypadki testowe i wskazać, co zmienić przed terminem banku. <a href="/o-mnie">Więcej o mnie</a>.</p>
+</section>
+<section class="svc-not">
+<h2>Czego ten poradnik nie zastąpi?</h2>
+<ul>
+<li>To nie jest oficjalny komunikat banku. Terminy potwierdzaj w swoim banku.</li>
+<li>Nie zmieniam ustawień w Waszej bankowości i nie zlecam przelewów.</li>
+<li>Nie zastępuję dostawcy programu księgowego ani ERP. Mogę wskazać, co sprawdzić, i pomóc w testach.</li>
+</ul>
+</section>
+<section>
+<h2>Jak wygląda współpraca?</h2>
+<ol class="svc-steps">
+<li><strong>Opis sytuacji.</strong> Jaki program, jakie pliki, który bank i jaki termin Was dotyczy.</li>
+<li><strong>Przegląd plików.</strong> Przykładowe pliki eksportu i importu, bez danych produkcyjnych, jeśli to możliwe.</li>
+<li><strong>Lista zmian.</strong> Co poprawić w programie lub danych i jak to przetestować.</li>
+</ol>
+</section>
+<section>
+<h2>Ile kosztuje pomoc?</h2>
+<div class="svc-price"><p><strong>Stała cena za przegląd, ustalana przed startem</strong>, zależna od liczby formatów i banków. Dla partnerów wdrożeniowych możliwa współpraca godzinowa przy projekcie.</p></div>
+</section>
+<section class="svc-faq">
+<h2>Najczęstsze pytania</h2>
+<div class="faq-group">
+<details class="faq-item"><summary>Czy MT940 przestanie działać?</summary><div class="faq-answer"><p>W Polsce nie ma jednego terminu wycofania MT940. Banki zalecają przejście na camt.053, a w sieci SWIFT MT940 ma działać do IV kwartału 2028 r. (według mBanku). Termin w Twoim banku sprawdź w jego komunikatach.</p></div></details>
+<details class="faq-item"><summary>Czy mała firma musi coś zrobić?</summary><div class="faq-answer"><p>Jeśli zleca przelewy ręcznie w bankowości internetowej, zwykle nie. Jeśli eksportuje przelewy z programu do pliku albo importuje wyciągi, powinna zapytać dostawcę programu o obsługę nowych formatów.</p></div></details>
+<details class="faq-item"><summary>Co mogę zautomatyzować, mając wyciągi camt.053?</summary><div class="faq-answer"><p>Przede wszystkim dopasowanie wpłat do faktur, bo camt.053 ma pełniejsze dane nadawcy i tytułu. Do tego bieżący obraz płatności: co weszło, co wyszło, co jest po terminie.</p></div></details>
+<details class="faq-item"><summary>Czym jest Elixir i dlaczego przechodzi na ISO 20022?</summary><div class="faq-answer"><p>Elixir to system rozliczeń przelewów krajowych w złotych prowadzony przez KIR. Przejście na ISO 20022 ujednolica go z systemami europejskimi. Według dostępnych źródeł ma nastąpić między pierwszą połową 2027 a II kwartałem 2028 r.</p></div></details>
+</div>
+</section>
+<p class="svc-updated">Ostatnia aktualizacja: <time datetime="2026-12-05">5 grudnia 2026</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
+</article>
+
+<aside class="svc-aside" aria-label="W skrócie">
+<div class="svc-aside-box is-dark">
+<p class="svc-aside-title">W skrócie</p>
+<dl class="svc-facts">
+<dt>Dla kogo</dt><dd>Partnerzy wdrożeniowi ERP, działy finansowe z eksportem przelewów i importem wyciągów</dd>
+<dt>Najbliższe terminy</dt><dd>SEPA Instant w euro: 9.01.2027 · VoP: 9.07.2027</dd>
+<dt>Pomoc</dt><dd>Przegląd plików eksportu i importu, testy na przykładowych plikach</dd>
+<dt>Stan na</dt><dd>5 grudnia 2026</dd>
+</dl>
+<a class="btn-gold" href="/kontakt?temat=formaty-bankowe-iso-20022">Opisz, jakie formaty Was dotyczą <span class="arr" aria-hidden="true">↗</span></a>
+</div>
+<div class="svc-aside-box">
+<p class="svc-aside-title">Powiązane usługi</p>
+<ul class="svc-links">
+<li><a href="/rozrachunki">Rozrachunki</a></li>
+<li><a href="/ksef">Faktury z KSeF</a></li>
+<li><a href="/narzedzia-na-zamowienie">Narzędzia na zamówienie</a></li>
+</ul>
+<p class="svc-aside-title">Na blogu</p><ul class="svc-links"><li><a href="/blog/nierozliczone-wplaty-5-przyczyn">Nierozliczone wpłaty: 5 przyczyn braku dopasowania przelewu</a></li></ul>
+
+</div>
+</aside>
+</div>
+
+<div class="cta-section"><div><h2 class="cta-title">Opisz, jak to wygląda<br><em>u Ciebie.</em></h2><div class="cta-sub">Wystarczy kilka zdań. Odpowiadam z propozycją i wyceną, zwykle w 1–2 dni robocze. Pierwsza rozmowa jest bezpłatna.</div></div><a href="/kontakt?temat=formaty-bankowe-iso-20022" class="btn-gold">Opisz, jakie formaty Was dotyczą <span class="arr" aria-hidden="true">↗</span></a></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="/" class="footer-logo">J-SOFT<span> Jakub Drapała</span></a>
+      <p>AI do dokumentów w firmie: oferty, protokoły, porównania, przetargi, faktury.</p>
+      <p>Dębica · Podkarpackie · zdalnie w całej Polsce<br><a href="tel:+48881087928">+48 881 087 928</a> · <a href="mailto:jakubdrapala@gmail.com">jakubdrapala@gmail.com</a></p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Budownictwo i oferty</p>
+      <ul>
+        <li><a href="/ofertowanie">Ofertowanie z AI</a></li>
+        <li><a href="/protokol-usterek">Protokół usterek</a></li>
+        <li><a href="/porownanie-ofert-wykonawcow">Porównanie ofert wykonawców</a></li>
+        <li><a href="/analiza-swz">Analiza SWZ</a></li>
+        <li><a href="/kosztorysy">Kosztorysy i przedmiary</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Faktury i płatności</p>
+      <ul>
+        <li><a href="/ksef">Faktury z KSeF</a></li>
+        <li><a href="/formaty-bankowe-iso-20022">Formaty bankowe ISO 20022</a></li>
+        <li><a href="/rozrachunki">Rozrachunki</a></li>
+        <li><a href="/audyt-faktur-ksef">Audyt faktur z KSeF</a></li>
+        <li><a href="/marza-gastronomia">Marża w gastronomii</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Pozostałe</p>
+      <ul>
+        <li><a href="/obsluga-zapytan-i-reklamacji">Zapytania i reklamacje</a></li>
+        <li><a href="/narzedzia-na-zamowienie">Narzędzia na zamówienie</a></li>
+        <li><a href="/baza-wiedzy-ai">Baza wiedzy z AI</a></li>
+        <li><a href="/wideo-ai">Piosenki z klipem</a></li>
+        <li><a href="/o-mnie">O mnie</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 J-SOFT Jakub Drapała · <a href="/kontakt">Kontakt</a> · <a href="/uslugi">Wszystkie usługi</a></p>
+</footer>
+
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "882d9c8667b04eb5aa3e356e2c5c215f"}'></script>
+</body>
+</html>
