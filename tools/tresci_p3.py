@@ -342,11 +342,11 @@ SZKOLENIA = {
     "h1": "Szkolenia z AI<br><em>na Waszych dokumentach.</em>",
     "hero": "Dla firm, w których pracownicy używają ChatGPT jak wyszukiwarki, a mógłby za nich czytać umowy, liczyć raporty i przygotowywać dokumenty.",
     "service_type": "Szkolenia z AI dla firm",
-    "answer": "Prowadzę szkolenia z AI dla zespołów i zarządu małych i średnich firm: jak używać AI w codziennej pracy na dokumentach, jak budować proste automatyzacje i agentów oraz od czego zacząć wdrożenie w firmie. Ćwiczenia robimy na przykładach z Waszej branży: mailach, ofertach, protokołach, fakturach. Szkolenia prowadzę online albo na miejscu w firmie, na Podkarpaciu.",
+    "answer": "Prowadzę szkolenia z AI dla zespołów i zarządu małych i średnich firm: jak używać AI w codziennej pracy na dokumentach, jak budować proste automatyzacje i agentów oraz od czego zacząć wdrożenie w firmie. Ćwiczenia robimy na przykładach z Waszej branży: mailach, ofertach, protokołach, fakturach. Szkolenia prowadzę online albo na miejscu w firmie, w okolicach Dębicy, Tarnowa i Rzeszowa.",
     "facts": [
         ("Dla kogo", "Zespoły biurowe, kierownicy, właściciele i zarząd MŚP"),
         ("Tematy", "AI w codziennej pracy, automatyzacje i agenci, warsztat dla zarządu"),
-        ("Forma", "Online albo na miejscu w firmie (Podkarpacie)"),
+        ("Forma", "Online albo na miejscu: Dębica, Tarnów, Rzeszów i okolice"),
         ("Cena", "Stała za szkolenie, ustalana przed startem"),
     ],
     "sections": [
@@ -383,7 +383,7 @@ SZKOLENIA = {
         ("Kto prowadzi szkolenia?", """
 <p>Ja, Jakub Drapała. Przez blisko dwa lata (2021–2023) byłem trenerem programowania w Software Development Academy: prowadziłem zdalnie kurs „Java od podstaw” dla dorosłych, zajęcia teoretyczne i praktyczne, i opiekowałem się początkującymi programistami. Od 2021 r. programuję systemy płatności w jednym z pięciu największych banków w Polsce, gdzie jako wiodący programista wdrażałem nowe osoby do zespołu. AI używam na co dzień w programowaniu i buduję z nim narzędzia do pracy na dokumentach. Wcześniej przez 3,5 roku byłem kosztorysantem, więc przykłady z budownictwa i ofertowania znam z praktyki. <a href="/o-mnie">Więcej o mnie</a>.</p>"""),
         ("Online czy na miejscu?", """
-<p>Obie formy są możliwe. Online sprawdza się przy krótszych spotkaniach i rozproszonym zespole. Na miejscu w firmie łatwiej o ćwiczenia na Waszych komputerach i dokumentach. Stacjonarnie prowadzę szkolenia na Podkarpaciu (Dębica, Rzeszów, Tarnów i okolice), dalej po ustaleniu.</p>"""),
+<p>Obie formy są możliwe. Online sprawdza się przy krótszych spotkaniach i rozproszonym zespole. Na miejscu w firmie łatwiej o ćwiczenia na Waszych komputerach i dokumentach. Mieszkam w Dębicy, na granicy Podkarpacia i Małopolski, więc stacjonarnie najłatwiej mi dojechać do firm w okolicach Dębicy, Tarnowa, Rzeszowa, Mielca i Ropczyc. Dalej po ustaleniu.</p>"""),
         ("Czego potrzebuję na start?", """
 <ul>
 <li>informacji, kto będzie na szkoleniu i czym te osoby zajmują się na co dzień,</li>

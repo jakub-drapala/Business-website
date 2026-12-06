@@ -1,6 +1,6 @@
 # J-SOFT Jakub Drapała
 
-> AI do dokumentów w firmie: oferty, protokoły usterek, porównania ofert, przetargi, kosztorysy i faktury z KSeF. Jakub Drapała, programista systemów płatności w banku (od 2021) i były kosztorysant generalnego wykonawcy (3,5 roku). Dębica, województwo podkarpackie, praca zdalna w całej Polsce.
+> AI do dokumentów w firmie: oferty, protokoły usterek, porównania ofert, przetargi, kosztorysy i faktury z KSeF. Jakub Drapała, programista systemów płatności w banku (od 2021) i były kosztorysant generalnego wykonawcy (3,5 roku). Dębica, na granicy województw podkarpackiego i małopolskiego (między Tarnowem a Rzeszowem), praca zdalna w całej Polsce.
 
 Każda usługa ma osobną stronę z opisem wyniku, ograniczeń, przebiegu współpracy, zasady wyceny i FAQ. Wynik AI zawsze sprawdza człowiek. J-SOFT nie prowadzi ksiąg, nie doradza podatkowo i nie ma uprawnień budowlanych.
 

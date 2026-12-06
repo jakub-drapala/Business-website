@@ -58,7 +58,8 @@ def strona_uslugi(u):
         "url": DOMENA + sciezka,
         "provider": firma_ref(),
         "areaServed": [{"@type": "Country", "name": "Polska"},
-                       {"@type": "AdministrativeArea", "name": "województwo podkarpackie"}],
+                       {"@type": "AdministrativeArea", "name": "województwo podkarpackie"},
+                       {"@type": "AdministrativeArea", "name": "województwo małopolskie"}],
     }
     strona = {
         "@type": "TechArticle" if poradnik else "WebPage",
@@ -324,7 +325,7 @@ def strona_o_mnie():
 <dt>Programowanie</dt><dd>od 2019, od 2021 systemy płatności w banku</dd>
 <dt>Kosztorysowanie</dt><dd>3,5 roku u generalnego wykonawcy</dd>
 <dt>Własna firma</dt><dd>ponad 5 lat, księgowość z KSeF od 08.2026</dd>
-<dt>Miejsce</dt><dd>Dębica, Podkarpackie, zdalnie w całej Polsce</dd>
+<dt>Miejsce</dt><dd>Dębica, między Tarnowem a Rzeszowem, zdalnie w całej Polsce</dd>
 </dl>
 <a class="btn-gold" href="/kontakt">Opisz, czego potrzebujesz <span class="arr" aria-hidden="true">↗</span></a>
 </div>
@@ -571,7 +572,7 @@ def llms_txt():
     linie = ["# J-SOFT Jakub Drapała", "",
              "> AI do dokumentów w firmie: oferty, protokoły usterek, porównania ofert, przetargi, kosztorysy i faktury z KSeF. "
              "Jakub Drapała, programista systemów płatności w banku (od 2021) i były kosztorysant generalnego wykonawcy (3,5 roku). "
-             "Dębica, województwo podkarpackie, praca zdalna w całej Polsce.", "",
+             "Dębica, na granicy województw podkarpackiego i małopolskiego (między Tarnowem a Rzeszowem), praca zdalna w całej Polsce.", "",
              "Każda usługa ma osobną stronę z opisem wyniku, ograniczeń, przebiegu współpracy, zasady wyceny i FAQ. "
              "Wynik AI zawsze sprawdza człowiek. J-SOFT nie prowadzi ksiąg, nie doradza podatkowo i nie ma uprawnień budowlanych.", ""]
     for kod, tytul in GRUPY:

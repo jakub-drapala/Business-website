@@ -44,7 +44,8 @@ def schema():
         "address": {"@type": "PostalAddress", "addressLocality": "Dębica",
                     "addressRegion": "podkarpackie", "addressCountry": "PL"},
         "areaServed": [{"@type": "Country", "name": "Polska"},
-                       {"@type": "AdministrativeArea", "name": "województwo podkarpackie"}],
+                       {"@type": "AdministrativeArea", "name": "województwo podkarpackie"},
+                       {"@type": "AdministrativeArea", "name": "województwo małopolskie"}],
         "founder": {"@type": "Person", "@id": OSOBA_ID, "name": "Jakub Drapała", "url": f"{DOMENA}/o-mnie"},
         "priceRange": "$$",
         "hasOfferCatalog": {

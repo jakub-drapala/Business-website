@@ -95,7 +95,7 @@ def stopka():
     <div class="footer-brand">
       <a href="/" class="footer-logo">J-SOFT<span> Jakub Drapała</span></a>
       <p>AI do dokumentów w firmie: oferty, protokoły, porównania, przetargi, faktury.</p>
-      <p>Dębica · Podkarpackie · zdalnie w całej Polsce<br><a href="tel:+48881087928">+48 881 087 928</a> · <a href="mailto:jakubdrapala@gmail.com">jakubdrapala@gmail.com</a></p>
+      <p>Dębica · między Tarnowem a Rzeszowem · zdalnie w całej Polsce<br><a href="tel:+48881087928">+48 881 087 928</a> · <a href="mailto:jakubdrapala@gmail.com">jakubdrapala@gmail.com</a></p>
     </div>
 {kol}
   </div>
