@@ -512,7 +512,7 @@ footer p:last-child { width: 100%; text-align: right; }
 .breadcrumbs li + li::before { content: '›'; margin-right: 6px; color: #6f8296; }
 .breadcrumbs a { color: #c9d4df; text-decoration: none; }
 .breadcrumbs a:hover { color: var(--gold-light); }
-.svc-layout { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 64px; align-items: start; max-width: 1140px; margin: 0 auto; padding: 60px var(--page-gutter) 70px; }
+.svc-layout { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 64px; align-items: start; max-width: 1140px; margin: 0 auto; padding: 60px min(var(--page-gutter), 32px) 70px; }
 .svc-article { min-width: 0; }
 .svc-answer { color: var(--navy); font-size: 18px; line-height: 1.8; padding: 4px 0 26px 22px; border-left: 3px solid var(--gold-light); margin-bottom: 8px; }
 .svc-article section { padding-top: 34px; }

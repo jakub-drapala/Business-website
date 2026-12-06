@@ -534,7 +534,7 @@ def ujednolic(sciezka):
         cta_href, cta_tekst = popraw_linki(f'href="{m.group(1)}"')[6:-1], m.group(2)
     t = re.sub(r"<nav>.*?</nav>", lambda _: nawigacja(aktywna_dla(sciezka), cta_href, cta_tekst), t, count=1, flags=re.S)
     t = re.sub(r"<footer[^>]*>.*?</footer>", lambda _: stopka(), t, count=1, flags=re.S)
-    t = re.sub(r'href="/?style\.css(\?v=\d+)?"', 'href="/style.css?v=5"', t)
+    t = re.sub(r'href="/?style\.css(\?v=\d+)?"', 'href="/style.css?v=6"', t)
     t = re.sub(r'src="/?site\.js(\?v=\d+)?"', 'src="/site.js?v=5"', t)
     if "site.js" not in t:
         t = t.replace("</head>", '<script src="/site.js?v=5" defer></script>\n</head>', 1)
