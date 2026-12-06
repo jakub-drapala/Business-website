@@ -39,7 +39,7 @@ USLUGI = [
 USLUGI_PO_SLUGU = {u[0]: u for u in USLUGI}
 
 TAGI_P2 = {"analiza-swz": "Przetargi", "kosztorysy": "Kosztorysy", "ksef": "Faktury",
-           "rozrachunki": "Wpłaty", "baza-wiedzy-ai": "Wiedza firmy", "szkolenia-ai": "Szkolenia", "formaty-bankowe-iso-20022": "Poradnik"}
+           "rozrachunki": "Wpłaty", "baza-wiedzy-ai": "Wiedza firmy", "formaty-bankowe-iso-20022": "Poradnik"}
 
 GRUPY = [
     ("budowa", "Teren, budowa i oferty"),

@@ -365,7 +365,7 @@ ZAJAWKI = {
 def karta(slug, tag=""):
     s, n, o, g, p = USLUGI_PO_SLUGU[slug]
     kotwice = "".join(f'<span id="{k}" class="legacy-anchor" aria-hidden="true"></span>' for k in ZAJAWKI.get(slug, []))
-    return f'{kotwice}<a class="hub-card" href="/{s}"><span class="hub-card-tag">{esc(tag)}</span><h3>{esc(n)}</h3><p>{esc(o)}.</p><span class="hub-card-more">Zobacz szczegóły ↗</span></a>'
+    return f'<a class="hub-card" href="/{s}">{kotwice}<span class="hub-card-tag">{esc(tag)}</span><h3>{esc(n)}</h3><p>{esc(o)}.</p><span class="hub-card-more">Zobacz szczegóły ↗</span></a>'
 
 
 def strona_uslugi_spis():
@@ -387,8 +387,9 @@ def strona_uslugi_spis():
                                              ("porownanie-ofert-wykonawcow", "GW · inwestorzy · wspólnoty")])
     p2 = "\n".join(karta(s, TAGI_P2[s]) for s in TAGI_P2)
     p3 = "\n".join(
-        "".join(f'<span id="{k}" class="legacy-anchor" aria-hidden="true"></span>' for k in ZAJAWKI.get(s, []))
-        + f'<li><a href="/{s}">{esc(n)}<span>{esc(o)}</span></a></li>'
+        f'<li><a href="/{s}">'
+        + "".join(f'<span id="{k}" class="legacy-anchor" aria-hidden="true"></span>' for k in ZAJAWKI.get(s, []))
+        + f'{esc(n)}<span>{esc(o)}</span></a></li>'
         for s, n, o, g, p in USLUGI if p == 3)
     html_out = f"""<!DOCTYPE html>
 <html lang="pl">
@@ -425,7 +426,8 @@ def strona_uslugi_spis():
 {p3}
     </ul>
   </div>
-  <div class="cooperation-note" style="margin-top: 46px;"><strong>Piosenki na zamówienie</strong><p>Poza pracą z dokumentami: piosenka o firmie, o produkcie albo na okazję, z klipem. <a href="/wideo-ai" style="color: var(--gold); font-weight: 600;">Przykłady i ceny ↗</a></p></div>
+  <div class="cooperation-note" style="margin-top: 46px;"><strong>Szkolenia z AI</strong><p>Dla zespołów i zarządu: AI w codziennej pracy na dokumentach, agenci, którzy sami klikają w przeglądarce, i warsztat, od czego zacząć. Online albo na miejscu w firmie. <a href="/szkolenia-ai" style="color: var(--gold); font-weight: 600;">Program szkoleń ↗</a></p></div>
+  <div class="cooperation-note" style="margin-top: 18px;"><strong>Piosenki na zamówienie</strong><p>Poza pracą z dokumentami: piosenka o firmie, o produkcie albo na okazję, z klipem. <a href="/wideo-ai" style="color: var(--gold); font-weight: 600;">Przykłady i ceny ↗</a></p></div>
 </div>
 
 <div class="cta-section"><div><h2 class="cta-title">Nie wiesz, co wybrać?<br><em>Opisz problem.</em></h2><div class="cta-sub">Wystarczy kilka zdań o tym, jak ta praca wygląda dziś. Odpowiadam z propozycją i wyceną.</div></div><a href="/kontakt" class="btn-gold">Opisz, jak to wygląda u Ciebie <span class="arr" aria-hidden="true">↗</span></a></div>

@@ -170,7 +170,8 @@ def strona_glowna():
 {p3}
     </ul>
   </div>
-  <div class="cooperation-note" style="margin-top: 40px;"><strong>Piosenki na zamówienie</strong><p>O firmie, o produkcie albo na okazję, z klipem: mój tekst, muzyka z AI, generowane memy i animacje oraz Wasze zdjęcia i nagrania. <a href="/wideo-ai" style="color: var(--gold); font-weight: 600;">Zobacz przykłady i ceny ↗</a></p></div>
+  <div class="cooperation-note" style="margin-top: 40px;"><strong>Szkolenia z AI</strong><p>Dla zespołów i zarządu: AI w codziennej pracy na dokumentach, agenci, którzy sami klikają w przeglądarce, i warsztat, od czego zacząć. Online albo na miejscu w firmie. <a href="/szkolenia-ai" style="color: var(--gold); font-weight: 600;">Zobacz program szkoleń ↗</a></p></div>
+  <div class="cooperation-note" style="margin-top: 18px;"><strong>Piosenki na zamówienie</strong><p>O firmie, o produkcie albo na okazję, z klipem: mój tekst, muzyka z AI, generowane memy i animacje oraz Wasze zdjęcia i nagrania. <a href="/wideo-ai" style="color: var(--gold); font-weight: 600;">Zobacz przykłady i ceny ↗</a></p></div>
 </section>
 
 <section class="process-section" aria-labelledby="process-title">
