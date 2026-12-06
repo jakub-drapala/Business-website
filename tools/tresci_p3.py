@@ -333,4 +333,89 @@ BAZA = {
     "cta": "Opisz, czego szukacie w dokumentach",
 }
 
-P3 = [ROZRACHUNKI, AUDYT, MARZA, ZAPYTANIA, NARZEDZIA, BAZA]
+SZKOLENIA = {
+    "slug": "szkolenia-ai",
+    "nav": "szkolenia",
+    "title": "Szkolenia z AI dla firm: online i u klienta | J-SOFT",
+    "description": "Szkolenia z AI dla zespołów i zarządu: AI w codziennej pracy na dokumentach firmy, automatyzacje i agenci, warsztat od czego zacząć. Online i na miejscu.",
+    "eyebrow": "Szkolenia z AI",
+    "h1": "Szkolenia z AI<br><em>na Waszych dokumentach.</em>",
+    "hero": "Dla firm, w których pracownicy używają ChatGPT jak wyszukiwarki, a mógłby za nich czytać umowy, liczyć raporty i przygotowywać dokumenty.",
+    "service_type": "Szkolenia z AI dla firm",
+    "answer": "Prowadzę szkolenia z AI dla zespołów i zarządu małych i średnich firm: jak używać AI w codziennej pracy na dokumentach, jak budować proste automatyzacje i agentów oraz od czego zacząć wdrożenie w firmie. Ćwiczenia robimy na przykładach z Waszej branży: mailach, ofertach, protokołach, fakturach. Szkolenia prowadzę online albo na miejscu w firmie, na Podkarpaciu.",
+    "facts": [
+        ("Dla kogo", "Zespoły biurowe, kierownicy, właściciele i zarząd MŚP"),
+        ("Tematy", "AI w codziennej pracy, automatyzacje i agenci, warsztat dla zarządu"),
+        ("Forma", "Online albo na miejscu w firmie (Podkarpacie)"),
+        ("Cena", "Stała za szkolenie, ustalana przed startem"),
+    ],
+    "sections": [
+        ("Jakie szkolenia prowadzę?", """
+<p>Trzy tematy, od najbardziej podstawowego. Można wybrać jeden albo połączyć je w kilka spotkań:</p>
+<ol>
+<li><strong>AI w codziennej pracy.</strong> Dla całego zespołu. Nie „jak pisać prompty”, tylko jak oddać AI całe zadanie: przeczytać umowę i wypisać ryzyka, zrobić z eksportu z programu raport z wykresem, przygotować protokół ze zdjęć z telefonu, zbudować asystenta, który zna Wasz cennik. Do tego: jak przyłapać AI na zmyślaniu i czego nie wklejać do czatu.</li>
+<li><strong>Automatyzacje i agenci.</strong> Dla osób, które chcą pójść dalej. Jak AI samo klika w przeglądarce: wypełnia formularze, wystawia ogłoszenia, szuka podwykonawców i dostawców. Jak z powtarzalnej czynności zrobić prosty przepływ pracy z AI, gdzie postawić akceptację człowieka i jak przetestować go, zanim zacznie działać na prawdziwych danych.</li>
+<li><strong>Warsztat dla zarządu.</strong> Krótkie spotkanie dla właściciela lub zarządu: gdzie w firmie AI ma sens, a gdzie nie, jak spisać zasady korzystania z AI i od którego procesu zacząć.</li>
+</ol>"""),
+        ("Co uczestnicy zrobią sami na szkoleniu „AI w codziennej pracy”?", """
+<p>Każdy uczestnik pracuje na swoim komputerze i na przykładach z Waszej firmy. Po szkoleniu zostaje z rzeczami, które działają w poniedziałek rano, a nie z listą gotowych poleceń:</p>
+<ul>
+<li><strong>własny asystent firmy</strong>: projekt w ChatGPT, Claude lub Copilot z Waszym cennikiem, warunkami gwarancji i wzorami pism, który odpowiada klientom w Waszym stylu,</li>
+<li><strong>raport z eksportu</strong>: AI dostaje plik Excel albo CSV z programu, liczy zestawienie, robi wykres i pisze wnioski, a uczestnik sprawdza, skąd wzięła się każda liczba,</li>
+<li><strong>porównanie dwóch ofert albo umów</strong>: różnice w zakresie, cenach, terminach i karach w jednej tabeli, z odwołaniem do strony dokumentu,</li>
+<li><strong>dokument ze zdjęcia i głosówki</strong>: protokół, notatka po spotkaniu albo lista materiałów zrobiona z telefonu, prosto z budowy, magazynu czy od klienta,</li>
+<li><strong>małe narzędzie bez programowania</strong>: kalkulator, checklista albo formularz, które AI buduje na podstawie opisu w kilku zdaniach,</li>
+<li><strong>test na zmyślanie</strong>: jak zadać pytanie kontrolne, żeby AI przyznało, czego w dokumencie nie było.</li>
+</ul>
+<p>Jeśli przekażecie przed szkoleniem kilka dokumentów (mogą być zanonimizowane), ćwiczymy na nich.</p>"""),
+        ("Co obejmuje szkolenie z automatyzacji i agentów?", """
+<p>Pokazuję, jak wygląda prosty agent AI: program, który sprawdza skrzynkę albo folder, czyta załącznik, zagląda do cennika lub listy i przygotowuje dokument do akceptacji. Uczestnicy rozpisują jeden własny proces na kroki, wskazują, które robi AI, a które człowiek, i ustalają, jak sprawdzić, że automatyzacja działa także na nietypowych danych. Przykłady pochodzą z narzędzi, które buduję dla klientów, np. <a href="/protokol-usterek">protokołu usterek ze zdjęć</a> i <a href="/asystent-ai-z-telefonu">asystenta AI z telefonu</a>.</p>"""),
+        ("Czy AI może klikać za nas w przeglądarce?", """
+<p>Tak. Agent AI potrafi sam otworzyć stronę, przeczytać ją, klikać, wpisywać dane i przechodzić między zakładkami, tak jak pracownik przy komputerze. Na szkoleniu pokazuję to na żywo, na zadaniach, które w firmach zabierają godziny:</p>
+<ul>
+<li><strong>wypełnianie formularzy</strong>: przepisanie danych z maila, PDF-u albo arkusza do portalu klienta, platformy zakupowej czy programu bez integracji,</li>
+<li><strong>wystawianie ofert i ogłoszeń</strong>: opis, cena i parametry przygotowane ze zdjęć i notatki, wpisane w formularz serwisu ogłoszeniowego albo sklepu,</li>
+<li><strong>szukanie podwykonawców i dostawców</strong>: lista firm z wyszukiwarki, map i katalogów branżowych, z kontaktem, zakresem i lokalizacją w jednej tabeli,</li>
+<li><strong>przegląd ogłoszeń i przetargów</strong>: codzienne sprawdzanie nowych pozycji i odrzucanie tych, które nie pasują,</li>
+<li><strong>pobieranie dokumentów</strong>: faktury i wyciągi z portali dostawców, zapisane w jednym folderze.</li>
+</ul>
+<p>Zasada jest jedna: agent przygotowuje wszystko do ostatniego kliknięcia, a „Wyślij”, „Opublikuj” czy „Zapłać” klika człowiek. Agent pracuje wolniej niż wprawny pracownik i myli się na nietypowych stronach, więc opłaca się tam, gdzie zadanie jest nudne, powtarzalne i łatwe do sprawdzenia. Sam używam takich agentów na co dzień, np. do przeglądu ogłoszeń i rozliczeń z klientem.</p>"""),
+        ("Kto prowadzi szkolenia?", """
+<p>Ja, Jakub Drapała. Przez blisko dwa lata (2021–2023) byłem trenerem programowania w Software Development Academy: prowadziłem zdalnie kurs „Java od podstaw” dla dorosłych, zajęcia teoretyczne i praktyczne, i opiekowałem się początkującymi programistami. Od 2021 r. programuję systemy płatności w jednym z pięciu największych banków w Polsce, gdzie jako wiodący programista wdrażałem nowe osoby do zespołu. AI używam na co dzień w programowaniu i buduję z nim narzędzia do pracy na dokumentach. Wcześniej przez 3,5 roku byłem kosztorysantem, więc przykłady z budownictwa i ofertowania znam z praktyki. <a href="/o-mnie">Więcej o mnie</a>.</p>"""),
+        ("Online czy na miejscu?", """
+<p>Obie formy są możliwe. Online sprawdza się przy krótszych spotkaniach i rozproszonym zespole. Na miejscu w firmie łatwiej o ćwiczenia na Waszych komputerach i dokumentach. Stacjonarnie prowadzę szkolenia na Podkarpaciu (Dębica, Rzeszów, Tarnów i okolice), dalej po ustaleniu.</p>"""),
+        ("Czego potrzebuję na start?", """
+<ul>
+<li>informacji, kto będzie na szkoleniu i czym te osoby zajmują się na co dzień,</li>
+<li>z jakich narzędzi AI firma już korzysta albo chce korzystać,</li>
+<li>jeśli to możliwe, 2–3 przykładowych dokumentów do ćwiczeń.</li>
+</ul>"""),
+    ],
+    "nie": [
+        "Nie wydaję opinii prawnych o AI Act ani o RODO. Pokazuję dobre praktyki, a ocenę prawną zostawiam prawnikowi.",
+        "Nie uczę „zarabiania na AI” ani obsługi generatorów obrazów do reklam. Szkolenie dotyczy pracy na dokumentach firmy.",
+        "Nie prowadzę szkoleń otwartych z zapisami. Każde szkolenie jest dla jednej firmy i jej przykładów.",
+        "Nie obiecuję, że po jednym szkoleniu AI zrobi pracę za zespół. Pokazuję, gdzie realnie pomaga, a gdzie trzeba je sprawdzać.",
+    ],
+    "kroki": [
+        ("Krótki opis", "Kto będzie na szkoleniu, czym się zajmuje i który temat Was interesuje. Pierwsza rozmowa jest bezpłatna."),
+        ("Program pod firmę", "Dobieram ćwiczenia do Waszych dokumentów i narzędzi. Ustalamy formę, długość i termin."),
+        ("Szkolenie", "Online albo na miejscu, z ćwiczeniami na przykładach z Waszej pracy."),
+        ("Po szkoleniu", "Materiały z ćwiczeniami i poleceniami do dalszej pracy. Jeśli z warsztatu wyjdzie proces do automatyzacji, mogę go potem wdrożyć."),
+    ],
+    "cena": """<!-- TODO(Jakub): cena „od” za szkolenie (online / na miejscu) -->
+<p><strong>Stała cena za szkolenie, ustalana przed startem.</strong> Zależy od długości, liczby uczestników, formy (online czy na miejscu) i tego, ile ćwiczeń przygotowuję na Waszych dokumentach. Wycenę dostajesz po krótkiej rozmowie.</p>""",
+    "faq": [
+        ("Czy uczestnicy muszą coś umieć wcześniej?", "Nie. Szkolenie „AI w codziennej pracy” zaczyna się od podstaw. Wystarczy, że uczestnicy pracują na komputerze z mailem i dokumentami. Szkolenie z automatyzacji zakłada, że uczestnicy już korzystają z czatu AI."),
+        ("Na jakich narzędziach AI pracujemy?", "Na tych, z których firma korzysta albo chce korzystać, np. ChatGPT, Claude, Gemini czy Copilot w Microsoft 365. Jeśli firma jeszcze nie wybrała narzędzia, pokazuję różnice i to, na co zwrócić uwagę przy wersjach biznesowych."),
+        ("Czy możemy ćwiczyć na naszych dokumentach?", "Tak i to najlepiej działa. Dokumenty mogą być zanonimizowane. Przed szkoleniem ustalamy, które z nich mogą trafić do narzędzia AI, a które pokazujemy tylko jako przykład."),
+        ("Czy szkolenie pomaga spełnić obowiązek z art. 4 AI Act?", "Art. 4 AI Act od lutego 2025 r. wymaga od firm, które korzystają z AI, zadbania o odpowiedni poziom kompetencji pracowników w zakresie AI. Praktyczne szkolenie z bezpiecznego korzystania z AI jest jednym z elementów takiego działania. Czy w Waszej firmie to wystarczy, oceni prawnik."),
+        ("Czy po szkoleniu możesz wdrożyć to, co wymyślimy?", "Tak. Jeśli na warsztacie wyjdzie proces, który warto zautomatyzować, mogę przygotować wycenę wdrożenia, np. <a href=\"/ofertowanie\">ofertowania</a> albo <a href=\"/obsluga-zapytan-i-reklamacji\">obsługi zapytań</a>. Szkolenie nie zobowiązuje do niczego więcej."),
+    ],
+    "powiazane": ["asystent-ai-z-telefonu", "baza-wiedzy-ai", "narzedzia-na-zamowienie"],
+    "blog": [("/blog/mapa-uzycia-ai-w-firmie", "Mapa użycia AI w firmie: od narzędzi do kontroli procesu"),
+             ("/blog/testy-niezawodnosci-workflow-ai", "Testy niezawodności workflow AI: co sprawdzić przed startem")],
+    "cta": "Opisz, kogo chcesz przeszkolić",
+}
+
+P3 = [ROZRACHUNKI, AUDYT, MARZA, ZAPYTANIA, NARZEDZIA, BAZA, SZKOLENIA]

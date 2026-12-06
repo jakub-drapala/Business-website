@@ -19,6 +19,7 @@
     'marza-gastronomia': ['Marża w gastronomii', 'Opisz swój lokal', 'Np. pub, kasa z raportem sprzedaży, piwo z kegów od dwóch dostawców, chcemy wiedzieć, na czym zarabiamy.'],
     'obsluga-zapytan-i-reklamacji': ['Zapytania i reklamacje', 'Co przychodzi do Waszej skrzynki?', 'Np. jedna skrzynka biuro@, zapytania ofertowe, reklamacje i pytania o status zamówień, obsługują ją dwie osoby.'],
     'narzedzia-na-zamowienie': ['Narzędzie na zamówienie', 'Jaki proces chcesz usprawnić?', 'Np. co tydzień ręcznie składamy raport z trzech programów do jednego Excela.'],
+    'szkolenia-ai': ['Szkolenie z AI', 'Kogo chcesz przeszkolić?', 'Np. 8 osób z biura i działu handlowego, część korzysta już z ChatGPT, chcemy szkolenie na miejscu w firmie.'],
     'baza-wiedzy-ai': ['Baza wiedzy z AI', 'Czego szukacie w dokumentach?', 'Np. handlowcy pytają o warunki gwarancji i cenniki, odpowiedzi są w kilkudziesięciu plikach.']
   };
   var temat = (window.location.search.match(/[?&]temat=([a-z0-9-]+)/) || [])[1];

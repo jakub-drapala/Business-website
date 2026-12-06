@@ -26,6 +26,7 @@ Każda usługa ma osobną stronę z opisem wyniku, ograniczeń, przebiegu wspó�
 - [Zapytania i reklamacje](https://j-soft.me/obsluga-zapytan-i-reklamacji): Klasyfikacja maili, szkice odpowiedzi, rejestr
 - [Narzędzia na zamówienie](https://j-soft.me/narzedzia-na-zamowienie): Panele, integracje, raporty z kilku źródeł
 - [Baza wiedzy z AI](https://j-soft.me/baza-wiedzy-ai): Wyszukiwanie w dokumentach firmy ze źródłami
+- [Szkolenia z AI](https://j-soft.me/szkolenia-ai): AI w codziennej pracy, automatyzacje, warsztat dla zarządu
 - [Piosenki z klipem](https://j-soft.me/wideo-ai): Piosenka o firmie lub na okazję, z teledyskiem
 
 ## O firmie

@@ -33,12 +33,13 @@ USLUGI = [
     ("obsluga-zapytan-i-reklamacji", "Zapytania i reklamacje", "Klasyfikacja maili, szkice odpowiedzi, rejestr", "inne", 3),
     ("narzedzia-na-zamowienie", "Narzędzia na zamówienie", "Panele, integracje, raporty z kilku źródeł", "inne", 3),
     ("baza-wiedzy-ai", "Baza wiedzy z AI", "Wyszukiwanie w dokumentach firmy ze źródłami", "inne", 2),
+    ("szkolenia-ai", "Szkolenia z AI", "AI w codziennej pracy, automatyzacje, warsztat dla zarządu", "inne", 2),
     ("wideo-ai", "Piosenki z klipem", "Piosenka o firmie lub na okazję, z teledyskiem", "inne", 2),
 ]
 USLUGI_PO_SLUGU = {u[0]: u for u in USLUGI}
 
 TAGI_P2 = {"analiza-swz": "Przetargi", "kosztorysy": "Kosztorysy", "ksef": "Faktury",
-           "rozrachunki": "Wpłaty", "baza-wiedzy-ai": "Wiedza firmy", "formaty-bankowe-iso-20022": "Poradnik"}
+           "rozrachunki": "Wpłaty", "baza-wiedzy-ai": "Wiedza firmy", "szkolenia-ai": "Szkolenia", "formaty-bankowe-iso-20022": "Poradnik"}
 
 GRUPY = [
     ("budowa", "Teren, budowa i oferty"),
@@ -58,7 +59,7 @@ def bez_tagow(tekst):
 
 
 def nawigacja(aktywna="", cta_href="/kontakt", cta_tekst="Opisz, czego potrzebujesz"):
-    linki = [("/uslugi", "Usługi", "uslugi"), ("/o-mnie", "O mnie", "o-mnie"),
+    linki = [("/uslugi", "Usługi", "uslugi"), ("/szkolenia-ai", "Szkolenia", "szkolenia"), ("/o-mnie", "O mnie", "o-mnie"),
              ("/blog/", "Blog", "blog"), ("/kontakt", "Kontakt", "kontakt")]
     aktywny = ' class="active"'
     a = "\n".join(

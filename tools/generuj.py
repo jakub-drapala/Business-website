@@ -99,7 +99,7 @@ def strona_uslugi(u):
 <body>
 <a class="skip-link" href="#main-content">Przejdź do treści</a>
 
-{nawigacja("uslugi", cta_href, "Opisz, czego potrzebujesz")}
+{nawigacja(u.get("nav", "uslugi"), cta_href, "Opisz, czego potrzebujesz")}
 
 <main id="main-content">
 <header class="page-hero">
@@ -190,7 +190,7 @@ def strona_o_mnie():
                     "addressRegion": "podkarpackie", "addressCountry": "PL"},
         "knowsAbout": ["systemy płatności", "ISO 20022", "camt.053", "pain.001", "KSeF",
                        "kosztorysowanie budowlane", "przedmiary robót", "przetargi budowlane",
-                       "automatyzacja dokumentów z AI", "Java", "Python"],
+                       "automatyzacja dokumentów z AI", "szkolenia z AI", "Java", "Python"],
         "sameAs": ["https://www.linkedin.com/in/jakub-drapala/", "https://www.youtube.com/@j-soft-fun",
                    "https://www.tiktok.com/@j_soft_fun"],
     }
@@ -240,6 +240,14 @@ def strona_o_mnie():
       <h3 class="timeline-role">Systemy płatności i integracje ISO 20022</h3>
       <div class="timeline-company">Jeden z pięciu największych banków w Polsce</div>
       <p class="timeline-desc">Programuję systemy płatności: przelewy, zwroty i rozliczenia międzybankowe. To doświadczenie wykorzystuję przy wyciągach, dopasowaniu wpłat, formatach bankowych i integracjach między systemami.</p>
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-year">2021 – 2023</div>
+    <div>
+      <h3 class="timeline-role">Trener programowania</h3>
+      <div class="timeline-company">Software Development Academy, równolegle do pracy w banku</div>
+      <p class="timeline-desc">Blisko dwa lata prowadziłem zdalnie kurs „Java od podstaw” dla dorosłych: zajęcia teoretyczne i praktyczne z Javy, Hibernate i SQL oraz opieka nad początkującymi programistami. To doświadczenie wykorzystuję dziś na <a href="/szkolenia-ai">szkoleniach z AI</a>.</p>
     </div>
   </div>
   <div class="timeline-item">
