@@ -590,3 +590,19 @@ footer p:last-child { width: 100%; text-align: right; }
   .about-person { grid-template-columns: 1fr; gap: 20px; }
   .about-person img { width: 110px; }
 }
+/* Film pionowy (9:16) obok tekstu na podstronie usługi, fasada jak w wideo-ai.js */
+.svc-with-video { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 36px; align-items: start; }
+.svc-video { margin: 6px 0 0; }
+.svc-video .video-frame { position: relative; aspect-ratio: 9 / 16; background: var(--navy); border-radius: var(--radius); overflow: hidden; }
+.svc-video .video-frame img, .svc-video .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.svc-video .video-play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; width: 100%; background: transparent; border: 0; cursor: pointer; }
+.svc-video .video-play span { display: flex; align-items: center; justify-content: center; width: 74px; height: 52px; border-radius: 14px; background: #101f32d9; color: var(--white); font-size: 22px; transition: background .2s, transform .2s; }
+.svc-video .video-play:hover span, .svc-video .video-play:focus-visible span { background: #c4302b; transform: scale(1.06); }
+.svc-video figcaption { color: var(--muted); font-size: 13px; line-height: 1.6; margin-top: 10px; }
+@media (max-width: 1080px) {
+  .svc-with-video { grid-template-columns: 1fr; gap: 20px; }
+  .svc-video { max-width: 400px; }
+}
+@media (max-width: 600px) {
+  .svc-video { max-width: none; }
+}

@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
-<link rel="stylesheet" href="/style.css?v=6">
+<link rel="stylesheet" href="/style.css?v=7">
 <script src="/site.js?v=5" defer></script>
 <script type="application/ld+json">
 {
@@ -150,6 +150,18 @@
           "item": "https://j-soft.me/protokol-usterek"
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://j-soft.me/protokol-usterek#wideo",
+      "name": "Protokół usterek ze zdjęć z telefonu w 22 sekundy",
+      "description": "Obchód po lokalu: zdjęcie usterki i jedno zdanie opisu wysłane z telefonu na Telegram. Agent AI na komputerze opisuje zdjęcia i układa protokół usterek: PDF do wysłania i Word do edycji. Człowiek sprawdza i dopiero wtedy wysyła. Firma i dane w nagraniu są fikcyjne.",
+      "thumbnailUrl": "https://j-soft.me/img/wideo/protokol-usterek.webp",
+      "uploadDate": "2026-12-07",
+      "duration": "PT1M49S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/lOSrHyv9Iwg",
+      "url": "https://www.youtube.com/shorts/lOSrHyv9Iwg",
+      "inLanguage": "pl-PL"
     }
   ]
 }
@@ -186,7 +198,8 @@
 <div class="svc-layout" id="jak-to-dziala">
 <article class="svc-article">
 <p class="svc-answer">Podczas obchodu robisz telefonem zdjęcia usterek z krótkim podpisem i nagrywasz głosówki. Na koniec dostajesz protokół w PDF, listę usterek w Excelu i osobny PDF dla każdego podwykonawcy, z terminem usunięcia zależnym od priorytetu. Rozwiązanie jest dla generalnych wykonawców, kierowników budów, firm odbierających mieszkania i zarządców najmu.</p>
-<section>
+<section class="svc-with-video">
+<div class="svc-with-video-text">
 <h2>Jak wygląda obchód z telefonem?</h2>
 <ol>
 <li>Wysyłasz wiadomość „start” z nazwą obiektu.</li>
@@ -195,6 +208,14 @@
 <li>Na koniec wysyłasz „koniec”. Dostajesz komplet dokumentów na ten sam czat.</li>
 </ol>
 <p>W wersji, którą pokazuję, obchód działa przez komunikator Telegram, bez instalowania osobnej aplikacji.</p>
+</div>
+<figure class="svc-video">
+<div class="video-frame is-vertical">
+<img src="/img/wideo/protokol-usterek.webp" width="540" height="960" alt="Kadr z filmu: Protokół usterek ze zdjęć z telefonu w 22 sekundy" loading="lazy">
+<button class="video-play" type="button" data-yt="lOSrHyv9Iwg" aria-label="Odtwórz film: Protokół usterek ze zdjęć z telefonu w 22 sekundy"><span aria-hidden="true">▶</span></button>
+</div>
+<figcaption>Nagranie z działającego demo (1:49). Firma i dane są fikcyjne. Więcej filmów na kanale <a href="https://www.youtube.com/@jsoft-ai" target="_blank" rel="noopener">J-SOFT · AI w praktyce ↗</a></figcaption>
+</figure>
 </section>
 <section>
 <h2>Co jest w protokole usterek?</h2>
@@ -332,7 +353,7 @@
   </div>
   <p class="footer-bottom">© 2026 J-SOFT Jakub Drapała · <a href="/kontakt">Kontakt</a> · <a href="/uslugi">Wszystkie usługi</a></p>
 </footer>
-
+<script src="/wideo-ai.js?v=1" defer></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "882d9c8667b04eb5aa3e356e2c5c215f"}'></script>
 </body>
 </html>

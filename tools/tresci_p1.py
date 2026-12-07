@@ -96,6 +96,15 @@ PROTOKOL = {
     "h1": "Protokół usterek<br><em>ze zdjęć i głosówek.</em>",
     "hero": "Obchód robisz z telefonem. Protokół, lista usterek i pisma do podwykonawców powstają same.",
     "service_type": "Protokół usterek ze zdjęć",
+    "wideo": {
+        "yt": "lOSrHyv9Iwg",
+        "tytul": "Protokół usterek ze zdjęć z telefonu w 22 sekundy",
+        "opis": "Obchód po lokalu: zdjęcie usterki i jedno zdanie opisu wysłane z telefonu na Telegram. Agent AI na komputerze opisuje zdjęcia i układa protokół usterek: PDF do wysłania i Word do edycji. Człowiek sprawdza i dopiero wtedy wysyła. Firma i dane w nagraniu są fikcyjne.",
+        "miniatura": "/img/wideo/protokol-usterek.webp",
+        "czas": "PT1M49S",
+        "data": "2026-12-07",
+        "podpis": 'Nagranie z działającego demo (1:49). Firma i dane są fikcyjne. Więcej filmów na kanale <a href="https://www.youtube.com/@jsoft-ai" target="_blank" rel="noopener">J-SOFT · AI w praktyce ↗</a>',
+    },
     "answer": "Podczas obchodu robisz telefonem zdjęcia usterek z krótkim podpisem i nagrywasz głosówki. Na koniec dostajesz protokół w PDF, listę usterek w Excelu i osobny PDF dla każdego podwykonawcy, z terminem usunięcia zależnym od priorytetu. Rozwiązanie jest dla generalnych wykonawców, kierowników budów, firm odbierających mieszkania i zarządców najmu.",
     "facts": [
         ("Dla kogo", "Generalni wykonawcy, kierownicy budów, odbiory mieszkań, zarządcy najmu"),

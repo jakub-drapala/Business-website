@@ -78,8 +78,29 @@ def strona_uslugi(u):
               "@graph": [strona, service, faq_schema(u["faq"]), okruszki_schema(okruszki)]}
 
     cta_href = f"/kontakt?temat={slug}"
-    sekcje = "\n".join(
-        f'<section>\n<h2>{esc(h)}</h2>{body}\n</section>' for h, body in u["sections"])
+    wideo = u.get("wideo")
+    sekcje_html = [f'<section>\n<h2>{esc(h)}</h2>{body}\n</section>' for h, body in u["sections"]]
+    if wideo:
+        h0, body0 = u["sections"][0]
+        sekcje_html[0] = (
+            f'<section class="svc-with-video">\n<div class="svc-with-video-text">\n<h2>{esc(h0)}</h2>{body0}\n</div>\n'
+            f'<figure class="svc-video">\n<div class="video-frame is-vertical">\n'
+            f'<img src="{wideo["miniatura"]}" width="540" height="960" alt="Kadr z filmu: {esc(wideo["tytul"])}" loading="lazy">\n'
+            f'<button class="video-play" type="button" data-yt="{wideo["yt"]}" aria-label="Odtwórz film: {esc(wideo["tytul"])}"><span aria-hidden="true">▶</span></button>\n'
+            f'</div>\n<figcaption>{wideo["podpis"]}</figcaption>\n</figure>\n</section>')
+        schema["@graph"].append({
+            "@type": "VideoObject",
+            "@id": f"{DOMENA}{sciezka}#wideo",
+            "name": wideo["tytul"],
+            "description": wideo["opis"],
+            "thumbnailUrl": DOMENA + wideo["miniatura"],
+            "uploadDate": wideo["data"],
+            "duration": wideo["czas"],
+            "embedUrl": f"https://www.youtube-nocookie.com/embed/{wideo['yt']}",
+            "url": f"https://www.youtube.com/shorts/{wideo['yt']}",
+            "inLanguage": "pl-PL",
+        })
+    sekcje = "\n".join(sekcje_html)
     nie = "\n".join(f"<li>{x}</li>" for x in u["nie"])
     kroki = "\n".join(f"<li><strong>{esc(n)}.</strong> {d}</li>" for n, d in u["kroki"])
     facts = "\n".join(f"<dt>{esc(a)}</dt><dd>{esc(b)}</dd>" for a, b in u["facts"])
@@ -164,7 +185,7 @@ def strona_uslugi(u):
 </main>
 
 {stopka()}
-
+{'<script src="/wideo-ai.js?v=1" defer></script>' if wideo else ""}
 {BEACON}
 </body>
 </html>
@@ -535,7 +556,7 @@ def ujednolic(sciezka):
         cta_href, cta_tekst = popraw_linki(f'href="{m.group(1)}"')[6:-1], m.group(2)
     t = re.sub(r"<nav>.*?</nav>", lambda _: nawigacja(aktywna_dla(sciezka), cta_href, cta_tekst), t, count=1, flags=re.S)
     t = re.sub(r"<footer[^>]*>.*?</footer>", lambda _: stopka(), t, count=1, flags=re.S)
-    t = re.sub(r'href="/?style\.css(\?v=\d+)?"', 'href="/style.css?v=6"', t)
+    t = re.sub(r'href="/?style\.css(\?v=\d+)?"', 'href="/style.css?v=7"', t)
     t = re.sub(r'src="/?site\.js(\?v=\d+)?"', 'src="/site.js?v=5"', t)
     if "site.js" not in t:
         t = t.replace("</head>", '<script src="/site.js?v=5" defer></script>\n</head>', 1)
