@@ -66,7 +66,7 @@ def strona_glowna():
     p1 = "\n".join(_karta(s, t) for s, t in [
         ("asystent-ai-z-telefonu", "Budowa · warsztat · trasa · u klienta"),
         ("ofertowanie", "Budownictwo · instalacje · produkcja"),
-        ("protokol-usterek", "Przykład asystenta z telefonu"),
+        ("protokol-usterek", "Przykład zadania dla agenta AI"),
         ("porownanie-ofert-wykonawcow", "GW · inwestorzy · wspólnoty")])
     p2 = "\n".join(_karta(s, TAGI_P2[s]) for s in TAGI_P2)
     p3 = "\n".join(f'<li><a href="/{s}">{esc(n)}<span>{esc(o)}</span></a></li>'

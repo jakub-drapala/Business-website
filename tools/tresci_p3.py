@@ -369,7 +369,7 @@ SZKOLENIA = {
 </ul>
 <p>Jeśli przekażecie przed szkoleniem kilka dokumentów (mogą być zanonimizowane), ćwiczymy na nich.</p>"""),
         ("Co obejmuje szkolenie z automatyzacji i agentów?", """
-<p>Pokazuję, jak wygląda prosty agent AI: program, który sprawdza skrzynkę albo folder, czyta załącznik, zagląda do cennika lub listy i przygotowuje dokument do akceptacji. Uczestnicy rozpisują jeden własny proces na kroki, wskazują, które robi AI, a które człowiek, i ustalają, jak sprawdzić, że automatyzacja działa także na nietypowych danych. Przykłady pochodzą z narzędzi, które buduję dla klientów, np. <a href="/protokol-usterek">protokołu usterek ze zdjęć</a> i <a href="/asystent-ai-z-telefonu">asystenta AI z telefonu</a>.</p>"""),
+<p>Pokazuję, jak wygląda prosty agent AI: program, który sprawdza skrzynkę albo folder, czyta załącznik, zagląda do cennika lub listy i przygotowuje dokument do akceptacji. Uczestnicy rozpisują jeden własny proces na kroki, wskazują, które robi AI, a które człowiek, i ustalają, jak sprawdzić, że automatyzacja działa także na nietypowych danych. Przykłady pochodzą z narzędzi, które buduję dla klientów, np. <a href="/protokol-usterek">protokołu usterek ze zdjęć</a> i <a href="/asystent-ai-z-telefonu">agenta AI, któremu zlecasz zadania przez komunikator</a>.</p>"""),
         ("Czy AI może klikać za nas w przeglądarce?", """
 <p>Tak. Agent AI potrafi sam otworzyć stronę, przeczytać ją, klikać, wpisywać dane i przechodzić między zakładkami, tak jak pracownik przy komputerze. Na szkoleniu pokazuję to na żywo, na zadaniach, które w firmach zabierają godziny:</p>
 <ul>

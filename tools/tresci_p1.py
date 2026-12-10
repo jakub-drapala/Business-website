@@ -29,7 +29,7 @@ OFERTOWANIE = {
         ("Jak wygląda droga od zapytania do oferty?", """
 <p>W pięciu krokach, z których cztery robi automat, a ostatni człowiek:</p>
 <ol>
-<li><strong>Zapytanie</strong> przychodzi mailem z załącznikami: opis, rysunek w PDF, specyfikacja, przedmiar albo SWZ. Można je też przesłać z telefonu jako zdjęcie, PDF albo głosówkę, przez <a href="/asystent-ai-z-telefonu">asystenta AI z telefonu</a>.</li>
+<li><strong>Zapytanie</strong> przychodzi mailem z załącznikami: opis, rysunek w PDF, specyfikacja, przedmiar albo SWZ. Można je też przesłać z telefonu jako zdjęcie, PDF albo głosówkę, przez <a href="/asystent-ai-z-telefonu">agenta AI na komunikatorze</a>.</li>
 <li><strong>AI wyciąga wymagania</strong>: zakres, ilości, materiały, terminy, warunki płatności i gwarancji. Każda pozycja ma wskazane miejsce w dokumencie, z którego pochodzi.</li>
 <li><strong>AI wypisuje braki i sprzeczności</strong> jako gotowe pytania do klienta, np. brak klasy betonu, inne ilości w opisie i w zestawieniu.</li>
 <li><strong>Wstępna kalkulacja</strong> powstaje z Waszego cennika, stawek i narzutów. Pozycje, których w cenniku nie ma, są oznaczone do uzupełnienia.</li>
@@ -238,13 +238,13 @@ POROWNANIE = {
 
 ASYSTENT = {
     "slug": "asystent-ai-z-telefonu",
-    "title": "Asystent AI z telefonu: dokumenty ze zdjęć | J-SOFT",
+    "title": "Agent AI: zlecanie zadań przez komunikator | J-SOFT",
     "description": "Zdjęcie i jedno zdanie na Telegram, a dokument powstaje sam: protokół przyjęcia pojazdu, raport z serwisu, protokół zdawczo-odbiorczy, notatka.",
-    "eyebrow": "Asystent AI z telefonu",
+    "eyebrow": "Agent AI: zlecanie zadań przez komunikator",
     "h1": "Zlecasz z telefonu.<br><em>Dokumenty powstają w trakcie.</em>",
     "hero": "Na budowie, w warsztacie, w trasie, u klienta: zdjęcie i jedno zdanie na czat, a dokument czeka, zanim wrócisz do biura. Bez osobnej aplikacji.",
     "service_type": "Agent AI zlecany z telefonu",
-    "answer": "Asystent AI z telefonu to agent, któremu zlecasz pracę z komórki: wysyłasz na czat zdjęcia, notatki głosowe i krótkie polecenia. Agent działa na komputerze w Waszej firmie albo u mnie, od razu przetwarza materiał, korzysta z Waszych wzorów, danych i programów i odsyła gotowe pliki (PDF, XLSX, pisma) na ten sam czat. Nie trzeba instalować osobnej aplikacji. To rozwiązanie dla osób, które pracują w terenie: na budowie, w warsztacie, w trasie i u klienta, w różnych branżach.",
+    "answer": "Agent AI to program, któremu zlecasz zadania przez komunikator w telefonie: wysyłasz na czat zdjęcia, notatki głosowe i krótkie polecenia. Agent działa na komputerze w Waszej firmie albo u mnie, od razu przetwarza materiał, korzysta z Waszych wzorów, danych i programów i odsyła gotowe pliki (PDF, XLSX, pisma) na ten sam czat. Nie trzeba instalować osobnej aplikacji. To rozwiązanie dla osób, które pracują w terenie: na budowie, w warsztacie, w trasie i u klienta, w różnych branżach.",
     "facts": [
         ("Dla kogo", "Praca w terenie: budowa, warsztat, serwis, transport, najem, handel"),
         ("Na wejściu", "Zdjęcia, głosówki i krótkie polecenia z telefonu"),
