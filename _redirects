@@ -2,3 +2,6 @@ https://www.j-soft.me/* https://j-soft.me/:splat 301
 /doswiadczenie.html /o-mnie 301
 /doswiadczenie /o-mnie 301
 /o-mnie.html /o-mnie 301
+# Pliki robocze z repo: cel nie istnieje, więc kończy się stroną 404
+/docs/* /nie-znaleziono 302
+/tools/* /nie-znaleziono 302

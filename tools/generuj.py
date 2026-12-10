@@ -464,6 +464,40 @@ def strona_uslugi_spis():
     zapisz("uslugi.html", html_out)
 
 
+def strona_404():
+    """Cloudflare Pages podaje 404.html z kodem 404. Bez tego pliku każdy błędny adres zwracał stronę główną z kodem 200."""
+    naglowek = head("Nie ma takiej strony | J-SOFT", "Pod tym adresem nic nie ma. Przejdź do strony głównej albo do spisu usług.",
+                    "/404", dodatki='<meta name="robots" content="noindex">\n')
+    # Strona błędu pojawia się pod dowolnym adresem, więc nie może wskazywać kanonicznego.
+    naglowek = re.sub(r'<link rel="canonical"[^>]*>\n|<meta property="og:url"[^>]*>\n', "", naglowek)
+    zapisz("404.html", f"""<!DOCTYPE html>
+<html lang="pl">
+{naglowek}
+<body>
+<a class="skip-link" href="#main-content">Przejdź do treści</a>
+
+{nawigacja()}
+
+<main id="main-content">
+<header class="page-hero">
+  <div class="section-eyebrow">Błąd 404</div>
+  <h1>Nie ma<br><em>takiej strony.</em></h1>
+  <p class="page-hero-desc">Adres jest błędny albo strona zmieniła miejsce. Najszybciej trafisz dalej ze spisu usług.</p>
+  <div class="hero-buttons" style="justify-content: center; margin-top: 32px;">
+    <a href="/uslugi" class="btn-gold">Zobacz usługi <span class="arr" aria-hidden="true">↗</span></a>
+    <a href="/" class="btn-outline">Strona główna</a>
+  </div>
+</header>
+</main>
+
+{stopka()}
+
+{BEACON}
+</body>
+</html>
+""")
+
+
 # ---------------------------------------------------------------- Wspólne elementy na istniejących stronach
 
 LINKI = [
@@ -627,9 +661,10 @@ def main():
         strona_uslugi(u)
     strona_o_mnie()
     strona_uslugi_spis()
+    strona_404()
     sprawdz_dlugosci("index", strona_glowna.TITLE, strona_glowna.DESCRIPTION)
     zapisz("index.html", strona_glowna.strona_glowna())
-    nowe = {f"{u['slug']}.html" for u in WSZYSTKIE} | {"o-mnie.html", "uslugi.html", "index.html"}
+    nowe = {f"{u['slug']}.html" for u in WSZYSTKIE} | {"o-mnie.html", "uslugi.html", "index.html", "404.html"}
     for p in sorted(glob.glob(os.path.join(KATALOG, "*.html")) + glob.glob(os.path.join(KATALOG, "blog", "*.html"))):
         rel = os.path.relpath(p, KATALOG)
         if rel not in nowe:
