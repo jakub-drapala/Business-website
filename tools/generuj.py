@@ -507,6 +507,7 @@ BLOG_USLUGI = {
     "testy-niezawodnosci-workflow-ai": ["ofertowanie", "protokol-usterek"],
     "ai-ulatwia-budowanie-kto-utrzyma": ["narzedzia-na-zamowienie", "baza-wiedzy-ai"],
     "nierozliczone-wplaty-5-przyczyn": ["rozrachunki", "formaty-bankowe-iso-20022"],
+    "agent-ai-w-komunikatorze": ["asystent-ai-z-telefonu", "protokol-usterek"],
 }
 
 
