@@ -62,6 +62,11 @@ def schema():
             "@graph": [firma, witryna, faq_schema(FAQ_WSPOLPRACA + FAQ_AI)]}
 
 
+HERO_ASSETS = """<link rel="stylesheet" href="/hero.css?v=1">
+<script src="/hero.js?v=1" defer></script>
+"""
+
+
 def strona_glowna():
     p1 = "\n".join(_karta(s, t) for s, t in [
         ("asystent-ai-z-telefonu", "Budowa · warsztat · trasa · u klienta"),
@@ -74,7 +79,7 @@ def strona_glowna():
 
     return f"""<!DOCTYPE html>
 <html lang="pl">
-{head(TITLE, DESCRIPTION, "/", schema())}
+{head(TITLE, DESCRIPTION, "/", schema(), dodatki=HERO_ASSETS)}
 <body class="home-page">
 
 <a class="skip-link" href="#main-content">Przejdź do treści</a>
@@ -99,32 +104,42 @@ def strona_glowna():
     </div>
   </div>
   <div class="hero-right">
-    <div class="workflow-card">
-      <div class="workflow-heading"><span class="workflow-symbol" aria-hidden="true">↗</span><span>Przykład: zapytanie ofertowe</span></div>
-      <div class="workflow-caption">OD MAILA DO SZKICU OFERTY</div>
-      <ol class="workflow-steps">
-        <li>
-          <span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg></span>
-          <div><strong>Zapytanie z załącznikami</strong><span>Opis, rysunek w PDF, przedmiar</span></div>
-          <span class="workflow-state">01</span>
-        </li>
-        <li>
-          <span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 8 4 4 10-9M4 18h16M13 11h7"/></svg></span>
-          <div><strong>Wymagania i braki</strong><span>Każda pozycja z miejscem w dokumencie.<br>Braki jako pytania do klienta.</span></div>
-          <span class="workflow-state">02</span>
-        </li>
-        <li class="workflow-human">
-          <span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H5v18h14V8zM14 3v5h5M8 12h8M8 16h5"/></svg></span>
-          <div><strong>Kalkulacja i szkic oferty</strong><span>Z Waszego cennika i szablonu</span></div>
-          <span class="workflow-state">03</span>
-        </li>
-      </ol>
-      <div class="workflow-result"><span class="workflow-check" aria-hidden="true">✓</span><div><strong>Ofertowiec sprawdza i wysyła.</strong><span>AI nie wymyśla wymiarów ani cen.</span></div></div>
+    <div class="show" role="group" aria-label="Demonstracja tworzenia protokołu ze zdjęć z obchodu">
+    <div class="intro">Automatyzacja w praktyce</div>
+    <h2>Od zdjęć do protokołu usterek</h2>
+    <p class="example-context"><strong>To tylko przykład.</strong> Podobny system możemy zbudować dla innych dokumentów z Twojej branży.</p>
+    <div class="steps" aria-label="Wybierz etap animacji">
+    <button>1. Wysyłasz zdjęcia</button><button>2. AI tworzy pliki</button><button>3. Sprawdzasz</button>
     </div>
-    <div class="hero-person">
-      <img src="/jakub-drapala.webp" alt="" width="48" height="48">
-      <div><strong>Jakub Drapała</strong><span>Pracujesz bezpośrednio ze mną</span></div>
-      <a href="/o-mnie" aria-label="Więcej o Jakubie Drapale">↗</a>
+    <p id="caption"></p>
+    <div class="stage">
+    <div class="phone">
+    <div class="screen">
+    <div class="status">10:33 <i></i><svg width="35" height="10" viewBox="0 0 35 10" fill="currentColor"><path d="M0 9V6h2v3zm4 0V4h2v5zm4 0V2h2v7zm4 0V0h2v9z"/><rect x="19" y="1" width="14" height="8" rx="2" fill="none" stroke="currentColor"/><rect x="21" y="3" width="10" height="4" rx="1"/></svg></div>
+    <div class="chat"><span>‹</span><b>J</b><div>Asystent AI<small>● &nbsp;online</small></div></div>
+    <div class="thread">
+    <div class="start">Zaczynamy obchód.<br>Wyślij zdjęcia z opisem.</div>
+    <div class="album"><img src="/img/usterki/cokol.jpg" alt="Cokół schodów"><img src="/img/usterki/posadzka.jpg" alt="Poziomica na posadzce"><img src="/img/usterki/rysa.jpg" alt="Rysa na ścianie"></div>
+    <div class="end">Koniec obchodu <span>✓✓</span></div>
+    <div class="waiting">Tworzę pliki<span>•••</span></div>
+    <div class="done">Pliki gotowe ✓</div>
+    </div>
+    <div class="send">＋ <span>Wiadomość</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg></div>
+    </div></div>
+    <div class="notes">
+    <div class="label">ZDJĘCIA Z OBCHODU</div>
+    <div class="note"><img src="/img/usterki/cokol.jpg" alt=""><div><small>01 &nbsp; KLATKA SCHODOWA</small>Odstający cokół<span class="added">✓ Dodano do protokołu</span></div></div>
+    <div class="note"><img src="/img/usterki/posadzka.jpg" alt=""><div><small>02 &nbsp; KORYTARZ</small>Nierówna posadzka<span class="added">✓ Dodano do protokołu</span></div></div>
+    <div class="note"><img src="/img/usterki/rysa.jpg" alt=""><div><small>03 &nbsp; PODDASZE</small>Rysa na ścianie<span class="added">✓ Dodano do protokołu</span></div></div>
+    <div class="load"><div></div>Przygotowuję PDF i Excel</div>
+    </div>
+    <div class="report">
+    <a class="paper" href="/przyklady/protokol.pdf?v=2" target="_blank" rel="noopener"><img src="/img/usterki/protokol.webp" alt="Otwórz protokół Murtal ze zdjęciami w PDF"></a>
+    <a class="excel" href="/przyklady/usterki.xlsx?v=2"><b>X</b><div>Lista usterek.xlsx<small>Wersja do edycji</small></div><span>↓</span></a>
+    <div class="time"><b>✓</b><div><strong>22 s</strong><small>od ostatniej wiadomości<br>w tym teście</small></div></div>
+    </div>
+    </div>
+    <div class="player"><button id="pause" aria-label="Wstrzymaj animację">Ⅱ</button><button id="repeat" aria-label="Odtwórz od początku">↻</button><div class="meter"><div></div></div><a href="https://www.youtube.com/watch?v=BtB5dpkvzVk" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path fill="currentColor" d="M2 1L11 6 2 11Z"/></svg> Zobacz cały proces na filmie (3:45)</a></div>
     </div>
   </div>
 </section>
