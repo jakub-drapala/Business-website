@@ -21,10 +21,8 @@ export async function onRequestPost({request, env}) {
   const page = pages.has(data.page) ? data.page : 'inne';
   const item = files.has(data.item) || topics.has(data.item) ? data.item : '';
   const {event, source} = data;
-  if (env.EVENTS) {
-    env.EVENTS.writeDataPoint({indexes: [event], blobs: [source, page, item], doubles: [1]});
-  } else {
-    console.log(JSON.stringify({event, source, page, item}));
-  }
+  // Nie potwierdzaj zapisu po utracie powiązania z Analytics Engine.
+  if (!env.EVENTS) return new Response(null, {status: 503});
+  env.EVENTS.writeDataPoint({indexes: [event], blobs: [source, page, item], doubles: [1]});
   return new Response(null, {status: 204});
 }
