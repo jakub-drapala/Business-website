@@ -8,7 +8,7 @@ import json
 import re
 
 DOMENA = "https://j-soft.me"
-CSS_WERSJA = "9"
+CSS_WERSJA = "10"
 JS_WERSJA = "6"
 DATA_AKTUALIZACJI = "2026-12-05"
 DATA_AKTUALIZACJI_SLOWNIE = "5 grudnia 2026"
@@ -65,7 +65,7 @@ def nawigacja(aktywna="", cta_href="/kontakt", cta_tekst="Opisz, czego potrzebuj
     a = "\n".join(
         f'    <a href="{h}"{aktywny if k == aktywna else ""}>{t}</a>' for h, t, k in linki)
     return f"""<nav>
-  <a href="/" class="logo">J-SOFT<span> Jakub Drapała</span></a>
+  <a href="/" class="logo"><img src="/img/marka/j-soft.svg" width="397" height="101" alt="J-SOFT"><span> Jakub Drapała</span></a>
   <div class="nav-links" id="navigation-links">
 {a}
   </div>
@@ -93,7 +93,7 @@ def stopka():
     return f"""<footer class="site-footer">
   <div class="footer-top">
     <div class="footer-brand">
-      <a href="/" class="footer-logo">J-SOFT<span> Jakub Drapała</span></a>
+      <a href="/" class="footer-logo"><img src="/img/marka/j-soft-biale.svg" width="397" height="101" alt="J-SOFT"><span> Jakub Drapała</span></a>
       <p>AI do dokumentów w firmie: oferty, protokoły, porównania, przetargi, faktury.</p>
       <p>Dębica · między Tarnowem a Rzeszowem · zdalnie w całej Polsce<br><a href="tel:+48881087928">+48 881 087 928</a> · <a href="mailto:jakubdrapala@gmail.com">jakubdrapala@gmail.com</a></p>
     </div>
@@ -123,19 +123,20 @@ def head(tytul, opis, sciezka, schema=None, og_typ="website", dodatki=""):
 <meta property="og:locale" content="pl_PL">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="J-SOFT">
-<meta property="og:image" content="{DOMENA}/j-soft-gradient.jpeg">
+<meta property="og:image" content="{DOMENA}/img/marka/j-soft-social.png">
 <meta property="og:image:alt" content="J-SOFT Jakub Drapała">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{o}">
-<meta name="twitter:image" content="{DOMENA}/j-soft-gradient.jpeg">
+<meta name="twitter:image" content="{DOMENA}/img/marka/j-soft-social.png">
 <meta name="theme-color" content="#101f32">
 <title>{t}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png?v=2">
 <link rel="stylesheet" href="/style.css?v={CSS_WERSJA}">
 <script src="/site.js?v={JS_WERSJA}" defer></script>
 {dodatki}{ld}</head>"""
