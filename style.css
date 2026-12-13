@@ -606,3 +606,29 @@ footer p:last-child { width: 100%; text-align: right; }
 @media (max-width: 600px) {
   .svc-video { max-width: none; }
 }
+
+/* Przykłady i materiały do pobrania */
+.samples { padding: clamp(40px, 5vw, 72px) var(--page-gutter); }
+.sample-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; margin: 32px 0; }
+.sample-list article { display: flex; flex-direction: column; border-top: 2px solid var(--gold-light); padding-top: 18px; }
+.sample-list h3 { font-size: 21px; color: var(--navy); letter-spacing: -.5px; }
+.sample-list p { flex: 1; margin: 8px 0 16px; }
+.samples a, .sample-files a { color: var(--gold); font-weight: 600; }
+.sample-list a { padding: 6px 0; align-self: flex-start; }
+.sample-list a + a { font-size: 14px; color: var(--navy3); }
+.sample-note, .knowledge { background: var(--cream); padding: 20px 24px; border-left: 3px solid var(--gold-light); }
+.sample-files { display: flex; gap: 12px 24px; flex-wrap: wrap; }
+.knowledge details { border-top: 1px solid var(--line); }
+.knowledge summary { cursor: pointer; font-weight: 600; color: var(--navy); padding: 14px 0; }
+.knowledge #procedura { margin: 10px 0 0; font-size: 15px; }
+.match-guide { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 15px; }
+.match-guide caption { text-align: left; font-weight: 600; font-size: 20px; margin: 12px 0; }
+.match-guide th, .match-guide td { padding: 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.match-guide th { background: var(--navy); color: white; }
+.match-guide tr:nth-child(even) { background: var(--cream); }
+@media (max-width: 800px) {
+  .sample-list { grid-template-columns: 1fr; gap: 22px; }
+  .sample-list p { margin-bottom: 8px; }
+  .match-guide { font-size: 14px; }
+  .match-guide th, .match-guide td { padding: 8px 5px; hyphens: auto; }
+}

@@ -24,10 +24,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
-<link rel="stylesheet" href="/style.css?v=7">
-<script src="/site.js?v=5" defer></script>
+<link rel="stylesheet" href="/style.css?v=8">
+<script src="/site.js?v=6" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script src="/kontakt.js?v=5" defer></script>
+<script src="/kontakt.js?v=6" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Przejdź do treści</a>
@@ -80,7 +80,7 @@
       </div>
     </div>
 
-    <form class="contact-form" id="contact-form">
+    <form method="post" class="contact-form" id="contact-form">
       <div class="form-group">
         <label for="message">Jak ta praca wygląda dziś?</label>
         <textarea id="message" name="message" placeholder="Np. zapytania ofertowe przychodzą mailem z rysunkami, jedna osoba liczy wszystkie oferty i nie nadąża." aria-describedby="message-help" required></textarea>
@@ -99,6 +99,7 @@
         <input type="text" id="subject" name="subject" placeholder="Np. ofertowanie, protokół usterek, faktury z KSeF">
       </div>
 
+      <p class="form-help" role="status" id="form-status"></p>
       <button type="submit" id="submit-btn" class="btn-gold" style="border: none; font-family: 'DM Sans', sans-serif; cursor: pointer; text-align: center;">Wyślij wiadomość →</button>
     </form>
   </div>

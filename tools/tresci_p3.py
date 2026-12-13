@@ -282,6 +282,15 @@ BAZA = {
         ("Cena", "Stała za wdrożenie, ustalana przed startem"),
     ],
     "sections": [
+        ("Kto może zatwierdzić rabat?", """
+<div id="demo-bazy" class="knowledge">
+<p>Wybierz pytanie pracownika. To symulacja odpowiedzi na podstawie fikcyjnej procedury sprzedaży.</p>
+<details name="pytanie" open><summary>Czy mogę dać klientowi 8% rabatu?</summary><p>Potrzebujesz zgody kierownika sprzedaży. Samodzielnie możesz przyznać do 5%. <a href="#procedura">Sprawdź punkt 2</a>.</p></details>
+<details name="pytanie"><summary>Czy rabat obejmuje transport?</summary><p>Nie znalazłem tej informacji w dostępnej procedurze. Zapytaj kierownika przed wysłaniem oferty.</p></details>
+<details name="pytanie"><summary>Jaka jest marża na zamówieniu?</summary><p>W roli handlowca nie masz dostępu do raportów marżowych. W pilotażu sprawdzimy, czy wyszukiwarka ogranicza źródła zgodnie z uprawnieniami.</p></details>
+<p id="procedura"><strong>Procedura sprzedaży, wersja 3, pkt 2</strong><br>Handlowiec przyznaje rabaty do 5% włącznie. Wyższe rabaty zatwierdza kierownik sprzedaży.</p>
+</div>
+<p>Na próbę wybierz jeden dział, zestaw procedur i dziesięć typowych pytań. Razem ocenimy poprawność odpowiedzi, wskazanie źródeł i reakcję na brak informacji. <a href="/kontakt?temat=baza-wiedzy-ai">Zapytaj o pilotaż bazy wiedzy</a>.</p>"""),
         ("Po co firmie baza wiedzy z AI?", """
 <p>Żeby odpowiedź na pytanie, które w firmie pada co tydzień, nie zależała od jednej osoby. Wiedza zwykle leży w głowach kilku pracowników, w mailach, plikach i czatach. Problem zaczyna się, gdy ta osoba idzie na urlop albo odchodzi, nowy pracownik pyta o to samo co poprzedni, a dwie osoby podają klientowi dwie różne wersje. Wcześniej bazy wiedzy padały, bo ich napisanie, przeszukiwanie i aktualizacja kosztowały za dużo pracy. AI obniża wszystkie trzy koszty, jeśli człowiek zatwierdza treść.</p>"""),
         ("Jak działa baza wiedzy z AI?", """

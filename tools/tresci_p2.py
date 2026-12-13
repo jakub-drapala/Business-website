@@ -206,6 +206,11 @@ ISO = {
         ("Stan na", "5 grudnia 2026"),
     ],
     "sections": [
+        ("Czy plik z ERP jest gotowy do importu w banku?", """
+<p>W przykładowym eksporcie pain.001 dwa przelewy na 750 i 500 zł dają razem 1 250 zł. W nagłówku pozostało 1 200 zł. Raport pokazuje, gdzie szukać przyczyny i jak powtórzyć test po zmianie.</p>
+<p class="sample-files"><a href="/przyklady/iso-20022.pdf">Otwórz przykładowy raport PDF</a> <a href="/blog/kontrola-pliku-przelewow-pain-001">Sprawdź sumę krok po kroku</a></p>
+<p><strong>Pierwszy przegląd obejmuje jeden bank i jeden format.</strong> Porównuję testowy plik ze specyfikacją. Dostajesz listę rozbieżności, zalecenia dla zespołu ERP i sposób weryfikacji poprawek. Wdrożenie zmian wyceniam osobno.</p>
+<p><a href="/kontakt?temat=formaty-bankowe-iso-20022">Podaj bank, program i format</a>. Na tym etapie wystarczy opis, bez danych klientów i plików produkcyjnych.</p>"""),
         ("Co to jest ISO 20022?", """
 <p>Międzynarodowy standard wymiany danych finansowych, czyli wspólny język, w którym banki opisują przelewy, wyciągi i statusy płatności. Zamiast skrótowych pól tekstowych używa struktury XML, w której każda informacja (nadawca, odbiorca, tytuł, kwota) ma jednoznaczne miejsce. Przechodzi na niego cały świat płatności, ze SWIFT na czele, a stopniowo także polskie banki i system Elixir.</p>"""),
         ("Jakie terminy zmian obowiązują w Polsce?", """
@@ -252,7 +257,7 @@ ISO = {
     ],
     "powiazane": ["rozrachunki", "ksef", "narzedzia-na-zamowienie"],
     "blog": [("/blog/nierozliczone-wplaty-5-przyczyn", "Nierozliczone wpłaty: 5 przyczyn braku dopasowania przelewu")],
-    "cta": "Opisz, jakie formaty Was dotyczą",
+    "cta": "Zapytaj o przegląd jednego formatu",
 }
 
 P2 = [ANALIZA_SWZ, KOSZTORYSY, KSEF, ISO]

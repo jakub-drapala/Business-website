@@ -52,5 +52,11 @@
     "title": "Agent AI w komunikatorze: korzyści i praktyczne przykłady",
     "description": "Co daje połączenie agenta AI na komputerze z komunikatorem w telefonie? Korzyści dla firmy, przykłady zadań z różnych branż i zasady bezpiecznego startu.",
     "date": "2026-12-10"
+  },
+  {
+    "slug": "kontrola-pliku-przelewow-pain-001",
+    "title": "Jak sprawdzić plik pain.001 z ERP przed importem do banku?",
+    "description": "Dwa przelewy i 50 zł różnicy w nagłówku. Zobacz, jak porównać liczbę i sumę pozycji w XML oraz jak opisać problem zespołowi ERP.",
+    "date": "2026-12-13"
   }
 ]

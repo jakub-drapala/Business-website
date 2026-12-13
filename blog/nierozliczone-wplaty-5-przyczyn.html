@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
-<link rel="stylesheet" href="/style.css?v=7">
+<link rel="stylesheet" href="/style.css?v=8">
 <style>
 .article-wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
 .article-meta { color: var(--muted); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 24px; }
@@ -39,8 +39,8 @@
 .article-sources ul { margin: 8px 0 0 22px; }
 .article-sources a { color: var(--gold); word-break: break-all; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Nierozliczone wpłaty: 5 przyczyn braku dopasowania przelewu", "description": "Wpłata jest na wyciągu, a program nie rozliczył faktury? 5 przyczyn: płatność zbiorcza, częściowa, inny rachunek, tytuł bez numeru. Co poprawić w imporcie.", "datePublished": "2026-10-04", "dateModified": "2026-10-04", "inLanguage": "pl-PL", "mainEntityOfPage": "https://j-soft.me/blog/nierozliczone-wplaty-5-przyczyn", "author": {"@type": "Person", "name": "Jakub Drapała"}, "publisher": {"@type": "Organization", "name": "J-SOFT", "url": "https://j-soft.me/"}}</script>
-<script src="/site.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Nierozliczone wpłaty: 5 przyczyn braku dopasowania przelewu", "description": "Wpłata jest na wyciągu, a program nie rozliczył faktury? 5 przyczyn: płatność zbiorcza, częściowa, inny rachunek, tytuł bez numeru. Co poprawić w imporcie.", "datePublished": "2026-10-04", "dateModified": "2026-12-13", "inLanguage": "pl-PL", "mainEntityOfPage": "https://j-soft.me/blog/nierozliczone-wplaty-5-przyczyn", "author": {"@type": "Person", "name": "Jakub Drapała"}, "publisher": {"@type": "Organization", "name": "J-SOFT", "url": "https://j-soft.me/"}}</script>
+<script src="/site.js?v=6" defer></script>
 </head>
 <body>
 
@@ -72,6 +72,16 @@
   <p class="article-disclaimer article-top-link">Chcesz, żeby ktoś przejrzał nierozliczone wpłaty za Ciebie? Zobacz <a href="/rozrachunki">przegląd rozrachunków</a>: miesiąc wyciągu, lista wpłat z proponowaną fakturą i uzasadnieniem.</p>
   <div class="article-body">
 <p>Na wyciągu jest 18 400 zł od stałego klienta, a w tytule tylko „faktury wrzesień”. Program zaimportował wpłatę, ale żadnej faktury nie rozliczył. Otwierasz rozrachunki, szukasz dokumentów, które dają tę sumę, i przechodzisz do następnej pozycji. Import działa, a ręczna praca zaczyna się dopiero po nim.</p>
+<table class="match-guide">
+<caption>Jak znaleźć przyczynę w historii wpłat?</caption>
+<thead><tr><th>Objaw</th><th>Co sprawdzić</th><th>Co zmienić, jeśli problem wraca</th></tr></thead>
+<tbody>
+<tr><td>Brak numeru</td><td>Pełny tytuł w wyciągu</td><td>Sprawdź, czy import zachowuje cały opis.</td></tr>
+<tr><td>Jedna wpłata za kilka faktur</td><td>Sumę dokumentów wskazanych przez klienta</td><td>Dodaj propozycję podziału do akceptacji.</td></tr>
+<tr><td>Kwota za mała</td><td>Raty i korekty</td><td>Pozostaw otwarte saldo po częściowej wpłacie.</td></tr>
+<tr><td>Inny nadawca</td><td>Potwierdzenie płatnika</td><td>Wymagaj weryfikacji nowego rachunku.</td></tr>
+<tr><td>Kilka pasujących faktur</td><td>Numer, datę i kontrahenta</td><td>Zatrzymaj automatyczne dopasowanie przy remisie.</td></tr>
+</tbody></table>
 <h2>Co bank przekazuje programowi razem z przelewem?</h2>
 <p>Program księgowy nie widzi przelewu tak, jak widzisz go w bankowości. Dostaje plik wyciągu, najczęściej w formacie MT940, i z niego musi odczytać, kto zapłacił i za co.</p>
 <p>W wyciągu każda operacja ma opis w polu oznaczonym :86:. W <a href="https://www.bankmillennium.pl/documents/10184/112009/Opis__formatu__pliku_wyciagow__MT940v20120309_1216885.pdf/a22af939-a795-4c88-afa3-dd64d7b8334f?t=1486114487507" rel="noopener">specyfikacji MT940 Banku Millennium</a> tytuł operacji jest pocięty na kolejne podpola po 35 znaków, nazwa i adres kontrahenta trafiają do osobnych podpól, a jego rachunek do jeszcze innego. Inny bank układa to samo pole po swojemu. Program musi te kawałki rozpoznać i skleić, zanim zacznie szukać numeru faktury.</p>
@@ -92,7 +102,7 @@
   </div>
   <p class="article-disclaimer article-related"><strong>Powiązane usługi:</strong> <a href="/rozrachunki">Rozrachunki</a> · <a href="/formaty-bankowe-iso-20022">Formaty bankowe ISO 20022</a></p>
   <div class="article-disclaimer">Ten artykuł opisuje praktyczne aspekty procesów w firmie i nie stanowi porady podatkowej ani prawnej. Aktualny stan przepisów sprawdzisz w źródłach na dole artykułu.</div>
-  <div class="article-cta"><a href="/rozrachunki" class="btn-gold">Opisz 3 wpłaty, których program nie rozliczył →</a></div>
+  <div class="article-cta"><a href="/kontakt?temat=rozrachunki" class="btn-gold">Opisz 3 wpłaty, których program nie rozliczył →</a></div>
   <div class="article-sources"><strong>Źródła:</strong>
     <ul>
       <li><a href="https://www.mbank.pl/pdf/msp-korporacje/mbank-companynet/mbank-companynet-struktura-zbioru-importu-eksportu-danych-w-formacie-elixir-v1.82.pdf" rel="noopener">https://www.mbank.pl/pdf/msp-korporacje/mbank-companynet/mbank-companynet-struktura-zbioru-importu-eksportu-danych-w-formacie-elixir-v1.82.pdf</a></li>

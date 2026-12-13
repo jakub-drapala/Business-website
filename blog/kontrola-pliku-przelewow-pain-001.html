@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://j-soft.me/blog/kontrola-pliku-przelewow-pain-001">
+<meta name="description" content="Dwa przelewy i 50 zł różnicy w nagłówku. Zobacz, jak porównać liczbę i sumę pozycji w XML oraz jak opisać problem zespołowi ERP.">
+<meta property="og:title" content="Jak sprawdzić plik pain.001 z ERP przed importem do banku?">
+<meta property="og:description" content="Dwa przelewy i 50 zł różnicy w nagłówku. Zobacz, jak porównać liczbę i sumę pozycji w XML oraz jak opisać problem zespołowi ERP.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://j-soft.me/blog/kontrola-pliku-przelewow-pain-001">
+<meta property="og:site_name" content="J-SOFT">
+<meta property="og:image" content="https://j-soft.me/j-soft-gradient.jpeg">
+<meta property="og:image:alt" content="J-SOFT - uslugi IT dla firm">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jak sprawdzić plik pain.001 z ERP przed importem do banku?">
+<meta name="twitter:description" content="Dwa przelewy i 50 zł różnicy w nagłówku. Zobacz, jak porównać liczbę i sumę pozycji w XML oraz jak opisać problem zespołowi ERP.">
+<meta name="twitter:image" content="https://j-soft.me/j-soft-gradient.jpeg">
+<meta name="theme-color" content="#0a1628">
+<title>Jak sprawdzić plik pain.001 z ERP przed importem do banku?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
+<link rel="stylesheet" href="/style.css?v=8">
+<style>
+.article-wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+.article-meta { color: var(--muted); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 24px; }
+.article-body p { line-height: 1.75; margin: 0 0 18px; font-size: 16.5px; }
+.article-body h2 { color: var(--navy); margin: 36px 0 14px; font-size: 26px; }
+.article-body h3 { color: var(--navy); margin: 28px 0 10px; font-size: 20px; }
+.article-body ul { margin: 0 0 18px 22px; line-height: 1.7; }
+.article-body a { color: var(--gold); }
+.article-disclaimer { background: var(--cream); border-left: 3px solid var(--gold); padding: 16px 20px; font-size: 14px; color: var(--muted); margin: 32px 0; }
+.article-cta { margin: 40px 0; }
+.article-sources { font-size: 14px; color: var(--muted); margin-top: 40px; }
+.article-sources ul { margin: 8px 0 0 22px; }
+.article-sources a { color: var(--gold); word-break: break-all; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Jak sprawdzić plik pain.001 z ERP przed importem do banku?", "description": "Dwa przelewy i 50 zł różnicy w nagłówku. Zobacz, jak porównać liczbę i sumę pozycji w XML oraz jak opisać problem zespołowi ERP.", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "pl-PL", "mainEntityOfPage": "https://j-soft.me/blog/kontrola-pliku-przelewow-pain-001", "author": {"@type": "Person", "name": "Jakub Drapała"}, "publisher": {"@type": "Organization", "name": "J-SOFT", "url": "https://j-soft.me/"}}</script>
+<script src="/site.js?v=6" defer></script>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="logo">J-SOFT<span> Jakub Drapała</span></a>
+  <div class="nav-links" id="navigation-links">
+    <a href="/uslugi">Usługi</a>
+    <a href="/szkolenia-ai">Szkolenia</a>
+    <a href="/o-mnie">O mnie</a>
+    <a href="/blog/" class="active">Blog</a>
+    <a href="/kontakt">Kontakt</a>
+  </div>
+  <a href="/kontakt" class="nav-cta">Opisz, czego potrzebujesz</a>
+  <button class="hamburger" type="button" aria-label="Otwórz menu" aria-controls="navigation-links" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="page-hero">
+  <div class="section-eyebrow">Blog · 2026-12-13</div>
+  <h1>Jak sprawdzić plik pain.001 z ERP przed importem do banku?</h1>
+  <p class="page-hero-desc">Dwa przelewy i 50 zł różnicy w nagłówku. Zobacz, jak porównać liczbę i sumę pozycji w XML oraz jak opisać problem zespołowi ERP.</p>
+</div>
+
+<div class="divider"></div>
+
+<div class="article-wrap">
+  <div class="article-meta">Stan na: 2026-12-13</div>
+  <div class="article-body">
+<p>W ERP zmieniasz drugą płatność z 450 na 500 zł. Zapisujesz paczkę ponownie. W szczegółach widać już 500 zł, ale w podsumowaniu została poprzednia kwota. Na takim fikcyjnym przykładzie pokażę, jak znaleźć rozbieżność bez dostępu do rachunku i bez wysyłania przelewu.</p>
+<h2>1. Ustal, jakiej wersji pliku oczekuje bank</h2>
+<p>Porównaj wersję w przestrzeni nazw dokumentu XML z instrukcją importu dla konkretnego banku i kanału. W przykładzie pracujemy na pain.001.001.09. Jeśli dokumentacja przewiduje inną wersję, sprawdź ustawienia eksportu w ERP. Sama zmiana numeru w XML nie dostosuje jego zawartości.</p>
+<h2>2. Porównaj nagłówek z listą przelewów</h2>
+<p>Użyj kopii testowej z fikcyjnymi danymi. W naszym przykładzie jest jedna grupa płatności i jedna waluta. W sekcji <code>GrpHdr</code> odszukaj liczbę operacji <code>NbOfTxs</code> i sumę kontrolną <code>CtrlSum</code>. Porównaj je z pozycjami w pliku, a nie tylko z widokiem paczki w ERP.</p>
+<table class="match-guide"><caption>Paczka po zmianie drugiego przelewu</caption>
+<thead><tr><th>Kontrola</th><th>Nagłówek</th><th>Pozycje</th></tr></thead>
+<tbody><tr><td>Liczba przelewów</td><td>2</td><td>2</td></tr>
+<tr><td>Suma</td><td>1 200 zł</td><td>750 + 500 = 1 250 zł</td></tr></tbody></table>
+<p>Liczba się zgadza, suma jest o 50 zł za mała. To wystarczy, żeby wstrzymać dalszy test importu i zgłosić problem. Zgodność obu pól nie potwierdza jeszcze poprawności całego pliku.</p>
+<h2>3. Przekaż zespołowi ERP test do powtórzenia</h2>
+<p>„Utwórz dwa przelewy na 750 i 450 zł. Wyeksportuj paczkę. Zmień drugą kwotę na 500 zł i wygeneruj nowy plik. Oczekujemy sumy 1 250 zł, a otrzymujemy 1 200 zł. Sprawdź również wynik po usunięciu drugiej pozycji. Powinien zostać jeden przelew na 750 zł”.</p>
+<p>Do zgłoszenia dopisz wersję programu, wybrany profil banku i moment eksportu. Nie przesyłaj produkcyjnego pliku przez formularz kontaktowy.</p>
+<h2>Co dalej, jeśli sumy są poprawne?</h2>
+<p>Wróć do komunikatu banku i instrukcji wybranego kanału. Ustal, czy wskazuje konkretną pozycję lub pole. Jeśli tak, przygotuj najmniejszy testowy przykład, który odtwarza błąd. W <a href="/przyklady/iso-20022.pdf">przykładowym raporcie PDF</a> zobaczysz, jak można zapisać ustalenia i warunki odbioru poprawki.</p>
+<p>Więcej o formatach i terminach znajdziesz w <a href="/formaty-bankowe-iso-20022">przewodniku po ISO 20022</a>. Nazwy pól można porównać z <a href="https://www.mbiznes.mbank.pl/pdf/msp-korporacje/bankowosc-elektroniczna/struktury-plikow-wymiany-danych/swiftnetkorpo-pain00100103-specification.pdf#page=31">przykładem dokumentacji mBanku</a>. Wymagania sprawdź dla własnego banku.</p>
+  </div>
+  <div class="article-cta"><a href="/kontakt?temat=formaty-bankowe-iso-20022" class="btn-gold">Zapytaj o kontrolę pliku z ERP →</a></div>
+</div>
+
+<div class="cta-section">
+  <div>
+    <h2 class="cta-title">Masz podobny problem<br>w swojej firmie?<br><em>Porozmawiajmy.</em></h2>
+    <div class="cta-sub">Opowiedz mi o swoim procesie — razem znajdziemy rozwiązanie.</div>
+  </div>
+  <a href="/kontakt" class="btn-gold">Bezpłatna konsultacja →</a>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="/" class="footer-logo">J-SOFT<span> Jakub Drapała</span></a>
+      <p>AI do dokumentów w firmie: oferty, protokoły, porównania, przetargi, faktury.</p>
+      <p>Dębica · między Tarnowem a Rzeszowem · zdalnie w całej Polsce<br><a href="tel:+48881087928">+48 881 087 928</a> · <a href="mailto:jakubdrapala@gmail.com">jakubdrapala@gmail.com</a></p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Teren, budowa i oferty</p>
+      <ul>
+        <li><a href="/asystent-ai-z-telefonu">Agent AI: zlecanie zadań przez komunikator</a></li>
+        <li><a href="/ofertowanie">Ofertowanie z AI</a></li>
+        <li><a href="/protokol-usterek">Protokół usterek</a></li>
+        <li><a href="/porownanie-ofert-wykonawcow">Porównanie ofert wykonawców</a></li>
+        <li><a href="/analiza-swz">Analiza SWZ</a></li>
+        <li><a href="/kosztorysy">Kosztorysy i przedmiary</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Faktury i płatności</p>
+      <ul>
+        <li><a href="/ksef">Faktury z KSeF</a></li>
+        <li><a href="/formaty-bankowe-iso-20022">Formaty bankowe ISO 20022</a></li>
+        <li><a href="/rozrachunki">Rozrachunki</a></li>
+        <li><a href="/audyt-faktur-ksef">Audyt faktur z KSeF</a></li>
+        <li><a href="/marza-gastronomia">Marża w gastronomii</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Pozostałe</p>
+      <ul>
+        <li><a href="/obsluga-zapytan-i-reklamacji">Zapytania i reklamacje</a></li>
+        <li><a href="/narzedzia-na-zamowienie">Narzędzia na zamówienie</a></li>
+        <li><a href="/baza-wiedzy-ai">Baza wiedzy z AI</a></li>
+        <li><a href="/szkolenia-ai">Szkolenia z AI</a></li>
+        <li><a href="/wideo-ai">Piosenki z klipem</a></li>
+        <li><a href="/o-mnie">O mnie</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 J-SOFT Jakub Drapała · <a href="/kontakt">Kontakt</a> · <a href="/uslugi">Wszystkie usługi</a></p>
+</footer>
+
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "882d9c8667b04eb5aa3e356e2c5c215f"}'></script>
+</body>
+</html>

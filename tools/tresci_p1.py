@@ -103,7 +103,7 @@ PROTOKOL = {
         "miniatura": "/img/wideo/protokol-usterek.webp",
         "czas": "PT1M49S",
         "data": "2026-12-07",
-        "podpis": 'Nagranie z działającego demo (1:49). Firma i dane są fikcyjne. Więcej filmów na kanale <a href="https://www.youtube.com/@jsoft-ai" target="_blank" rel="noopener">J-SOFT · AI w praktyce ↗</a>',
+        "podpis": 'Nagranie z działającego demo (1:49). W tym teście dokument powstał 22 sekundy po ostatniej wiadomości. Dane są fikcyjne. Więcej filmów na kanale <a href="https://www.youtube.com/@jsoft-ai" target="_blank" rel="noopener">J-SOFT · AI w praktyce ↗</a>',
     },
     "answer": "Podczas obchodu robisz telefonem zdjęcia usterek z krótkim podpisem i nagrywasz głosówki. Na koniec dostajesz protokół w PDF, listę usterek w Excelu i osobny PDF dla każdego podwykonawcy, z terminem usunięcia zależnym od priorytetu. Rozwiązanie jest dla generalnych wykonawców, kierowników budów, firm odbierających mieszkania i zarządców najmu.",
     "facts": [
@@ -121,6 +121,10 @@ PROTOKOL = {
 <li>Na koniec wysyłasz „koniec”. Dostajesz komplet dokumentów na ten sam czat.</li>
 </ol>
 <p>W wersji, którą pokazuję, obchód działa przez komunikator Telegram, bez instalowania osobnej aplikacji.</p>"""),
+        ("Zobacz dokumenty z przykładowego obchodu", """
+<p>„Po lewej przy brodziku brakuje silikonu”. Z tej notatki powstaje zgłoszenie U01 dla glazurników. W arkuszu zmienisz status po odbiorze. Na drugiej stronie PDF znajdziesz karty kontroli napraw.</p>
+<p class="sample-files"><a href="/przyklady/protokol.pdf">Otwórz protokół PDF · 2 strony</a> <a href="/przyklady/usterki.xlsx" download>Pobierz listę do Excela</a></p>
+<p>Dane w plikach są fikcyjne. W pilotażu sprawdzimy jeden obchód na Waszym wzorze. Przed wysyłką kierownik potwierdzi opis, ekipę i termin każdej naprawy.</p>"""),
         ("Co jest w protokole usterek?", """
 <p>Każda usterka to osobna pozycja z miniaturą zdjęcia i polami:</p>
 <ul>
@@ -137,8 +141,7 @@ PROTOKOL = {
 <p>Opisuje tylko to, co widać, i to, co napisałeś albo powiedziałeś. Twój podpis i głosówka mają pierwszeństwo przed interpretacją zdjęcia. Gdy zdjęcie jest nieczytelne, AI pyta, co na nim jest, zamiast zgadywać. Wymiarów, szerokości rys i odchyłek, których nikt nie zmierzył, nie podaje. Wpisuje wtedy „do pomiaru na miejscu”.</p>"""),
         ("Dlaczego data i godzina w protokole mają znaczenie?", """
 <p>Protokół zapisuje, kiedy zrobiono zdjęcie i kiedy powstał dokument. Przy zgłoszeniu z placu budowy to jeden zapis: stwierdzone o tej godzinie, pismo wysłane kilka minut później. Gdy później pojawia się pytanie, kto i kiedy wiedział o usterce, taki zapis bywa ważniejszy niż treść samego pisma.</p>"""),
-        ("Czy można zobaczyć przykład?", """
-<p>Tak. Mam przykładowy protokół na fikcyjnej firmie i obiekcie. Pokazuję go na rozmowie, razem z tym, jak wygląda obchód na telefonie. <!-- TODO: dodać zrzut przykładowego protokołu (fikcyjne dane, podpisane) --></p>"""),
+
     ],
     "nie": [
         "Nie ocenia stanu technicznego ani przyczyn usterek. Dokumentuje to, co widać i co zgłosiła osoba na obchodzie.",
@@ -164,7 +167,7 @@ PROTOKOL = {
     ],
     "powiazane": ["asystent-ai-z-telefonu", "porownanie-ofert-wykonawcow", "ofertowanie", "kosztorysy"],
     "blog": [("/blog/testy-niezawodnosci-workflow-ai", "Testy niezawodności workflow AI: co sprawdzić przed startem")],
-    "cta": "Opisz, jak dziś robicie protokoły",
+    "cta": "Chcę protokół w swoim szablonie",
 }
 
 POROWNANIE = {

@@ -232,3 +232,56 @@
   initReveal(hasTimeline ? '.process-track, .process-panel' : '.process-step');
   initFaqFilter();
 })();
+
+/* Liczniki działań bez identyfikatora użytkownika i bez pól formularza. */
+(function () {
+  'use strict';
+  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+  var params = new URLSearchParams(location.search);
+  var ref = document.referrer ? new URL(document.referrer).hostname : '';
+  var source = params.get('utm_source');
+  var channel = 'inne';
+  if (source === 'youtube' || /(^|\.)youtube\.com$/.test(ref)) channel = 'youtube';
+  else if (source === 'google' && params.get('utm_campaign') === 'profil_firmy') channel = 'wizytowka';
+  else if (/(^|\.)google\.(com|pl)$/.test(ref)) channel = 'google';
+  else if (ref === location.hostname) channel = params.get('z') || 'wewnetrzne';
+  if (!['google', 'wizytowka', 'youtube', 'wewnetrzne'].includes(channel)) channel = 'inne';
+
+  // Tylko nazwa kanału, bez kopiowania obcych parametrów ani przechowywania cookies.
+  if (['google', 'wizytowka', 'youtube'].includes(channel)) {
+    document.querySelectorAll('a[href^="/"]').forEach(function (a) {
+      if (a.origin !== location.origin || /\.[a-z0-9]+$/i.test(a.pathname)) return;
+      var url = new URL(a.href);
+      url.searchParams.set('z', channel);
+      a.href = url.href;
+    });
+  }
+
+  function track(event, item) {
+    var payload = {event: event, source: channel, page: document.querySelector('link[rel=canonical]') ? new URL(document.querySelector('link[rel=canonical]').href).pathname : 'inne', item: item || ''};
+    fetch('/api/zdarzenie', {
+      method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer',
+      keepalive: true, body: JSON.stringify(payload)
+    }).catch(function () { /* Pomiar nie blokuje kontaktu. */ });
+  }
+  document.addEventListener('click', function (e) {
+    var target = e.target.closest('a, .video-play, #demo-run, .knowledge summary');
+    if (!target) return;
+    if (target.protocol === 'tel:') track('click_phone');
+    else if (target.protocol === 'mailto:') track('click_email');
+    else if (target.pathname && target.pathname.startsWith('/przyklady/')) track('download_example', target.pathname);
+    else if (target.pathname === '/kontakt') track('contact_link');
+    else if (!target.href) track('view_demo');
+  }, true);
+
+  var form = document.getElementById('contact-form');
+  if (form) {
+    var topic = params.get('temat') || '';
+    if (!['konsultacja', 'pilotaz', 'wideo'].includes(topic) &&
+        !Array.from(document.links).some(function (a) { return a.pathname === '/' + topic; })) topic = '';
+    form.addEventListener('input', function () { track('contact_start', topic); }, {once: true});
+    ['generate_lead', 'contact_error'].forEach(function (name) {
+      form.addEventListener(name, function () { track(name, topic); });
+    });
+  }
+})();

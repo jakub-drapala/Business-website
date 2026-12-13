@@ -24,8 +24,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
-<link rel="stylesheet" href="/style.css?v=7">
-<script src="/site.js?v=5" defer></script>
+<link rel="stylesheet" href="/style.css?v=8">
+<script src="/site.js?v=6" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,7 +37,7 @@
       "name": "ISO 20022 w polskich bankach: pain.001, camt.053 | J-SOFT",
       "description": "Poradnik: pain.001.001.09 zamiast starych formatów, camt.053 zamiast MT940, adres ustrukturyzowany, Elixir na ISO 20022, VoP. Terminy i źródła.",
       "inLanguage": "pl-PL",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "@id": "https://j-soft.me/o-mnie#jakub",
@@ -173,12 +173,19 @@
   <h1>Formaty bankowe ISO 20022:<br><em>co się zmienia i kiedy.</em></h1>
   
   <p class="page-hero-desc">pain.001, camt.053, adres ustrukturyzowany, Elixir, VoP. Stan na 5 grudnia 2026 r., ze źródłami.</p>
-  <div class="svc-hero-cta"><a class="btn-gold" href="/kontakt?temat=formaty-bankowe-iso-20022">Opisz, jakie formaty Was dotyczą <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#jak-to-dziala">Przejdź do treści <span aria-hidden="true">↓</span></a></div>
+  <div class="svc-hero-cta"><a class="btn-gold" href="/kontakt?temat=formaty-bankowe-iso-20022">Zapytaj o przegląd jednego formatu <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#jak-to-dziala">Przejdź do treści <span aria-hidden="true">↓</span></a></div>
 </header>
 
 <div class="svc-layout" id="jak-to-dziala">
 <article class="svc-article">
 <p class="svc-answer">ISO 20022 to standard komunikatów bankowych w XML, który zastępuje stare formaty: przelewy zlecane plikiem przechodzą na pain.001 (w wersji 09), a wyciągi z MT940 na camt.053. Zmiana dotyczy głównie firm, które eksportują przelewy z ERP lub importują wyciągi do programu księgowego, oraz dostawców i partnerów wdrożeniowych tych programów. Poniżej terminy według źródeł banków i KIR na 5 grudnia 2026 r. Część z nich się przesuwa, więc przed decyzją sprawdź komunikat swojego banku.</p>
+<section>
+<h2>Czy plik z ERP jest gotowy do importu w banku?</h2>
+<p>W przykładowym eksporcie pain.001 dwa przelewy na 750 i 500 zł dają razem 1 250 zł. W nagłówku pozostało 1 200 zł. Raport pokazuje, gdzie szukać przyczyny i jak powtórzyć test po zmianie.</p>
+<p class="sample-files"><a href="/przyklady/iso-20022.pdf">Otwórz przykładowy raport PDF</a> <a href="/blog/kontrola-pliku-przelewow-pain-001">Sprawdź sumę krok po kroku</a></p>
+<p><strong>Pierwszy przegląd obejmuje jeden bank i jeden format.</strong> Porównuję testowy plik ze specyfikacją. Dostajesz listę rozbieżności, zalecenia dla zespołu ERP i sposób weryfikacji poprawek. Wdrożenie zmian wyceniam osobno.</p>
+<p><a href="/kontakt?temat=formaty-bankowe-iso-20022">Podaj bank, program i format</a>. Na tym etapie wystarczy opis, bez danych klientów i plików produkcyjnych.</p>
+</section>
 <section>
 <h2>Co to jest ISO 20022?</h2>
 <p>Międzynarodowy standard wymiany danych finansowych, czyli wspólny język, w którym banki opisują przelewy, wyciągi i statusy płatności. Zamiast skrótowych pól tekstowych używa struktury XML, w której każda informacja (nadawca, odbiorca, tytuł, kwota) ma jednoznaczne miejsce. Przechodzi na niego cały świat płatności, ze SWIFT na czele, a stopniowo także polskie banki i system Elixir.</p>
@@ -250,7 +257,7 @@
 <details class="faq-item"><summary>Czym jest Elixir i dlaczego przechodzi na ISO 20022?</summary><div class="faq-answer"><p>Elixir to system rozliczeń przelewów krajowych w złotych prowadzony przez KIR. Przejście na ISO 20022 ujednolica go z systemami europejskimi. Według dostępnych źródeł ma nastąpić między pierwszą połową 2027 a II kwartałem 2028 r.</p></div></details>
 </div>
 </section>
-<p class="svc-updated">Ostatnia aktualizacja: <time datetime="2026-12-05">5 grudnia 2026</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
+<p class="svc-updated">Ostatnia aktualizacja: <time datetime="2026-12-13">13 grudnia 2026</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
 </article>
 
 <aside class="svc-aside" aria-label="W skrócie">
@@ -262,7 +269,7 @@
 <dt>Pomoc</dt><dd>Przegląd plików eksportu i importu, testy na przykładowych plikach</dd>
 <dt>Stan na</dt><dd>5 grudnia 2026</dd>
 </dl>
-<a class="btn-gold" href="/kontakt?temat=formaty-bankowe-iso-20022">Opisz, jakie formaty Was dotyczą <span class="arr" aria-hidden="true">↗</span></a>
+<a class="btn-gold" href="/kontakt?temat=formaty-bankowe-iso-20022">Zapytaj o przegląd jednego formatu <span class="arr" aria-hidden="true">↗</span></a>
 </div>
 <div class="svc-aside-box">
 <p class="svc-aside-title">Powiązane usługi</p>
@@ -277,7 +284,7 @@
 </aside>
 </div>
 
-<div class="cta-section"><div><h2 class="cta-title">Opisz, jak to wygląda<br><em>u Ciebie.</em></h2><div class="cta-sub">Wystarczy kilka zdań. Odpowiadam z propozycją i wyceną, zwykle w 1–2 dni robocze. Pierwsza rozmowa jest bezpłatna.</div></div><a href="/kontakt?temat=formaty-bankowe-iso-20022" class="btn-gold">Opisz, jakie formaty Was dotyczą <span class="arr" aria-hidden="true">↗</span></a></div>
+<div class="cta-section"><div><h2 class="cta-title">Opisz, jak to wygląda<br><em>u Ciebie.</em></h2><div class="cta-sub">Wystarczy kilka zdań. Odpowiadam z propozycją i wyceną, zwykle w 1–2 dni robocze. Pierwsza rozmowa jest bezpłatna.</div></div><a href="/kontakt?temat=formaty-bankowe-iso-20022" class="btn-gold">Zapytaj o przegląd jednego formatu <span class="arr" aria-hidden="true">↗</span></a></div>
 </main>
 
 <footer class="site-footer">

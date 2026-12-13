@@ -27,6 +27,12 @@ import strona_glowna
 KATALOG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WSZYSTKIE = P1 + P2 + P3
 OSTRZEZENIA = []
+AKTUALIZACJE = {
+    slug: ("2026-12-13", "13 grudnia 2026") for slug in (
+        "", "kontakt", "o-mnie", "protokol-usterek", "formaty-bankowe-iso-20022", "baza-wiedzy-ai",
+        "blog/", "blog/baza-wiedzy-firmowa-z-ai", "blog/nierozliczone-wplaty-5-przyczyn",
+    )
+}
 
 
 def sprawdz_dlugosci(slug, title, description):
@@ -44,6 +50,7 @@ def zapisz(nazwa, tresc):
 def strona_uslugi(u):
     slug = u["slug"]
     sciezka = f"/{slug}"
+    data, opis_daty = AKTUALIZACJE.get(slug, (DATA_AKTUALIZACJI, DATA_AKTUALIZACJI_SLOWNIE))
     krotka = USLUGI_PO_SLUGU[slug][1]
     sprawdz_dlugosci(slug, u["title"], u["description"])
     poradnik = u.get("kind") == "poradnik"
@@ -68,7 +75,7 @@ def strona_uslugi(u):
         "name": u["title"],
         "description": u["description"],
         "inLanguage": "pl-PL",
-        "dateModified": DATA_AKTUALIZACJI,
+        "dateModified": data,
         "author": {"@type": "Person", "@id": OSOBA_ID, "name": "Jakub Drapała", "url": f"{DOMENA}/o-mnie"},
         "about": {"@id": f"{DOMENA}{sciezka}#usluga"},
     }
@@ -159,7 +166,7 @@ def strona_uslugi(u):
 {faq_html(u["faq"])}
 </div>
 </section>
-<p class="svc-updated">Ostatnia aktualizacja: <time datetime="{DATA_AKTUALIZACJI}">{DATA_AKTUALIZACJI_SLOWNIE}</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
+<p class="svc-updated">Ostatnia aktualizacja: <time datetime="{data}">{opis_daty}</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
 </article>
 
 <aside class="svc-aside" aria-label="W skrócie">
@@ -213,7 +220,7 @@ def strona_o_mnie():
         "knowsAbout": ["systemy płatności", "ISO 20022", "camt.053", "pain.001", "KSeF",
                        "kosztorysowanie budowlane", "przedmiary robót", "przetargi budowlane",
                        "automatyzacja dokumentów z AI", "szkolenia z AI", "Java", "Python"],
-        "sameAs": ["https://www.linkedin.com/in/jakub-drapala/", "https://www.youtube.com/@j-soft-fun",
+        "sameAs": ["https://www.linkedin.com/in/jakub-drapala/", "https://www.youtube.com/@jsoft-ai",
                    "https://www.tiktok.com/@j_soft_fun"],
     }
     profil = {
@@ -222,7 +229,6 @@ def strona_o_mnie():
         "url": f"{DOMENA}/o-mnie",
         "name": title,
         "inLanguage": "pl-PL",
-        "dateModified": DATA_AKTUALIZACJI,
         "mainEntity": {"@id": OSOBA_ID},
     }
     schema = {"@context": "https://schema.org", "@graph": [profil, osoba, okruszki_schema(okruszki)]}
@@ -336,7 +342,7 @@ def strona_o_mnie():
 <h2>Jakich technologii używam?</h2>
 <p>Backend i integracje: Java, Spring Boot, SQL, Python, REST API. Aplikacje webowe i mobilne: Angular, React, React Native, Flutter. Automatyzacja i dane: Python, modele językowe, przepływy pracy. Wdrożenie i utrzymanie: Docker, CI/CD, chmura, Linux.</p>
 </section>
-<p class="svc-updated">Ostatnia aktualizacja: <time datetime="{DATA_AKTUALIZACJI}">{DATA_AKTUALIZACJI_SLOWNIE}</time></p>
+<p class="svc-updated">Ostatnia aktualizacja: <time datetime="{AKTUALIZACJE["o-mnie"][0]}">{AKTUALIZACJE["o-mnie"][1]}</time></p>
 </article>
 
 <aside class="svc-aside" aria-label="W skrócie">
@@ -354,7 +360,7 @@ def strona_o_mnie():
 <p class="svc-aside-title">Profil</p>
 <ul class="svc-links">
 <li><a href="https://www.linkedin.com/in/jakub-drapala/" rel="noopener">LinkedIn</a></li>
-<li><a href="https://www.youtube.com/@j-soft-fun" rel="noopener">YouTube: Dżejsoft</a></li>
+<li><a href="https://www.youtube.com/@jsoft-ai" rel="noopener">YouTube: J-SOFT · AI w praktyce</a></li>
 <li><a href="https://www.tiktok.com/@j_soft_fun" rel="noopener">TikTok: @j_soft_fun</a></li>
 </ul>
 </div>
@@ -591,10 +597,10 @@ def ujednolic(sciezka):
         cta_href, cta_tekst = popraw_linki(f'href="{m.group(1)}"')[6:-1], m.group(2)
     t = re.sub(r"<nav>.*?</nav>", lambda _: nawigacja(aktywna_dla(sciezka), cta_href, cta_tekst), t, count=1, flags=re.S)
     t = re.sub(r"<footer[^>]*>.*?</footer>", lambda _: stopka(), t, count=1, flags=re.S)
-    t = re.sub(r'href="/?style\.css(\?v=\d+)?"', 'href="/style.css?v=7"', t)
-    t = re.sub(r'src="/?site\.js(\?v=\d+)?"', 'src="/site.js?v=5"', t)
+    t = re.sub(r'href="/?style\.css(\?v=\d+)?"', 'href="/style.css?v=8"', t)
+    t = re.sub(r'src="/?site\.js(\?v=\d+)?"', 'src="/site.js?v=6"', t)
     if "site.js" not in t:
-        t = t.replace("</head>", '<script src="/site.js?v=5" defer></script>\n</head>', 1)
+        t = t.replace("</head>", '<script src="/site.js?v=6" defer></script>\n</head>', 1)
     if 'class="skip-link"' not in t and 'id="main-content"' in t:
         t = t.replace("<body>", '<body>\n<a class="skip-link" href="#main-content">Przejdź do treści</a>', 1)
     t = popraw_linki(t)
@@ -616,6 +622,7 @@ def sitemap(blog_daty):
               ("/demo-ksef", DATA_AKTUALIZACJI, "0.5"), ("/blog/", DATA_AKTUALIZACJI, "0.6")]
     for slug, data in blog_daty:
         wpisy.append((f"/blog/{slug}", data, "0.5"))
+    wpisy = [(path, AKTUALIZACJE.get(path[1:], (date,))[0], priority) for path, date, priority in wpisy]
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, lm, pr in wpisy:
