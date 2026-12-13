@@ -135,9 +135,10 @@ def strona_glowna():
   <div class="sample-list">
     <article>
       <h3>Protokół z obchodu</h3>
-      <p>Trzy usterki, trzy ekipy. Zobacz, jak z notatek z telefonu powstają lista prac i karty kontroli napraw.</p>
+      <p>Trzy zdjęcia z telefonu, jeden protokół i osobne listy prac dla stolarzy, posadzkarzy i tynkarzy.</p>
       <a href="/protokol-usterek#jak-to-dziala">Obejrzyj demo · 1:49 ↗</a>
-      <a href="/przyklady/protokol.pdf">Otwórz protokół PDF</a>
+      <a href="/przyklady/protokol.pdf?v=2">Protokół ze zdjęciami (PDF)</a>
+      <a href="/protokol-usterek#dokumenty">Excel, Word i PDF-y dla ekip</a>
     </article>
     <article>
       <h3>Kontrola pliku z ERP</h3>

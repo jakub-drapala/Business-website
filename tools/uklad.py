@@ -8,7 +8,7 @@ import json
 import re
 
 DOMENA = "https://j-soft.me"
-CSS_WERSJA = "8"
+CSS_WERSJA = "9"
 JS_WERSJA = "6"
 DATA_AKTUALIZACJI = "2026-12-05"
 DATA_AKTUALIZACJI_SLOWNIE = "5 grudnia 2026"

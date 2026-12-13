@@ -116,15 +116,27 @@ PROTOKOL = {
         ("Jak wygląda obchód z telefonem?", """
 <ol>
 <li>Wysyłasz wiadomość „start” z nazwą obiektu.</li>
-<li>Robisz zdjęcie usterki i dopisujesz krótki podpis, np. „łazienka, silikon przy brodziku”.</li>
+<li>Robisz zdjęcie usterki i dopisujesz krótki podpis, np. „klatka schodowa, cokół odchodzi od ściany”.</li>
 <li>Jeśli wygodniej mówić niż pisać, nagrywasz głosówkę. Zamieniam ją na tekst i dopisuję do zdjęcia, którego dotyczy.</li>
 <li>Na koniec wysyłasz „koniec”. Dostajesz komplet dokumentów na ten sam czat.</li>
 </ol>
 <p>W wersji, którą pokazuję, obchód działa przez komunikator Telegram, bez instalowania osobnej aplikacji.</p>"""),
-        ("Zobacz dokumenty z przykładowego obchodu", """
-<p>„Po lewej przy brodziku brakuje silikonu”. Z tej notatki powstaje zgłoszenie U01 dla glazurników. W arkuszu zmienisz status po odbiorze. Na drugiej stronie PDF znajdziesz karty kontroli napraw.</p>
-<p class="sample-files"><a href="/przyklady/protokol.pdf">Otwórz protokół PDF · 2 strony</a> <a href="/przyklady/usterki.xlsx" download>Pobierz listę do Excela</a></p>
-<p>Dane w plikach są fikcyjne. W pilotażu sprawdzimy jeden obchód na Waszym wzorze. Przed wysyłką kierownik potwierdzi opis, ekipę i termin każdej naprawy.</p>"""),
+        ("Pobierz dokumenty z filmu", """
+<div id="dokumenty">
+<p>Podczas obchodu 7 grudnia sfotografowałem trzy usterki. W protokole firmy Murtal każda ma swój numer, zdjęcie, opis i termin naprawy. Nazwy firm i dane obiektu są fikcyjne.</p>
+<p class="sample-files"><a href="/przyklady/protokol.pdf?v=2">Protokół ze zdjęciami (PDF)</a> <a href="/przyklady/usterki.xlsx?v=2" download>Lista ze zdjęciami (Excel)</a> <a href="/przyklady/protokol.docx" download>Edytuj w Wordzie</a></p>
+<h3>Co dostaje każda ekipa?</h3>
+<p>Wybierz zdjęcie, żeby otworzyć PDF z pracami dla jednej ekipy. Numer usterki odpowiada pozycji w pełnym protokole i arkuszu.</p>
+<div class="defect-photos">
+<a href="/przyklady/stolarka.pdf"><img src="/img/usterki/cokol.jpg" width="700" height="700" loading="lazy" alt="Szczelina między cokołem schodów a ścianą"><strong>1. Cokół schodów</strong><span>Stolarka · PDF</span></a>
+<a href="/przyklady/posadzki.pdf"><img src="/img/usterki/posadzka.jpg" width="700" height="700" loading="lazy" alt="Poziomica na posadzce korytarza na poddaszu"><strong>2. Poziom posadzki</strong><span>Posadzki · PDF</span></a>
+<a href="/przyklady/tynki.pdf"><img src="/img/usterki/rysa.jpg" width="700" height="700" loading="lazy" alt="Pionowa rysa na ścianie w pokoju na poddaszu"><strong>3. Rysa na ścianie</strong><span>Tynki · PDF</span></a>
+</div>
+<h3>Te same zdjęcia w raporcie dla zarządcy najmu</h3>
+<p>W wersji dla firmy Lokatorium zarządca widzi, kto zajmie się naprawą i do kiedy. Porównaj terminy i pola do podpisu w obu wzorach.</p>
+<p class="sample-files"><a href="/przyklady/lokatorium.pdf">Lista napraw po odbiorze lokalu (PDF)</a> <a href="/przyklady/lokatorium.xlsx" download>Arkusz zarządcy (Excel)</a></p>
+<p><a href="/kontakt?temat=protokol-usterek">Zapytaj o próbny obchód na swoim wzorze</a>. Przed wysyłką dokumentów potwierdzisz opisy, ekipy i terminy.</p>
+</div>"""),
         ("Co jest w protokole usterek?", """
 <p>Każda usterka to osobna pozycja z miniaturą zdjęcia i polami:</p>
 <ul>

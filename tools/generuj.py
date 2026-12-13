@@ -16,7 +16,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from uklad import (BEACON, DATA_AKTUALIZACJI, DATA_AKTUALIZACJI_SLOWNIE, DOMENA, FIRMA_ID, GRUPY,
+from uklad import (BEACON, CSS_WERSJA, DATA_AKTUALIZACJI, DATA_AKTUALIZACJI_SLOWNIE, DOMENA, FIRMA_ID, GRUPY,
                    OSOBA_ID, TAGI_P2, USLUGI, USLUGI_PO_SLUGU, bez_tagow, esc, faq_html, faq_schema, firma_ref,
                    head, nawigacja, okruszki_html, okruszki_schema, stopka)
 from tresci_p1 import P1
@@ -597,7 +597,7 @@ def ujednolic(sciezka):
         cta_href, cta_tekst = popraw_linki(f'href="{m.group(1)}"')[6:-1], m.group(2)
     t = re.sub(r"<nav>.*?</nav>", lambda _: nawigacja(aktywna_dla(sciezka), cta_href, cta_tekst), t, count=1, flags=re.S)
     t = re.sub(r"<footer[^>]*>.*?</footer>", lambda _: stopka(), t, count=1, flags=re.S)
-    t = re.sub(r'href="/?style\.css(\?v=\d+)?"', 'href="/style.css?v=8"', t)
+    t = re.sub(r'href="/?style\.css(\?v=\d+)?"', f'href="/style.css?v={CSS_WERSJA}"', t)
     t = re.sub(r'src="/?site\.js(\?v=\d+)?"', 'src="/site.js?v=6"', t)
     if "site.js" not in t:
         t = t.replace("</head>", '<script src="/site.js?v=6" defer></script>\n</head>', 1)
