@@ -4,7 +4,7 @@
 Uruchom z katalogu repo:  python3 tools/generuj.py
 Tworzy/aktualizuje:
   - <slug>.html dla każdej usługi z tools/tresci_p*.py
-  - o-mnie.html, uslugi.html
+  - o-mnie.html, uslugi.html, realizacje.html
   - nawigację i stopkę we wszystkich pozostałych stronach (także blog/)
   - sitemap.xml, llms.txt
 Strony powstają jako zwykłe pliki HTML, więc Cloudflare Pages serwuje je bez budowania.
@@ -22,6 +22,7 @@ from uklad import (BEACON, CSS_WERSJA, DATA_AKTUALIZACJI, DATA_AKTUALIZACJI_SLOW
 from tresci_p1 import P1
 from tresci_p2 import P2
 from tresci_p3 import P3
+from wideo import ROZLICZENIE, SKRYPT_FILMU, STYLE_FILMU, odtwarzacz, realizacje, schema_filmu, wpis_wideo
 import strona_glowna
 
 KATALOG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -29,10 +30,11 @@ WSZYSTKIE = P1 + P2 + P3
 OSTRZEZENIA = []
 AKTUALIZACJE = {
     slug: ("2026-12-13", "13 grudnia 2026") for slug in (
-        "", "kontakt", "o-mnie", "protokol-usterek", "formaty-bankowe-iso-20022", "baza-wiedzy-ai",
+        "kontakt", "o-mnie", "protokol-usterek", "formaty-bankowe-iso-20022", "baza-wiedzy-ai",
         "blog/", "blog/baza-wiedzy-firmowa-z-ai", "blog/nierozliczone-wplaty-5-przyczyn",
     )
 }
+AKTUALIZACJE.update(dict.fromkeys(("", "ksef", "realizacje"), ("2026-12-17", "17 grudnia 2026")))
 
 
 def sprawdz_dlugosci(slug, title, description):
@@ -87,26 +89,22 @@ def strona_uslugi(u):
     cta_href = f"/kontakt?temat={slug}"
     wideo = u.get("wideo")
     sekcje_html = [f'<section>\n<h2>{esc(h)}</h2>{body}\n</section>' for h, body in u["sections"]]
+    poziomy = wideo and wideo.get("poziomy")
+    drugi_link = f'<a class="btn-outline" href="#jak-to-dziala">{"Przejdź do treści" if poradnik else "Jak to działa"} <span aria-hidden="true">↓</span></a>'
     if wideo:
         h0, body0 = u["sections"][0]
-        sekcje_html[0] = (
-            f'<section class="svc-with-video">\n<div class="svc-with-video-text">\n<h2>{esc(h0)}</h2>{body0}\n</div>\n'
-            f'<figure class="svc-video">\n<div class="video-frame is-vertical">\n'
-            f'<img src="{wideo["miniatura"]}" width="540" height="960" alt="Kadr z filmu: {esc(wideo["tytul"])}" loading="lazy">\n'
-            f'<button class="video-play" type="button" data-yt="{wideo["yt"]}" aria-label="Odtwórz film: {esc(wideo["tytul"])}"><span aria-hidden="true">▶</span></button>\n'
-            f'</div>\n<figcaption>{wideo["podpis"]}</figcaption>\n</figure>\n</section>')
-        schema["@graph"].append({
-            "@type": "VideoObject",
-            "@id": f"{DOMENA}{sciezka}#wideo",
-            "name": wideo["tytul"],
-            "description": wideo["opis"],
-            "thumbnailUrl": DOMENA + wideo["miniatura"],
-            "uploadDate": wideo["data"],
-            "duration": wideo["czas"],
-            "embedUrl": f"https://www.youtube-nocookie.com/embed/{wideo['yt']}",
-            "url": f"https://www.youtube.com/shorts/{wideo['yt']}",
-            "inLanguage": "pl-PL",
-        })
+        if poziomy:
+            drugi_link = f'<a class="btn-outline" href="#wideo">{esc(wideo["link"])} <span aria-hidden="true">↓</span></a>'
+            sekcje_html[0] = (
+                f'<section id="wideo">\n<h2>{esc(h0)}</h2>\n{odtwarzacz(wideo)}\n{body0}\n</section>')
+        else:
+            sekcje_html[0] = (
+                f'<section class="svc-with-video">\n<div class="svc-with-video-text">\n<h2>{esc(h0)}</h2>{body0}\n</div>\n'
+                f'{odtwarzacz(wideo)}\n</section>')
+        film = schema_filmu(wideo, sciezka)
+        if poziomy:
+            strona["video"] = {"@id": film["@id"]}
+        schema["@graph"].append(film)
     sekcje = "\n".join(sekcje_html)
     nie = "\n".join(f"<li>{x}</li>" for x in u["nie"])
     kroki = "\n".join(f"<li><strong>{esc(n)}.</strong> {d}</li>" for n, d in u["kroki"])
@@ -124,7 +122,7 @@ def strona_uslugi(u):
 
     html_out = f"""<!DOCTYPE html>
 <html lang="pl">
-{head(u["title"], u["description"], sciezka, schema, og_typ="article" if poradnik else "website")}
+{head(u["title"], u["description"], sciezka, schema, og_typ="article" if poradnik else "website", dodatki=STYLE_FILMU if poziomy else "")}
 <body>
 <a class="skip-link" href="#main-content">Przejdź do treści</a>
 
@@ -137,7 +135,7 @@ def strona_uslugi(u):
   <h1>{u["h1"]}</h1>
   {('<p class="svc-hero-note">' + u["przed"] + "</p>") if u.get("przed") else ""}
   <p class="page-hero-desc">{esc(u["hero"])}</p>
-  <div class="svc-hero-cta"><a class="btn-gold" href="{cta_href}">{esc(u["cta"])} <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#jak-to-dziala">{"Przejdź do treści" if poradnik else "Jak to działa"} <span aria-hidden="true">↓</span></a></div>
+  <div class="svc-hero-cta"><a class="btn-gold" href="{cta_href}">{esc(u["cta"])} <span class="arr" aria-hidden="true">↗</span></a>{drugi_link}</div>
 </header>
 
 <div class="svc-layout" id="jak-to-dziala">
@@ -192,7 +190,7 @@ def strona_uslugi(u):
 </main>
 
 {stopka()}
-{'<script src="/wideo-ai.js?v=1" defer></script>' if wideo else ""}
+{SKRYPT_FILMU if wideo else ""}
 {BEACON}
 </body>
 </html>
@@ -618,15 +616,18 @@ def sitemap(blog_daty):
     wpisy = [("/", DATA_AKTUALIZACJI, "1.0"), ("/uslugi", DATA_AKTUALIZACJI, "0.9")]
     for s, n, o, g, p in USLUGI:
         wpisy.append((f"/{s}", DATA_AKTUALIZACJI, {1: "0.9", 2: "0.8", 3: "0.6"}[p]))
-    wpisy += [("/o-mnie", DATA_AKTUALIZACJI, "0.7"), ("/kontakt", DATA_AKTUALIZACJI, "0.7"),
+    wpisy += [("/realizacje", DATA_AKTUALIZACJI, "0.7"), ("/o-mnie", DATA_AKTUALIZACJI, "0.7"), ("/kontakt", DATA_AKTUALIZACJI, "0.7"),
               ("/demo-ksef", DATA_AKTUALIZACJI, "0.5"), ("/blog/", DATA_AKTUALIZACJI, "0.6")]
     for slug, data in blog_daty:
         wpisy.append((f"/blog/{slug}", data, "0.5"))
     wpisy = [(path, AKTUALIZACJE.get(path[1:], (date,))[0], priority) for path, date, priority in wpisy]
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">']
     for loc, lm, pr in wpisy:
-        xml.append(f"  <url>\n    <loc>{DOMENA}{loc}</loc>\n    <lastmod>{lm}</lastmod>\n    <priority>{pr}</priority>\n  </url>")
+        xml.append(f"  <url>\n    <loc>{DOMENA}{loc}</loc>\n    <lastmod>{lm}</lastmod>\n    <priority>{pr}</priority>")
+        if loc == ROZLICZENIE["strona"]:
+            xml.append(wpis_wideo())
+        xml.append("  </url>")
     xml.append("</urlset>\n")
     zapisz("sitemap.xml", "\n".join(xml))
 
@@ -669,9 +670,10 @@ def main():
     strona_o_mnie()
     strona_uslugi_spis()
     strona_404()
+    zapisz("realizacje.html", realizacje())
     sprawdz_dlugosci("index", strona_glowna.TITLE, strona_glowna.DESCRIPTION)
     zapisz("index.html", strona_glowna.strona_glowna())
-    nowe = {f"{u['slug']}.html" for u in WSZYSTKIE} | {"o-mnie.html", "uslugi.html", "index.html", "404.html"}
+    nowe = {f"{u['slug']}.html" for u in WSZYSTKIE} | {"realizacje.html", "o-mnie.html", "uslugi.html", "index.html", "404.html"}
     for p in sorted(glob.glob(os.path.join(KATALOG, "*.html")) + glob.glob(os.path.join(KATALOG, "blog", "*.html"))):
         rel = os.path.relpath(p, KATALOG)
         if rel not in nowe:

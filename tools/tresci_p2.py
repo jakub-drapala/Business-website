@@ -1,5 +1,7 @@
 """Treści podstron P2: analiza SWZ, kosztorysy, KSeF, poradnik ISO 20022."""
 
+from wideo import ROZLICZENIE
+
 ANALIZA_SWZ = {
     "slug": "analiza-swz",
     "title": "Analiza SWZ: streszczenie przetargu i ryzyka | J-SOFT",
@@ -126,6 +128,7 @@ KOSZTORYSY = {
 
 KSEF = {
     "slug": "ksef",
+    "wideo": ROZLICZENIE,
     "title": "Faktury z KSeF: opis, kontrola, korekty, przelewy | J-SOFT",
     "description": "Opisywanie faktur kosztowych z KSeF, kontrola z umową i zamówieniem, lista przelewów do akceptacji. Stała obsługa albo automat w firmie.",
     "eyebrow": "Faktury z KSeF",
@@ -140,6 +143,12 @@ KSEF = {
         ("Cena", "Stała, ustalana przed startem"),
     ],
     "sections": [
+        ("Jak rozliczam miesiąc z agentem AI w swojej JDG?", """
+<ol>
+<li>Wpisuję „rozlicz listopad”. Agent pobiera faktury z KSeF. Dałem mu dostęp tylko do odczytu. Może też uwzględnić zdjęcia paragonów i raporty z kasy.</li>
+<li>Agent liczy ryczałt, przygotowuje JPK_V7M i ZUS DRA, sprawdza strukturę pliku JPK i podaje kwoty oraz terminy przelewów.</li>
+<li>Sam sprawdzam dokumenty, podpisuję je, wysyłam i robię przelewy. W mojej firmie rozliczenie listopada zajęło mi 10–15 minut.</li>
+</ol>"""),
         ("Co się dzieje z fakturą kosztową od KSeF do przelewu?", """
 <p>W większości firm to pięć etapów: odebranie faktury, opisanie (do czego dotyczy), akceptacja przez osobę odpowiedzialną, przygotowanie płatności i przekazanie dokumentów do biura rachunkowego. KSeF zmienia tylko pierwszy z nich. Reszta zostaje w firmie i to tę pracę mogę przejąć albo zautomatyzować.</p>"""),
         ("Co sprawdzić przed zapłaceniem faktury?", """

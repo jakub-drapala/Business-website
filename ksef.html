@@ -27,6 +27,7 @@
 <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png?v=2">
 <link rel="stylesheet" href="/style.css?v=10">
 <script src="/site.js?v=6" defer></script>
+<link rel="stylesheet" href="/film.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,7 +39,7 @@
       "name": "Faktury z KSeF: opis, kontrola, korekty, przelewy | J-SOFT",
       "description": "Opisywanie faktur kosztowych z KSeF, kontrola z umową i zamówieniem, lista przelewów do akceptacji. Stała obsługa albo automat w firmie.",
       "inLanguage": "pl-PL",
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-17",
       "author": {
         "@type": "Person",
         "@id": "https://j-soft.me/o-mnie#jakub",
@@ -47,6 +48,9 @@
       },
       "about": {
         "@id": "https://j-soft.me/ksef#usluga"
+      },
+      "video": {
+        "@id": "https://j-soft.me/ksef#wideo"
       }
     },
     {
@@ -167,6 +171,18 @@
           "item": "https://j-soft.me/ksef"
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://j-soft.me/ksef#wideo",
+      "name": "Jak zamykam miesiąc księgowy w 15 minut na JDG? Agent AI, KSeF, JPK i ZUS",
+      "description": "Pokazuję rozliczenie listopada w mojej JDG na ryczałcie. Agent AI pobiera faktury z KSeF, liczy ryczałt i przygotowuje JPK_V7M oraz ZUS DRA. Sam sprawdzam dokumenty, podpisuję je, wysyłam i robię przelewy.",
+      "thumbnailUrl": "https://j-soft.me/img/wideo/rozliczenie-miesiaca.webp",
+      "uploadDate": "2026-12-17",
+      "duration": "PT6M2S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zdO1s1dlxnM",
+      "url": "https://www.youtube.com/watch?v=zdO1s1dlxnM",
+      "inLanguage": "pl-PL"
     }
   ]
 }
@@ -197,12 +213,28 @@
   <h1>Faktury kosztowe z KSeF:<br><em>opis, kontrola, przelewy.</em></h1>
   
   <p class="page-hero-desc">Praca między odebraniem faktury a przekazaniem jej do biura rachunkowego. Stała obsługa z zewnątrz albo automat u Was.</p>
-  <div class="svc-hero-cta"><a class="btn-gold" href="/kontakt?temat=ksef">Opisz obieg faktur w firmie <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#jak-to-dziala">Jak to działa <span aria-hidden="true">↓</span></a></div>
+  <div class="svc-hero-cta"><a class="btn-gold" href="/kontakt?temat=ksef">Opisz obieg faktur w firmie <span class="arr" aria-hidden="true">↗</span></a><a class="btn-outline" href="#wideo">Obejrzyj rozliczenie miesiąca (6:02) <span aria-hidden="true">↓</span></a></div>
 </header>
 
 <div class="svc-layout" id="jak-to-dziala">
 <article class="svc-article">
 <p class="svc-answer">Przejmuję albo automatyzuję pracę z fakturami kosztowymi z KSeF: opisanie faktury według Waszych reguł (zlecenie, oddział, umowa), porównanie z umową lub zamówieniem, kontrole kwot, duplikatów i rachunku przed płatnością oraz przygotowanie listy przelewów do akceptacji. Usługa jest dla firm, które księgowość mają w biurze rachunkowym, a obieg faktur prowadzą u siebie.</p>
+<section id="wideo">
+<h2>Jak rozliczam miesiąc z agentem AI w swojej JDG?</h2>
+<figure class="svc-video">
+<div class="video-frame is-wide">
+<img src="/img/wideo/rozliczenie-miesiaca.webp" width="1280" height="720" alt="Kadr z filmu: Jak zamykam miesiąc księgowy w 15 minut na JDG? Agent AI, KSeF, JPK i ZUS" loading="lazy">
+<button class="video-play" type="button" data-yt="zdO1s1dlxnM" aria-label="Odtwórz film: Jak zamykam miesiąc księgowy w 15 minut na JDG? Agent AI, KSeF, JPK i ZUS"><span aria-hidden="true">▶</span></button>
+</div>
+<figcaption><span class="film-links"><a href="https://www.youtube.com/watch?v=zdO1s1dlxnM" target="_blank" rel="noopener">Otwórz na YouTube ↗</a><a href="/realizacje">Zobacz rozdziały filmu →</a></span>Zamazałem dane wrażliwe. Kwoty sprzedaży i podatków w rozmowie z agentem są przykładowe. Film nie jest poradą podatkową.</figcaption>
+</figure>
+
+<ol>
+<li>Wpisuję „rozlicz listopad”. Agent pobiera faktury z KSeF. Dałem mu dostęp tylko do odczytu. Może też uwzględnić zdjęcia paragonów i raporty z kasy.</li>
+<li>Agent liczy ryczałt, przygotowuje JPK_V7M i ZUS DRA, sprawdza strukturę pliku JPK i podaje kwoty oraz terminy przelewów.</li>
+<li>Sam sprawdzam dokumenty, podpisuję je, wysyłam i robię przelewy. W mojej firmie rozliczenie listopada zajęło mi 10–15 minut.</li>
+</ol>
+</section>
 <section>
 <h2>Co się dzieje z fakturą kosztową od KSeF do przelewu?</h2>
 <p>W większości firm to pięć etapów: odebranie faktury, opisanie (do czego dotyczy), akceptacja przez osobę odpowiedzialną, przygotowanie płatności i przekazanie dokumentów do biura rachunkowego. KSeF zmienia tylko pierwszy z nich. Reszta zostaje w firmie i to tę pracę mogę przejąć albo zautomatyzować.</p>
@@ -268,7 +300,7 @@
 <details class="faq-item"><summary>Czy potrzebujesz dostępu do naszego programu księgowego?</summary><div class="faq-answer"><p>Nie zawsze. Często wystarczy eksport faktur i uprawnienie do odczytu w KSeF. Zakres dostępu i sposób przekazania danych ustalamy przed startem.</p></div></details>
 </div>
 </section>
-<p class="svc-updated">Ostatnia aktualizacja: <time datetime="2026-12-05">5 grudnia 2026</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
+<p class="svc-updated">Ostatnia aktualizacja: <time datetime="2026-12-17">17 grudnia 2026</time> · Autor: <a href="/o-mnie">Jakub Drapała</a></p>
 </article>
 
 <aside class="svc-aside" aria-label="W skrócie">
@@ -343,7 +375,7 @@
   </div>
   <p class="footer-bottom">© 2026 J-SOFT Jakub Drapała · <a href="/kontakt">Kontakt</a> · <a href="/uslugi">Wszystkie usługi</a></p>
 </footer>
-
+<script src="/wideo-ai.js?v=1" defer></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "882d9c8667b04eb5aa3e356e2c5c215f"}'></script>
 </body>
 </html>

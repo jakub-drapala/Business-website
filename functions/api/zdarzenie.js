@@ -9,7 +9,7 @@ const topics = new Set(['konsultacja', 'pilotaz', 'wideo', 'asystent-ai-z-telefo
 const files = new Set(['protokol.pdf', 'protokol.docx', 'iso-20022.pdf', 'usterki.xlsx',
   'stolarka.pdf', 'posadzki.pdf', 'tynki.pdf', 'lokatorium.pdf', 'lokatorium.xlsx']
   .map(name => '/przyklady/' + name));
-const pages = new Set(['/', '/kontakt', '/uslugi', '/o-mnie', '/demo-ksef', '/wideo-ai',
+const pages = new Set(['/', '/kontakt', '/uslugi', '/o-mnie', '/demo-ksef', '/wideo-ai', '/realizacje',
   '/blog/kontrola-pliku-przelewow-pain-001', '/blog/nierozliczone-wplaty-5-przyczyn', '/blog/baza-wiedzy-firmowa-z-ai',
   ...Array.from(topics, topic => '/' + topic)]);
 

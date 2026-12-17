@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://j-soft.me/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://j-soft.me/ksef</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -89,6 +89,19 @@
     <loc>https://j-soft.me/wideo-ai</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://j-soft.me/realizacje</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://j-soft.me/img/wideo/rozliczenie-miesiaca.webp</video:thumbnail_loc>
+      <video:title>Jak zamykam miesiąc księgowy w 15 minut na JDG? Agent AI, KSeF, JPK i ZUS</video:title>
+      <video:description>Pokazuję rozliczenie listopada w mojej JDG na ryczałcie. Agent AI pobiera faktury z KSeF, liczy ryczałt i przygotowuje JPK_V7M oraz ZUS DRA. Sam sprawdzam dokumenty, podpisuję je, wysyłam i robię przelewy.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/zdO1s1dlxnM</video:player_loc>
+      <video:duration>362</video:duration>
+      <video:publication_date>2026-12-17</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://j-soft.me/o-mnie</loc>

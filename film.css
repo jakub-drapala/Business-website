@@ -1,0 +1,48 @@
+/* Film poziomy. Przycisk mieści się między tytułem a portretem na miniaturze. */
+.svc-video { max-width: none; margin: 0; }
+.svc-video .video-frame.is-wide { aspect-ratio: 16 / 9; }
+.svc-video .is-wide .video-play { padding-left: 28%; }
+.svc-video .is-wide .video-play span {
+  width: clamp(36px, 12%, 68px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: var(--navy);
+  background: var(--gold-light);
+  font-size: clamp(15px, 2.8vw, 23px);
+  padding-left: .1em;
+  box-shadow: 0 0 0 5px #edc88425;
+}
+.svc-video .is-wide .video-play:is(:hover, :focus-visible) span { background: white; }
+.is-wide :focus-visible { outline: 3px solid var(--gold-light); outline-offset: -5px; }
+html:not(.js) .is-wide .video-play { display: none; }
+.film-links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-bottom: 8px; }
+.film-links a { color: var(--gold); font-weight: 600; }
+.svc-article .svc-video + ol { margin-top: 20px; }
+
+.film-page { padding: 126px var(--page-gutter) 0; }
+.film-page header { margin-bottom: 32px; }
+.film-page .section-eyebrow { margin-bottom: 12px; }
+.film-page h1 { font-size: clamp(34px, 4vw, 50px); margin-bottom: 14px; text-wrap: balance; }
+.film-page header p { max-width: 810px; line-height: 1.75; }
+.film-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(310px, 30%); gap: clamp(28px, 4vw, 56px); }
+.film-chapters h2 { display: flex; justify-content: space-between; align-items: baseline; font-size: 21px; padding-bottom: 12px; color: var(--navy); }
+.film-chapters h2 span { color: var(--muted); font-size: 14px; font-weight: 500; }
+.film-chapters ol { list-style: none; border-bottom: 1px solid var(--line); }
+.film-chapters a { display: flex; align-items: center; gap: 16px; min-height: 45px; padding: 8px 4px; border-top: 1px solid var(--line); text-decoration: none; color: var(--navy); font-size: 14px; font-weight: 500; }
+.film-chapters a span { font-variant-numeric: tabular-nums; color: var(--gold); font-weight: 600; }
+.film-chapters a:is(:hover, :focus-visible) { background: var(--cream); color: var(--gold); }
+.film-story { display: grid; grid-template-columns: 2fr 3fr; gap: 6%; margin-top: 52px; border-top: 1px solid var(--line); padding: 54px 0 70px; }
+.film-story p { margin-bottom: 16px; line-height: 1.8; }
+.film-story .section-link { white-space: normal; }
+@media (max-width: 940px) {
+  .film-layout, .film-story { grid-template-columns: 1fr; gap: 24px; }
+  .film-page { padding-top: 112px; }
+  .film-story { margin-top: 36px; padding: 36px 0 44px; }
+}
+@media (max-width: 700px) {
+  .film-page { padding-top: 100px; }
+  html:not(.js) .film-page { padding-top: 32px; }
+  .film-page header { margin-bottom: 22px; }
+  .film-page header p { font-size: 15px; }
+}

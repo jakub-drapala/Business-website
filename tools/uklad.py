@@ -106,7 +106,8 @@ def stopka():
 BEACON = """<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "882d9c8667b04eb5aa3e356e2c5c215f"}'></script>"""
 
 
-def head(tytul, opis, sciezka, schema=None, og_typ="website", dodatki=""):
+def head(tytul, opis, sciezka, schema=None, og_typ="website", dodatki="",
+         obraz="/img/marka/j-soft-social.png", alt="J-SOFT Jakub Drapała"):
     url = DOMENA + sciezka
     t, o = esc(tytul), esc(opis)
     ld = ""
@@ -123,12 +124,12 @@ def head(tytul, opis, sciezka, schema=None, og_typ="website", dodatki=""):
 <meta property="og:locale" content="pl_PL">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="J-SOFT">
-<meta property="og:image" content="{DOMENA}/img/marka/j-soft-social.png">
-<meta property="og:image:alt" content="J-SOFT Jakub Drapała">
+<meta property="og:image" content="{DOMENA}{obraz}">
+<meta property="og:image:alt" content="{esc(alt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{o}">
-<meta name="twitter:image" content="{DOMENA}/img/marka/j-soft-social.png">
+<meta name="twitter:image" content="{DOMENA}{obraz}">
 <meta name="theme-color" content="#101f32">
 <title>{t}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">

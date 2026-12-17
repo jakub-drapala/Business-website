@@ -2,6 +2,8 @@
 from uklad import (TAGI_P2, BEACON, DOMENA, FIRMA_ID, OSOBA_ID, USLUGI, USLUGI_PO_SLUGU, esc, faq_html, faq_schema,
                    head, nawigacja, stopka)
 
+from wideo import CZAS_FILMU
+
 TITLE = "AI do dokumentów w firmie: oferty, protokoły, KSeF | J-SOFT"
 DESCRIPTION = ("Programista z banku i były kosztorysant. AI do dokumentów: ofertowanie, protokoły usterek, "
                "porównanie ofert, analiza SWZ, faktury z KSeF. Dębica.")
@@ -242,7 +244,7 @@ def strona_glowna():
     <div class="section-eyebrow">O mnie</div>
     <h2 class="section-title-serif about-title" id="about-title">Programista z banku.<br><em>Kosztorysant z budowy.</em></h2>
     <p class="about-quote">Od 2021 programuję systemy płatności w jednym z pięciu największych banków w Polsce: przelewy, zwroty i rozliczenia międzybankowe. Wcześniej dwa lata w software house przy systemach dla banków spółdzielczych i firmy faktoringowej, a jeszcze wcześniej 3,5 roku jako kosztorysant generalnego wykonawcy.</p>
-    <p class="about-body">Własną firmę prowadzę od ponad 5 lat, a od sierpnia 2026 samodzielnie prowadzę jej księgowość, łącznie z KSeF. Nie sprzedaję technologii dla samej technologii. Szukam rozwiązań, które oszczędzają czas przy konkretnych dokumentach, z wynikiem, który da się sprawdzić.</p>
+    <p class="about-body">Własną firmę prowadzę od ponad 5 lat, a od sierpnia 2026 samodzielnie prowadzę jej księgowość, łącznie z KSeF. <a href="/realizacje" style="color: var(--gold)">Zobacz, jak z agentem AI rozliczam miesiąc w 15 minut (film, {CZAS_FILMU}).</a></p>
     <a class="section-link" href="/o-mnie">Więcej o mnie <span aria-hidden="true">↗</span></a>
   </div>
   <div>
